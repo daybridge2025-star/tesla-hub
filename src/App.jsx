@@ -1,4 +1,5 @@
-import { useState, useMemo, useCallback, useEffect, useRef } from "react";
+import { useState, useMemo, useCallback, useEffect } from "react";
+import { loadNews, freshnessLabel, agoLabel } from "./newsData.js";
 import {
   BarChart, Bar, LineChart, Line, AreaChart, Area, ComposedChart,
   XAxis, YAxis, CartesianGrid, Tooltip, Legend,
@@ -149,67 +150,9 @@ if (typeof document !== "undefined" && !document.getElementById("pretendard-font
   document.head.appendChild(link);
 }
 
-/* ═══════════════════════════════════════
-   AUTH
-═══════════════════════════════════════ */
-const PW_HASH = "06aa279b45a379ec5a8956b477106a79acd1f5feeb4464b7b25819437f0678fe";
-const MAX_ATTEMPTS = 5;
-const LOCKOUT_SEC  = 60;
-
-async function sha256(str) {
-  const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(str));
-  return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2,"0")).join("");
-}
-
-/* ═══════════════════════════════════════
-   AI ENGINE
-═══════════════════════════════════════ */
-async function callClaude(system, user) {
-  const apiUrl = "https://tesla-proxy.daybridge2025.workers.dev";
-  const res = await fetch(apiUrl, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({
-      model: "claude-sonnet-4-6", max_tokens: 1000,
-      system, messages: [{ role: "user", content: user }],
-    }),
-  });
-  if (!res.ok) throw new Error("API " + res.status);
-  const data = await res.json();
-  // API 오류 응답 처리
-  if (data.error) throw new Error("API Error: " + (data.error.message || JSON.stringify(data.error)));
-  if (!data.content) throw new Error("No content in response: " + JSON.stringify(Object.keys(data)));
-  // web_search 결과 포함 시 여러 content 블록 처리
-  const textBlocks = data.content.filter(b => b.type === "text");
-  if (!textBlocks.length) {
-    const types = data.content.map(b => b.type).join(", ");
-    throw new Error("No text block. Got: " + types);
-  }
-  const text = textBlocks.map(b => b.text).join("");
-  const cleaned = text.replace(/```json\n?|```/g, "").trim();
-  const m = cleaned.match(/\{[\s\S]*\}|\[[\s\S]*\]/);
-  if (!m) throw new Error("JSON not found in: " + cleaned.slice(0, 200));
-  return JSON.parse(m[0]);
-}
-
-const SYS = {
-  quarterly: `Return ONLY valid JSON for Tesla's latest quarterly earnings:
-{"q":"Q3'26","auto":00000,"energy":0000,"services":0000,"total":00000,"gm":00.0,"opInc":0000,"eps":0.00,"fcf":0000,"rd":0000,"capex":0000}
-All values millions USD. No markdown.`,
-  earnings: `Return ONLY valid JSON for Tesla's latest earnings call:
-{"q":"Q3'26","date":"YYYY-MM-DD","sentiment":"positive","headline":"한국어 헤드라인","quotes":[{"s":"Elon Musk","t":"발언"}],"m":{"rev":"$XB","eps":"$X","gm":"X%","op":"$XB","rd":"$XB","capex":"$XB"},"tags":["tag"],"highlight":"요약"}`,
-  xpost: `Return ONLY valid JSON for Elon Musk's latest Tesla-related X post:
-{"date":"YYYY-MM-DD","cat":"Tesla전략","likes":"XXK","reposts":"XXK","impact":"high","en":"text","ko":"번역","ctx":"맥락"}`,
-  ownership: `Return ONLY valid JSON for latest Tesla institutional investor activity:
-{"date":"YYYY-MM","inst":"Name","action":"BUY","amt":"$XXM","shares":"XXK주","note":"한국어","sent":"bullish"}`,
-  fsd: `Search Tesla's official safety page (tesla.com/VehicleSafetyReport) or latest news for Tesla FSD cumulative miles data. Return ONLY valid JSON:
-{"totalMiles":10010684206,"cityMiles":3761203620,"dailyMiles":28800000,"updatedDate":"YYYY-MM-DD","collisionPer":5300000,"vsHuman":660000}
-totalMiles/cityMiles in actual miles (integer). dailyMiles = current daily rate. collisionPer = miles per major collision on FSD. vsHuman = miles per collision for avg US driver. Return ONLY JSON.`,
-
-  stock: `Return ONLY valid JSON for Tesla (TSLA) current stock price:
-{"price":000.00,"prevClose":000.00,"high52w":000.00,"low52w":000.00,"volume":"XXM","date":"YYYY-MM-DD","shares":3.76}
-All USD. shares in billions.`,
-};
+/* ── 목록에서 YYYY-MM-DD 형식의 가장 최근 date ("2026-Q2" 같은 형식은 제외, 없으면 null) ── */
+const latestIsoDate = list => (list || []).map(x => x && x.date)
+  .filter(d => typeof d === "string" && /^\d{4}-\d{2}-\d{2}$/.test(d)).sort().pop() || null;
 
 /* ═══════════════════════════════════════
    BASE DATA
@@ -655,19 +598,6 @@ function RevTip({active,payload,label}) {
   );
 }
 
-function AIBtn({onUpdate,loading,label}) {
-  return (
-    <button onClick={onUpdate} disabled={loading}
-      style={{display:"flex",alignItems:"center",gap:6,
-        background:loading?"rgba(49,130,246,0.05)":"rgba(49,130,246,0.15)",
-        border:"1px solid "+(loading?"rgba(49,130,246,0.2)":"rgba(49,130,246,0.5)"),
-        color:loading?MU:"#60a5fa",fontFamily:"'Pretendard',sans-serif",fontSize:12,letterSpacing:0,fontWeight:600,
-        padding:"7px 16px",borderRadius:20,cursor:loading?"not-allowed":"pointer",whiteSpace:"nowrap"}}>
-      {loading ? <><span style={{animation:"spin 1s linear infinite",display:"inline-block"}}>◌</span>{" 검색 중..."}</> : <><span>✦</span>{" "}{label||"AI 업데이트"}</>}
-    </button>
-  );
-}
-
 function LogBadge({log}) {
   if (!log) return null;
   return (
@@ -746,7 +676,6 @@ const NewsTab = ({news, newsFilter, setNewsFilter, newsDay, setNewsDay, newsDate
     return [...map.entries()];
   }, [filteredNews]);
 
-  const todayCount  = news.filter(n => n.date === newsDates[0]).length;
   const totalCount  = news.length;
 
   const renderCard = n => (
@@ -769,7 +698,11 @@ const NewsTab = ({news, newsFilter, setNewsFilter, newsDay, setNewsDay, newsDate
         </div>
         {/* 제목 */}
         <div style={{fontFamily:"'Pretendard',sans-serif",fontSize:isMobile?13:14,fontWeight:700,
-          color:"var(--text-1)",lineHeight:1.4,marginBottom:6}}>{n.titleKo}</div>
+          color:"var(--text-1)",lineHeight:1.4,marginBottom:6}}>{n.titleKo}
+          {n.translated === false && (
+            <span style={{fontSize:10,fontWeight:600,color:"var(--text-3)",marginLeft:6,whiteSpace:"nowrap"}}>원문(EN)</span>
+          )}
+        </div>
         {/* 요약 */}
         <div style={{fontFamily:"'Pretendard',sans-serif",fontSize:12,color:"var(--text-2)",
           lineHeight:1.7,
@@ -834,7 +767,7 @@ const NewsTab = ({news, newsFilter, setNewsFilter, newsDay, setNewsDay, newsDate
                 padding:"4px 12px",borderRadius:20,border:"1px solid "+(newsDay===dIdx?AC:"var(--border)"),
                 background:newsDay===dIdx?"rgba(56,189,248,.1)":"transparent",
                 color:newsDay===dIdx?AC:"var(--text-2)",cursor:"pointer",whiteSpace:"nowrap",flexShrink:0}}>
-              {i===0 ? "전체 기간" : (d===newsDates[0]?"오늘 "+d.slice(5):d.slice(5))}
+              {i===0 ? "전체 기간" : (d===newsDates[0]?"최근 "+d.slice(5):d.slice(5))}
             </button>
           );
         })}
@@ -888,7 +821,7 @@ const NewsTab = ({news, newsFilter, setNewsFilter, newsDay, setNewsDay, newsDate
                 background:"var(--card-overlay)",border:"1px solid var(--border)",borderRadius:10,
                 cursor:"pointer",fontFamily:"'JetBrains Mono',monospace"}}>
                 <span style={{fontSize:12,fontWeight:700,color:"var(--text-1)"}}>
-                  {(date===newsDates[0]?"오늘 "+date.slice(5):date.slice(5))+" · "+items.length+"건"}
+                  {(date===newsDates[0]?"최근 "+date.slice(5):date.slice(5))+" · "+items.length+"건"}
                 </span>
                 <span style={{fontSize:11,color:"var(--text-3)"}}>{isOpen?"▲ 접기":"▼ 펼치기"}</span>
               </button>
@@ -911,10 +844,11 @@ const NewsTab = ({news, newsFilter, setNewsFilter, newsDay, setNewsDay, newsDate
         <div style={{textAlign:"center",padding:"16px 0",fontFamily:"'Pretendard',sans-serif",
           fontSize:11,color:"var(--text-3)"}}>
           {newsDay===-1 ? `전체 ${totalCount}건` : `${newsDates[newsDay]} ${filteredNews.length}건`}
-          {" · 최근 30일 누적 · 매일 오전 9시·오후 4시 KST 업데이트"}
-          {newsMeta.updatedAt && (
+          {" · 최근 30일 누적"}
+          {newsMeta.via && (
             <div style={{fontSize:10,color:"var(--text-3)",marginTop:4,opacity:.7,fontFamily:"'JetBrains Mono',monospace"}}>
-              서버 응답: {new Date(newsMeta.updatedAt).toLocaleString("ko-KR",{month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit"})} KST
+              {freshnessLabel(newsMeta.latestDate)}
+              {newsMeta.via === "worker" ? " · 임시 서버 데이터" : " · 수집: 하루 2회(09·16시 KST)"}
             </div>
           )}
         </div>
@@ -941,16 +875,16 @@ export default function App() {
     const load = async () => {
       setNewsLoading(true);
       try {
-        const res = await fetch("https://tesla-proxy.daybridge2025.workers.dev/news?days=30");
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        const data = await res.json();
-        setNews(data.news || []);
-        setBreakingNews(data.breaking || []);
-        setNewsDates(data.dates || []);
-        setNewsMeta({ updatedAt: data.updatedAt || null, total: data.total ?? 0, error: null });
+        // news-data 브랜치 JSON 우선, 실패·무효·빈 경우 Worker /news 폴백 (src/newsData.js)
+        const r = await loadNews();
+        setNews(r.news);
+        setBreakingNews(r.breaking);
+        setNewsDates(r.dates);
+        setNewsMeta({ latestDate: r.latestDate, via: r.via, total: r.total,
+          untranslated: r.news.filter(n => !n.translated).length, error: null });
       } catch(e) {
         console.error("뉴스 로드 실패", e);
-        setNewsMeta({ updatedAt: null, total: 0, error: e.message || "Unknown error" });
+        setNewsMeta({ latestDate: null, via: null, total: 0, untranslated: 0, error: e.message || "Unknown error" });
       } finally {
         setNewsLoading(false);
       }
@@ -1025,10 +959,10 @@ export default function App() {
   const [news, setNews]         = useState([]);
   const [newsLoading, setNewsLoading] = useState(true);
   const [newsFilter, setNewsFilter]   = useState("전체");
-  const [newsDay, setNewsDay]         = useState(-1); // -1 = 전체 기간 (0은 "오늘"의 실제 newsDates 인덱스라 센티널로 못 씀)
+  const [newsDay, setNewsDay]         = useState(-1); // -1 = 전체 기간 (0은 가장 최근 날짜의 실제 newsDates 인덱스라 센티널로 못 씀)
   const [newsDates, setNewsDates]     = useState([]);
   const [breakingNews, setBreakingNews] = useState([]);
-  const [newsMeta, setNewsMeta] = useState({ updatedAt: null, total: 0, error: null });
+  const [newsMeta, setNewsMeta] = useState({ latestDate: null, via: null, total: 0, untranslated: 0, error: null });
 
   /* ── 🆕 로보택시 state (v3.2) ── */
   const [roboLatest,  setRoboLatest]  = useState(null);
@@ -1040,16 +974,6 @@ export default function App() {
   const [perfView, setPerfView] = useState("revenue");
   const [annView, setAnnView]   = useState("revenue");
 
-  /* ── auth ── */
-  const [authUnlocked, setAuthUnlocked] = useState(false);
-  const [showAuthModal, setShowAuthModal] = useState(false);
-  const [pwInput, setPwInput]   = useState("");
-  const [authError, setAuthError] = useState("");
-  const [attempts, setAttempts] = useState(0);
-  const [lockoutUntil, setLockoutUntil] = useState(null);
-  const [lockRemain, setLockRemain] = useState(0);
-  const pendingRef = useRef(null);
-
   /* ── stock state ── */
   const [stock, setStock] = useState({
     price:367.16, prevClose:375.23, high52w:498.83, low52w:297.38,
@@ -1057,7 +981,6 @@ export default function App() {
   });
   const [ldStock, setLdStock] = useState(false);
   const [fsdMiles, setFsdMiles] = useState(FSD_MILES_BASE);
-  const [ldFsd, setLdFsd] = useState(false);
 
   // ── VISITOR COUNTER ──────────────────────────────────────────────
   const [visitors, setVisitors] = useState({total:0, today:0, date:""});
@@ -1091,17 +1014,6 @@ export default function App() {
   const [hdrH,    setHdrH]    = useState(60);
   const hdrRef    = useCallback(node => { if (node) setHdrH(node.offsetHeight); }, []);
   const tickerRef = useCallback(node => { if (node) setTickerH(node.offsetHeight); }, []);
-
-  /* ── lockout countdown ── */
-  useEffect(() => {
-    if (!lockoutUntil) return;
-    const iv = setInterval(() => {
-      const rem = Math.ceil((lockoutUntil - Date.now()) / 1000);
-      if (rem <= 0) { setLockoutUntil(null); setLockRemain(0); setAttempts(0); clearInterval(iv); }
-      else setLockRemain(rem);
-    }, 500);
-    return () => clearInterval(iv);
-  }, [lockoutUntil]);
 
   /* ── storage load ── */
   useEffect(() => {
@@ -1180,6 +1092,11 @@ export default function App() {
   const latestAnnual = ANNUAL[ANNUAL.length - 1];
   const prevAnnual   = ANNUAL[ANNUAL.length - 2];
 
+  /* ── 데이터 영역별 마지막 데이터 날짜 (YYYY-MM-DD 형식만, 없으면 표시 생략) ── */
+  const callsAgo = agoLabel(latestIsoDate(calls));
+  const postsAgo = agoLabel(latestIsoDate(posts));
+  const instAgo  = agoLabel(latestIsoDate(instActs));
+
   /* ── record log ── */
   const recordLog = (key, ok, msg) => {
     const e = {time: new Date().toLocaleString("ko-KR"), key, ok, msg};
@@ -1187,44 +1104,7 @@ export default function App() {
     setUpdateHistory(h => [e, ...h.slice(0, 19)]);
   };
 
-  /* ── auth ── */
-  const verifyPw = useCallback(async () => {
-    if (lockoutUntil && Date.now() < lockoutUntil) return;
-    const hash = await sha256(pwInput);
-    if (hash === PW_HASH) {
-      setAuthUnlocked(true); setShowAuthModal(false); setPwInput(""); setAuthError(""); setAttempts(0);
-      if (pendingRef.current) { pendingRef.current(); pendingRef.current = null; }
-    } else {
-      const next = attempts + 1; setAttempts(next); setPwInput("");
-      if (next >= MAX_ATTEMPTS) {
-        setLockoutUntil(Date.now() + LOCKOUT_SEC * 1000);
-        setAuthError("비밀번호 "+MAX_ATTEMPTS+"회 오류 — "+LOCKOUT_SEC+"초 잠금");
-      } else {
-        setAuthError("비밀번호가 올바르지 않습니다 ("+next+"/"+MAX_ATTEMPTS+")");
-      }
-    }
-  }, [pwInput, attempts, lockoutUntil]);
-
-  const guard = useCallback((action) => {
-    if (authUnlocked) { action(); return; }
-    pendingRef.current = action;
-    setShowAuthModal(true); setAuthError(""); setPwInput("");
-  }, [authUnlocked]);
-
-  /* ── AI update handlers ── */
-  const updateFsd = useCallback(async () => {
-    setLdFsd(true);
-    try {
-      const d = await callClaude(SYS.fsd, "Search Tesla official safety report page or latest news for the current FSD cumulative miles, daily rate, and collision statistics. Return JSON.");
-      if (d && d.totalMiles) {
-        setFsdMiles(prev => ({...prev, ...d}));
-        await save("tsla:fsd", {...fsdMiles, ...d});
-        recordLog("fsd", true, "FSD 누적 " + (d.totalMiles/1e9).toFixed(2) + "B 마일 업데이트");
-      } else throw new Error("구조 오류");
-    } catch(e) { recordLog("fsd", false, e.message); }
-    setLdFsd(false);
-  }, [fsdMiles, save]);
-
+  /* ── data update handlers (Yahoo Finance · SEC EDGAR, AI 아님) ── */
   const updateStock = useCallback(async () => {
     setLdStock(true);
     try {
@@ -1260,10 +1140,10 @@ export default function App() {
           }
         }
       } catch(edgarErr) {
-        console.warn("EDGAR 실패, Claude로 대체:", edgarErr.message);
+        console.warn("EDGAR 실패:", edgarErr.message);
       }
 
-      // 2차: EDGAR 실패 시 Claude AI로 폴백
+      // EDGAR 실패 시 폴백 없이 기록만 남김
       if (!d) recordLog("perf", false, "EDGAR 응답 없음 — 재무 수치는 AI 폴백으로 저장하지 않음");
 
       const REQ_FIELDS = ["total", "opInc", "eps", "rd", "capex"];
@@ -1278,52 +1158,6 @@ export default function App() {
     } catch(e) { recordLog("perf", false, e.message); }
     setLd(l => ({...l, perf:false}));
   }, [quarterly, save]);
-
-  const updateEarnings = useCallback(async () => {
-    setLd(l => ({...l, earnings:true}));
-    try {
-      const d = await callClaude(SYS.earnings, "Find Tesla latest earnings call highlights. Return JSON.");
-      if (d && d.q && d.headline) {
-        const exists = calls.some(c => c.q === d.q);
-        if (!exists) {
-          setCalls(prev => { const n = [{...d, id:prev.length+1}, ...prev]; save("tsla:calls", n); return n; });
-          recordLog("earnings", true, d.q+" 어닝콜 추가");
-        } else recordLog("earnings", false, d.q+" 이미 존재");
-      } else throw new Error("구조 오류");
-    } catch(e) { recordLog("earnings", false, e.message); }
-    setLd(l => ({...l, earnings:false}));
-  }, [calls, save]);
-
-  const updateXPost = useCallback(async () => {
-    setLd(l => ({...l, xpost:true}));
-    try {
-      const d = await callClaude(SYS.xpost, "Find Elon Musk's latest Tesla-related X post. Return JSON.");
-      if (d && d.date && d.ko) {
-        const exists = posts.some(p => p.date === d.date && p.ko === d.ko);
-        if (!exists) {
-          setPosts(prev => { const n = [{...d, id:prev.length+1}, ...prev]; save("tsla:posts", n); return n; });
-          recordLog("xpost", true, d.date+" ["+d.cat+"] 추가");
-        } else recordLog("xpost", false, "동일 발언 존재");
-      } else throw new Error("구조 오류");
-    } catch(e) { recordLog("xpost", false, e.message); }
-    setLd(l => ({...l, xpost:false}));
-  }, [posts, save]);
-
-  const updateOwnership = useCallback(async () => {
-    setLd(l => ({...l, ownership:true}));
-    try {
-      const d = await callClaude(SYS.ownership, "Find latest Tesla institutional investor activity. Return JSON.");
-      if (d && d.inst && d.action) {
-        setInstActs(prev => { const n = [{...d, id:prev.length+1}, ...prev]; save("tsla:inst", n); return n; });
-        recordLog("ownership", true, d.inst+" "+d.action+" "+d.amt);
-      } else throw new Error("구조 오류");
-    } catch(e) { recordLog("ownership", false, e.message); }
-    setLd(l => ({...l, ownership:false}));
-  }, [save]);
-
-  const updateAll = useCallback(async () => {
-    await updateFsd(); await updateFsd(); await updatePerf(); await updateEarnings(); await updateXPost(); await updateOwnership();
-  }, [updateStock, updatePerf, updateEarnings, updateXPost, updateOwnership]);
 
   const resetStorage = useCallback(async () => {
     if (!window.confirm("모든 업데이트 데이터를 초기화합니다. 계속하시겠습니까?")) return;
@@ -2024,11 +1858,7 @@ export default function App() {
         {perfSub === "fsd_data" && (
           <div>
             <div style={{display:"flex",alignItems:"center",justifyContent:"space-between",marginBottom:12,flexWrap:"wrap",gap:8}}>
-              <div style={{...lbl,marginBottom:0}}>{"마지막 업데이트: "+fsdMiles.updatedDate+" · 출처: tesla.com/VehicleSafetyReport"}</div>
-              <div style={{display:"flex",gap:8,alignItems:"center"}}>
-
-                <LogBadge log={logs.fsd} />
-              </div>
+              <div style={{...lbl,marginBottom:0}}>{"마지막 데이터 "+(agoLabel(fsdMiles.updatedDate) || fsdMiles.updatedDate)+" · 출처: tesla.com/VehicleSafetyReport"}</div>
             </div>
           <div style={{display:"grid",gridTemplateColumns:isMobile?"1fr 1fr":"repeat(auto-fill,minmax(130px,1fr))",gap:isMobile?8:10,marginBottom:16}}>
               <KPI label="FSD 구독자" value="174만명" sub="Q3'26 · YoY +67%" color={AC} badge="NEW" />
@@ -2266,10 +2096,7 @@ export default function App() {
   const EarningsTab = () => (
     <div>
       <SHdr sub="EARNINGS CALL ARCHIVE" title="어닝콜 발언 아카이브">
-        <div style={{display:"flex",gap:8,alignItems:"center"}}>
-
-          <LogBadge log={logs.earnings} />
-        </div>
+        {callsAgo && <span style={{fontSize:11,color:"var(--text-3)"}}>{"마지막 데이터 "+callsAgo}</span>}
       </SHdr>
       <div style={{display:"flex",gap:8,marginBottom:12,flexWrap:"wrap",alignItems:"center"}}>
         <input style={{...inp,flex:1,minWidth:180}} placeholder="🔍 분기·키워드·태그 검색..." value={eSearch} onChange={e => setESearch(e.target.value)} />
@@ -2363,10 +2190,7 @@ export default function App() {
   const XTab = () => (
     <div>
       <SHdr sub="X POST TIMELINE" title="머스크 X 발언 아카이브">
-        <div style={{display:"flex",gap:8,alignItems:"center"}}>
-
-          <LogBadge log={logs.xpost} />
-        </div>
+        {postsAgo && <span style={{fontSize:11,color:"var(--text-3)"}}>{"마지막 데이터 "+postsAgo}</span>}
       </SHdr>
       <div style={{display:"flex",gap:8,marginBottom:8,flexWrap:"wrap",alignItems:"center"}}>
         <input style={{...inp,minWidth:180}} placeholder="🔍 키워드 검색..." value={xSrch} onChange={e => setXSrch(e.target.value)} />
@@ -2417,10 +2241,7 @@ export default function App() {
     return (
       <div>
         <SHdr sub="OWNERSHIP & INSTITUTIONAL ACTIVITY" title="지분현황 & 기관 동향">
-          <div style={{display:"flex",gap:8,alignItems:"center"}}>
-
-            <LogBadge log={logs.ownership} />
-          </div>
+          {instAgo && <span style={{fontSize:11,color:"var(--text-3)"}}>{"마지막 데이터 "+instAgo}</span>}
         </SHdr>
         {/* ── 섹션 구분: 주주 구성 ── */}
         <div style={{display:"flex",alignItems:"center",gap:12,margin:"0 0 12px"}}>
@@ -2783,46 +2604,6 @@ export default function App() {
       <div style={{position:"fixed",top:0,left:0,height:3,background:"linear-gradient(90deg,#38BDF8,#FB923C)",width:progress+"%",zIndex:200,transition:"width .1s ease",pointerEvents:"none"}} />
       <div style={{position:"fixed",inset:0,backgroundImage:"linear-gradient(var(--border) 1px,transparent 1px),linear-gradient(90deg,var(--border) 1px,transparent 1px)",backgroundSize:"48px 48px",pointerEvents:"none",zIndex:0}} />
 
-      {/* AUTH MODAL */}
-      {showAuthModal && (
-        <div style={{position:"fixed",inset:0,background:"rgba(0,0,0,.85)",zIndex:200,display:"flex",alignItems:"center",justifyContent:"center",backdropFilter:"blur(8px)"}}>
-          <div style={{background:"var(--bg-card)",border:"2px solid "+R,borderRadius:6,padding:"36px 40px",width:340,boxShadow:"0 0 40px rgba(227,25,55,.3)"}}>
-            <div style={{display:"flex",alignItems:"center",gap:10,marginBottom:24}}>
-              <div style={{width:26,height:26,background:R,clipPath:"polygon(20% 0%,80% 0%,80% 15%,57% 15%,57% 100%,43% 100%,43% 15%,20% 15%)",filter:"drop-shadow(0 0 6px rgba(227,25,55,.7))"}} />
-              <div style={{fontFamily:"'Pretendard',sans-serif",fontSize:13,fontWeight:900,letterSpacing:4,color:"var(--text-1)"}}>TESLA INTEL</div>
-            </div>
-            <div style={{fontFamily:"'Pretendard',sans-serif",fontSize:12,color:R,letterSpacing:0.5,marginBottom:6}}>ADMIN ACCESS REQUIRED</div>
-            <div style={{fontSize:12,color:"var(--text-2)",marginBottom:20,lineHeight:1.6}}>AI 업데이트 기능은 관리자 전용입니다.<br/>비밀번호를 입력하세요.</div>
-            {lockoutUntil && Date.now() < lockoutUntil ? (
-              <div style={{background:"rgba(227,25,55,.1)",border:"1px solid rgba(227,25,55,.4)",borderRadius:4,padding:"14px",textAlign:"center"}}>
-                <div style={{fontFamily:"'Pretendard',sans-serif",fontSize:22,fontWeight:700,color:R,marginBottom:6}}>{lockRemain+"s"}</div>
-                <div style={{fontFamily:"'Pretendard',sans-serif",fontSize:10,color:"var(--text-2)"}}>잠금 해제까지 대기</div>
-              </div>
-            ) : (
-              <>
-                <input type="password" placeholder="비밀번호 입력" value={pwInput}
-                  onChange={e => setPwInput(e.target.value)}
-                  onKeyDown={e => e.key === "Enter" && verifyPw()} autoFocus
-                  style={{width:"100%",background:"var(--border-subtle)",border:"1px solid "+(authError?"rgba(227,25,55,.6)":"var(--border)"),borderRadius:3,color:"var(--text-1)",padding:"10px 14px",fontFamily:"'Pretendard',sans-serif",fontSize:13,outline:"none",letterSpacing:0.5,boxSizing:"border-box",marginBottom:authError?8:16}} />
-                {authError && <div style={{fontFamily:"'Pretendard',sans-serif",fontSize:12,color:R,marginBottom:12,letterSpacing:1}}>{authError}</div>}
-                <div style={{display:"flex",gap:10}}>
-                  <button onClick={verifyPw} style={{flex:1,background:"rgba(227,25,55,.2)",border:"1px solid "+R,color:R,fontFamily:"'Pretendard',sans-serif",fontSize:10,letterSpacing:0.5,padding:"9px",borderRadius:3,cursor:"pointer"}}>확인</button>
-                  <button onClick={() => { setShowAuthModal(false); setPwInput(""); setAuthError(""); pendingRef.current = null; }}
-                    style={{flex:1,background:"transparent",border:"1px solid rgba(255,255,255,.15)",color:"var(--text-2)",fontFamily:"'Pretendard',sans-serif",fontSize:10,padding:"9px",borderRadius:3,cursor:"pointer"}}>취소</button>
-                </div>
-              </>
-            )}
-            {attempts > 0 && !lockoutUntil && (
-              <div style={{display:"flex",gap:4,justifyContent:"center",marginTop:14}}>
-                {Array.from({length:MAX_ATTEMPTS}).map((_,i) => (
-                  <div key={i} style={{width:8,height:8,borderRadius:"50%",background:i<attempts?R:"var(--border)"}} />
-                ))}
-              </div>
-            )}
-          </div>
-        </div>
-      )}
-
       {/* HEADER */}
       <div ref={hdrRef} style={{background:"var(--bg)",borderBottom:"0.5px solid rgba(255,255,255,0.08)",padding:isMobile?"10px 14px":"12px 24px",display:"flex",alignItems:"center",justifyContent:"space-between",position:"sticky",top:0,zIndex:50}}>
         <div style={{display:"flex",alignItems:"center",gap:11}}>
@@ -3082,7 +2863,7 @@ export default function App() {
         {/* UPDATE LOG */}
         {updateHistory.length > 0 && (
           <div style={{...card,marginTop:20,borderColor:"rgba(56,189,248,.2)"}}>
-            <div style={{...lbl,color:AC}}>{"AI 업데이트 로그 (최근 "+updateHistory.length+"건)"}</div>
+            <div style={{...lbl,color:AC}}>{"업데이트 로그 (최근 "+updateHistory.length+"건)"}</div>
             <div style={{display:"flex",flexDirection:"column",gap:4,marginTop:8}}>
               {updateHistory.map((h,i) => (
                 <div key={i} style={{display:"flex",gap:10,padding:"4px 8px",background:"var(--card-overlay)",borderRadius:3,fontSize:12,fontFamily:"'Pretendard',sans-serif",alignItems:"center"}}>
