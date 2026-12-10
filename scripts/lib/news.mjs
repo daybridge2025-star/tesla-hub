@@ -337,5 +337,17 @@ export function validateDoc(doc) {
     if (!SENTIMENTS.includes(it.sentiment)) errs.push(`${p}.sentiment invalid`);
     for (const k of TRANSLATION_FIELDS) if (!(k in it)) errs.push(`${p}.${k} missing`);
   });
+  // optional event-cluster fields (scripts/lib/cluster.mjs)
+  const allIds = new Set(doc.items.map((it) => it && it.id));
+  doc.items.forEach((it, i) => {
+    if (!it || typeof it !== 'object') return;
+    const p = `items[${i}]`;
+    if (it.cluster_size !== undefined && !(Number.isInteger(it.cluster_size) && it.cluster_size >= 1)) {
+      errs.push(`${p}.cluster_size must be int >= 1`);
+    }
+    if (it.cluster_id !== undefined && !(typeof it.cluster_id === 'string' && allIds.has(it.cluster_id))) {
+      errs.push(`${p}.cluster_id must be an existing item id`);
+    }
+  });
   return errs;
 }

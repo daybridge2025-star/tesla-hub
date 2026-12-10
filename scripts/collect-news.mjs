@@ -17,6 +17,7 @@ import path from 'node:path';
 import {
   parseFeed, parseWpPosts, fromSnapshotItem, mergeItems, buildDoc, validateDoc, kstDate,
 } from './lib/news.mjs';
+import { clusterItems } from './lib/cluster.mjs';
 
 const UA = 'TeslaHubCollector/1.0 (+https://github.com/daybridge2025-star/tesla-hub)';
 const ACCEPT = 'application/rss+xml, application/xml, application/json;q=0.9, */*;q=0.8';
@@ -265,6 +266,7 @@ export async function collect(argv, deps = {}) {
     merged = next;
   }
   merged = mergeItems(merged, [], now, opts);
+  merged = clusterItems(merged);
 
   const summary = () => {
     for (const src of SOURCES) {

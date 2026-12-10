@@ -51,7 +51,16 @@ export function normalizeBranchDoc(doc) {
   const latest = valid.reduce((m, it) => (it.date > m ? it.date : m), "");
   // keep only the last 30 days counted from the newest article date (latestDate - 29 .. latestDate)
   const from = latest ? shiftDate(latest, -(NEWS_WINDOW_DAYS - 1)) : "";
-  return finish(valid.filter((it) => it.date >= from).map((it) => ({
+  const inWindow = valid.filter((it) => it.date >= from);
+  // event clusters: a member whose representative is also in the window is folded into the representative card
+  const winIds = new Set(inWindow.map((it) => it.id));
+  const isFolded = (it) => typeof it.cluster_id === "string" && it.cluster_id !== it.id && winIds.has(it.cluster_id);
+  const members = new Map();
+  for (const it of inWindow) if (isFolded(it)) {
+    if (!members.has(it.cluster_id)) members.set(it.cluster_id, []);
+    members.get(it.cluster_id).push(it.id);
+  }
+  return finish(inWindow.filter((it) => !isFolded(it)).map((it) => ({
     id: it.id,
     date: it.date,
     source: it.source,
@@ -65,6 +74,11 @@ export function normalizeBranchDoc(doc) {
     translated: it.title_ko != null,
     publishedAt: it.published_at ?? null,
     collectedAt: it.collected_at ?? null,
+    clusterSize: 1 + (members.get(it.id) || []).length,
+    memberIds: [it.id, ...(members.get(it.id) || [])],
+    sources: Array.isArray(it.sources) && it.sources.length >= 2
+      ? it.sources.map((s) => ({ id: s.id, source: s.source, url: s.url }))
+      : [],
   })));
 }
 
@@ -84,7 +98,16 @@ export function normalizeWorkerResponse(data) {
     translated: true,
     publishedAt: null,
     collectedAt: n.collectedAt ?? null,
+    clusterSize: 1,
+    memberIds: [n.id],
+    sources: [],
   })));
+}
+
+/* 카드 출처 표기: 여러 매체가 같은 사건을 보도했으면 "Electrek 외 2곳" */
+export function sourcesLabel(n) {
+  const s = n && Array.isArray(n.sources) ? n.sources : [];
+  return s.length >= 2 ? s[0].source + " 외 " + (s.length - 1) + "곳" : n && n.source;
 }
 
 /* KST 달력일 기준 경과 일수. 날짜 형식이 YYYY-MM-DD가 아니면 null */

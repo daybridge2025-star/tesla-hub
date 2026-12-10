@@ -1,5 +1,6 @@
 import { useState, useMemo, useCallback, useEffect } from "react";
-import { loadNews, freshnessLabel, agoLabel } from "./newsData.js";
+import { loadNews, freshnessLabel, agoLabel, sourcesLabel } from "./newsData.js";
+import { loadXPosts, attachXReactions } from "./xData.js";
 import {
   BarChart, Bar, LineChart, Line, AreaChart, Area, ComposedChart,
   XAxis, YAxis, CartesianGrid, Tooltip, Legend,
@@ -643,6 +644,8 @@ const NewsTab = ({news, newsFilter, setNewsFilter, newsDay, setNewsDay, newsDate
   const isMobile = useIsMobile();
   const [expanded, setExpanded] = useState({});
   const toggle = id => setExpanded(p => ({...p, [id]:!p[id]}));
+  const [srcOpen, setSrcOpen] = useState({});
+  const toggleSrc = id => setSrcOpen(p => ({...p, [id]:!p[id]}));
 
   /* ── 더보기 페이지네이션 + 날짜별 그룹 접기 상태 ── */
   const CARD_INITIAL = 5, CARD_STEP = 10;
@@ -694,8 +697,27 @@ const NewsTab = ({news, newsFilter, setNewsFilter, newsDay, setNewsDay, newsDate
             color:SENT_COLOR[n.sentiment]||MU,fontWeight:600}}>
             {n.sentiment==="bullish"?"↑긍정":n.sentiment==="bearish"?"↓부정":"→중립"}
           </span>
-          <span style={{fontFamily:"'Pretendard',sans-serif",fontSize:10,color:"var(--text-3)",marginLeft:"auto"}}>{n.source}</span>
+          {n.sources?.length > 1 ? (
+            <button data-testid="cluster-toggle" onClick={e => { e.stopPropagation(); toggleSrc(n.id); }}
+              aria-expanded={!!srcOpen[n.id]}
+              style={{fontFamily:"'Pretendard',sans-serif",fontSize:10,color:AC,marginLeft:"auto",fontWeight:600,
+                background:"transparent",border:"1px solid var(--border)",borderRadius:10,padding:"1px 7px",cursor:"pointer"}}>
+              {sourcesLabel(n)+(srcOpen[n.id]?" ▴":" ▾")}
+            </button>
+          ) : (
+            <span style={{fontFamily:"'Pretendard',sans-serif",fontSize:10,color:"var(--text-3)",marginLeft:"auto"}}>{sourcesLabel(n)}</span>
+          )}
         </div>
+        {n.sources?.length > 1 && srcOpen[n.id] && (
+          <div data-testid="cluster-sources" onClick={e => e.stopPropagation()}
+            style={{display:"flex",gap:10,flexWrap:"wrap",marginBottom:7,fontFamily:"'Pretendard',sans-serif",fontSize:11}}>
+            <span style={{color:"var(--text-3)"}}>같은 소식 보도:</span>
+            {n.sources.map(s => (
+              <a key={s.id} href={s.url} target="_blank" rel="noopener noreferrer"
+                style={{color:AC,textDecoration:"none",fontWeight:600}}>{s.source+" →"}</a>
+            ))}
+          </div>
+        )}
         {/* 제목 */}
         <div style={{fontFamily:"'Pretendard',sans-serif",fontSize:isMobile?13:14,fontWeight:700,
           color:"var(--text-1)",lineHeight:1.4,marginBottom:6}}>{n.titleKo}
@@ -715,6 +737,20 @@ const NewsTab = ({news, newsFilter, setNewsFilter, newsDay, setNewsDay, newsDate
           {expanded[n.id]?"▲ 접기":"▼ 전문 보기"}
         </div>
       </div>
+      {/* X 반응 (수집된 X 게시물 중 이 기사·같은 사건 기사와 연결된 것) */}
+      {n.xReactions?.length > 0 && (
+        <div data-testid="x-reactions" style={{padding:"8px 14px",borderTop:"0.5px solid var(--border-subtle)",
+          fontFamily:"'Pretendard',sans-serif",fontSize:11,lineHeight:1.6}}>
+          <div style={{fontWeight:700,color:"var(--text-2)",marginBottom:3}}>X 반응</div>
+          {n.xReactions.map(x => (
+            <div key={x.id} style={{color:"var(--text-2)",overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap"}}>
+              <a href={x.url} target="_blank" rel="noopener noreferrer" style={{color:AC,textDecoration:"none",fontWeight:600}}>{"@"+x.handle}</a>
+              {" · "+x.date.slice(5)+" · "+x.textKo}
+            </div>
+          ))}
+          {n.xMore > 0 && <div style={{color:"var(--text-3)"}}>{"외 "+n.xMore+"건"}</div>}
+        </div>
+      )}
       {/* 카드 푸터 */}
       <div style={{padding:"6px 14px 8px",borderTop:"0.5px solid var(--border-subtle)",
         display:"flex",justifyContent:"space-between",alignItems:"center",
@@ -876,8 +912,11 @@ export default function App() {
       setNewsLoading(true);
       try {
         // news-data 브랜치 JSON 우선, 실패·무효·빈 경우 Worker /news 폴백 (src/newsData.js)
-        const r = await loadNews();
-        setNews(r.news);
+        // X 게시물(src/xData.js)은 병렬로 받고, 실패하면 조용히 빈 목록으로 둔다
+        // (뉴스 로드가 실패해도 X 탭용 xPosts 는 채워지도록 X 쪽 상태 저장을 따로 연결)
+        const xp = loadXPosts().catch(() => ({ posts: [], ok: false })).then(x => { setXPosts(x.posts); return x; });
+        const [r, x] = await Promise.all([loadNews(), xp]);
+        setNews(attachXReactions(r.news, x.posts));
         setBreakingNews(r.breaking);
         setNewsDates(r.dates);
         setNewsMeta({ latestDate: r.latestDate, via: r.via, total: r.total,
@@ -957,6 +996,8 @@ export default function App() {
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [activeSection, setActiveSection] = useState("section-overview");
   const [news, setNews]         = useState([]);
+  const [xPosts, setXPosts]     = useState([]);
+  const [xArchiveOpen, setXArchiveOpen] = useState(null); // null = 기본값(수집 게시물 있으면 접힘, 없으면 펼침)
   const [newsLoading, setNewsLoading] = useState(true);
   const [newsFilter, setNewsFilter]   = useState("전체");
   const [newsDay, setNewsDay]         = useState(-1); // -1 = 전체 기간 (0은 가장 최근 날짜의 실제 newsDates 인덱스라 센티널로 못 씀)
@@ -1019,11 +1060,10 @@ export default function App() {
   useEffect(() => {
     (async () => {
       try {
-        const keys = ["tsla:quarterly:v2","tsla:calls","tsla:posts","tsla:inst","tsla:stock","tsla:fsd"];
-        const [q,c,p,i,s] = await Promise.all(keys.map(k => LS.get(k)));
+        const keys = ["tsla:quarterly:v2","tsla:calls","tsla:inst","tsla:stock","tsla:fsd"];
+        const [q,c,i,s] = await Promise.all(keys.map(k => LS.get(k)));
         if (q?.value) setQuarterly(mergeQuarterly(JSON.parse(q.value)));
         if (c?.value) setCalls(JSON.parse(c.value));
-        if (p?.value) setPosts(JSON.parse(p.value));
         if (i?.value) setInstActs(JSON.parse(i.value));
         if (s?.value) setStock(JSON.parse(s.value));
         // 항상 Worker /stock에서 최신 주가 확인 (Cron 업데이트 반영)
@@ -2187,11 +2227,46 @@ export default function App() {
   );
 
   /* ── X TAB ── */
-  const XTab = () => (
+  const XTab = () => {
+    const archiveOpen = xArchiveOpen === null ? xPosts.length === 0 : xArchiveOpen;
+    const newsTitle = id => { const a = news.find(n => n.id === id || (n.memberIds || []).includes(id)); return a ? a.titleKo : null; };
+    return (
     <div>
-      <SHdr sub="X POST TIMELINE" title="머스크 X 발언 아카이브">
-        {postsAgo && <span style={{fontSize:11,color:"var(--text-3)"}}>{"마지막 데이터 "+postsAgo}</span>}
-      </SHdr>
+      <SHdr sub="X POST TIMELINE" title="X 발언" />
+      {/* 수집된 X 게시물 (news-data 브랜치 x_posts.json) */}
+      <div data-testid="x-collected" style={{marginBottom:16}}>
+        <div style={{fontFamily:"'Pretendard',sans-serif",fontSize:13,fontWeight:700,color:"var(--text-1)",marginBottom:8}}>
+          {"수집된 X 게시물"+(xPosts.length ? " · "+xPosts.length+"건" : "")}
+        </div>
+        {xPosts.length === 0 ? (
+          <div style={{fontFamily:"'Pretendard',sans-serif",fontSize:12,color:"var(--text-3)"}}>수집된 X 게시물이 아직 없습니다</div>
+        ) : (
+          <div style={{display:"flex",flexDirection:"column",gap:8}}>
+            {xPosts.map(p => {
+              const related = p.relatedIds.map(newsTitle).find(Boolean);
+              return (
+                <div key={p.id} style={{...card,padding:"12px 14px",borderLeft:"2px solid rgba(29,155,240,.5)"}}>
+                  <div style={{display:"flex",gap:8,alignItems:"center",marginBottom:6,fontFamily:"'Pretendard',sans-serif",fontSize:11}}>
+                    <span style={{fontWeight:700,color:AC}}>{"@"+p.handle}</span>
+                    <span style={{color:"var(--text-3)",fontFamily:"'JetBrains Mono',monospace"}}>{p.date}</span>
+                    <a href={p.url} target="_blank" rel="noopener noreferrer"
+                      style={{marginLeft:"auto",color:AC,textDecoration:"none",fontWeight:600}}>X에서 보기 →</a>
+                  </div>
+                  <div style={{fontSize:12,color:TX,lineHeight:1.7}}>{p.textKo}</div>
+                  {related && <div style={{fontFamily:"'Pretendard',sans-serif",fontSize:11,color:MU,marginTop:5}}>{"📰 관련 기사: "+related}</div>}
+                </div>
+              );
+            })}
+          </div>
+        )}
+      </div>
+      {/* 수동 정리 아카이브 (BASE_POSTS) */}
+      <details data-testid="x-archive" open={archiveOpen}
+        onToggle={e => { const o = e.currentTarget.open; if (o !== archiveOpen) setXArchiveOpen(o); }}>
+        <summary style={{fontFamily:"'Pretendard',sans-serif",fontSize:13,fontWeight:700,color:"var(--text-2)",cursor:"pointer",marginBottom:10}}>
+          {"📦 머스크 X 발언 수동 정리 아카이브 ("+posts.length+"건, ~2026-06-18)"}
+          {postsAgo && <span style={{fontSize:11,fontWeight:400,color:"var(--text-3)",marginLeft:8}}>{"마지막 데이터 "+postsAgo}</span>}
+        </summary>
       <div style={{display:"flex",gap:8,marginBottom:8,flexWrap:"wrap",alignItems:"center"}}>
         <input style={{...inp,minWidth:180}} placeholder="🔍 키워드 검색..." value={xSrch} onChange={e => setXSrch(e.target.value)} />
         <button style={{...fb(true),marginLeft:"auto"}} onClick={() => setXLang(xLang === "ko" ? "en" : "ko")}>{xLang === "ko" ? "🇰🇷 한국어" : "🇺🇸 English"}</button>
@@ -2220,8 +2295,10 @@ export default function App() {
           </div>
         ))}
       </div>
+      </details>
     </div>
-  );
+    );
+  };
 
   /* ── OWNERSHIP ── */
   const OwnershipTab = () => {
