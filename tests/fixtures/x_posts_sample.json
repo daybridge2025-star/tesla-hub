@@ -1,0 +1,17 @@
+{
+  "schema": "teslahub-x/v1",
+  "generated_at": "2026-12-11T01:00:00Z",
+  "accounts": ["SawyerMerritt", "Tesla", "robotaxi", "elonmusk", "SpaceX"],
+  "total": 9,
+  "posts": [
+    {"id": "x_2000000000000000001", "post_id": "2000000000000000001", "handle": "SawyerMerritt", "posted_at": "2026-12-10T21:30:00Z", "date": "2026-12-11", "url": "https://x.com/SawyerMerritt/status/2000000000000000001", "text_ko": "[테스트] 테슬라, 마이애미에서 무감독 사이버캡 운행 시작.", "related_article_ids": ["n_f6bb611ad2f35f29"], "collected_at": "2026-12-11T01:00:00Z", "collected_by": "test-fixture"},
+    {"id": "x_2000000000000000002", "post_id": "2000000000000000002", "handle": "robotaxi", "posted_at": "2026-12-10T18:00:00Z", "date": "2026-12-11", "url": "https://x.com/robotaxi/status/2000000000000000002", "text_ko": "[테스트] 로보택시 공식 계정, 마이애미 운행 안내.", "related_article_ids": ["n_f6bb611ad2f35f29"], "collected_at": "2026-12-11T01:00:00Z", "collected_by": "test-fixture"},
+    {"id": "x_2000000000000000003", "post_id": "2000000000000000003", "handle": "elonmusk", "posted_at": "2026-12-07T03:00:00Z", "date": "2026-12-07", "url": "https://x.com/elonmusk/status/2000000000000000003", "text_ko": "[테스트] 머스크, 합병 협상 종료에 짧게 반응.", "related_article_ids": ["n_f5807b4ea1ec4014"], "collected_at": "2026-12-11T01:00:00Z", "collected_by": "test-fixture"},
+    {"id": "x_2000000000000000004", "post_id": "2000000000000000004", "handle": "Tesla", "posted_at": "2026-12-09T10:00:00Z", "date": "2026-12-09", "url": "https://x.com/Tesla/status/2000000000000000004", "text_ko": "[테스트] 2026 홀리데이 업데이트 공개.", "related_article_ids": ["n_does_not_exist0", "n_ec69417c69f27616"], "collected_at": "2026-12-11T01:00:00Z", "collected_by": "test-fixture"},
+    {"id": "x_2000000000000000005", "post_id": "2000000000000000005", "handle": "SpaceX", "posted_at": "2026-12-08T12:00:00Z", "date": "2026-12-08", "url": "https://x.com/SpaceX/status/2000000000000000005", "text_ko": "[테스트] 스타십 시험 일정 안내.", "related_article_ids": [], "collected_at": "2026-12-11T01:00:00Z", "collected_by": "test-fixture"},
+    {"id": "x_2000000000000000001", "post_id": "2000000000000000001", "handle": "SawyerMerritt", "posted_at": "2026-12-10T21:30:00Z", "date": "2026-12-11", "url": "https://x.com/SawyerMerritt/status/2000000000000000001", "text_ko": "[테스트] 중복 항목", "related_article_ids": [], "collected_at": "2026-12-11T01:00:00Z", "collected_by": "test-fixture"},
+    {"id": "x_2000000000000000006", "post_id": "2000000000000000006", "handle": "WholeMarsBlog", "posted_at": "2026-12-10T00:00:00Z", "date": "2026-12-10", "url": "https://x.com/WholeMarsBlog/status/2000000000000000006", "text_ko": "[테스트] 허용 목록 밖 계정", "related_article_ids": [], "collected_at": "2026-12-11T01:00:00Z", "collected_by": "test-fixture"},
+    {"id": "x_2000000000000000007", "post_id": "2000000000000000007", "handle": "Tesla", "posted_at": "2026-12-10T00:00:00Z", "date": "2026-12-10", "url": "https://example.com/Tesla/status/2000000000000000007", "text_ko": "", "related_article_ids": [], "collected_at": "2026-12-11T01:00:00Z", "collected_by": "test-fixture"},
+    {"id": "x_2000000000000000008", "post_id": "2000000000000000008", "handle": "Tesla", "posted_at": "2026-11-01T00:00:00Z", "date": "2026-11-01", "url": "https://x.com/Tesla/status/2000000000000000008", "text_ko": "[테스트] 30일 밖 오래된 글", "related_article_ids": [], "collected_at": "2026-12-11T01:00:00Z", "collected_by": "test-fixture"}
+  ]
+}
