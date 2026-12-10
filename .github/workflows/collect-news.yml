@@ -31,7 +31,7 @@ jobs:
           node-version: 20
 
       - name: Collect news
-        run: node scripts/collect-news.mjs --out data/news.json
+        run: node scripts/collect-news.mjs --out data/news.json --since "$(date -u -d '3 days ago' +%F)"
 
       - name: Commit and push news.json
         working-directory: data
