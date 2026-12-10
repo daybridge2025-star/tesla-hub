@@ -1,28 +1,28 @@
 {
   "schema": "teslahub-news/v1",
-  "generated_at": "2026-12-10T13:41:47.972Z",
+  "generated_at": "2026-12-10T14:12:04.924Z",
   "latest_date": "2026-12-10",
-  "total": 223,
-  "pending_translation": 116,
+  "total": 225,
+  "pending_translation": 118,
   "source_status": {
     "Electrek": {
       "ok": true,
       "count": 27,
       "error": null,
-      "fetched_at": "2026-12-10T13:41:47.972Z",
-      "note": "fetched via curl (Node fetch got HTTP 403)"
+      "fetched_at": "2026-12-10T14:12:07.184Z",
+      "via": "curl"
     },
     "Not a Tesla App": {
       "ok": true,
-      "count": 400,
+      "count": 53,
       "error": null,
-      "fetched_at": "2026-12-10T13:40:54.052Z"
+      "fetched_at": "2026-12-10T14:12:09.213Z"
     },
     "Teslarati": {
       "ok": true,
-      "count": 43,
+      "count": 45,
       "error": null,
-      "fetched_at": "2026-12-10T13:40:56.536Z"
+      "fetched_at": "2026-12-10T14:12:12.514Z"
     }
   },
   "items": [
@@ -2501,6 +2501,44 @@
       "collected_at": "2026-12-10T13:41:47.972Z",
       "title_en": "Tesla FSD v15 is AI4’s last shot as Musk reveals how little compute is left",
       "summary_en": "Tesla’s FSD v15 is its last real shot at delivering unsupervised self-driving on the AI4 computer in millions of customer cars. Elon Musk spent the weekend explaining on X how the new software uses the hardware, and there isn’t much room left.",
+      "title_ko": null,
+      "summary_ko": null,
+      "translated_at": null,
+      "translated_by": null,
+      "category": "FSD",
+      "impact": 3,
+      "sentiment": "neutral",
+      "origin": "rss"
+    },
+    {
+      "id": "n_fcd381cb2496d01f",
+      "source": "Teslarati",
+      "url": "https://www.teslarati.com/tesla-starlink-built-in-ai5/",
+      "published_at": "2026-11-23T06:20:59.000Z",
+      "date": "2026-11-23",
+      "date_basis": "published",
+      "collected_at": "2026-12-10T14:12:04.924Z",
+      "title_en": "Tesla’s Unsupervised FSD future likely to bring Starlink to every model",
+      "summary_en": "Elon Musk says every Tesla could get built-in Starlink next year, and AI4.5 is changing.",
+      "title_ko": null,
+      "summary_ko": null,
+      "translated_at": null,
+      "translated_by": null,
+      "category": "로보택시",
+      "impact": 3,
+      "sentiment": "neutral",
+      "origin": "rss"
+    },
+    {
+      "id": "n_d720d648686abb6e",
+      "source": "Teslarati",
+      "url": "https://www.teslarati.com/tesla-full-self-driving-v15-first-hand-look-at-reality-view-new-features/",
+      "published_at": "2026-11-22T19:43:58.000Z",
+      "date": "2026-11-23",
+      "date_basis": "published",
+      "collected_at": "2026-12-10T14:12:04.924Z",
+      "title_en": "Tesla Full Self-Driving v15: Reality View review, new features explained",
+      "summary_en": "Tesla has officially started rolling out the Full Self-Driving version 15 update, and we were lucky enough to get it in the first wave on Saturday night.",
       "title_ko": null,
       "summary_ko": null,
       "translated_at": null,
