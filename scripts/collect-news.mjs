@@ -187,7 +187,17 @@ function readExisting(file) {
   if (!existsSync(file)) return null;
   const doc = JSON.parse(readFileSync(file, 'utf8'));
   if (!doc || !Array.isArray(doc.items)) throw new Error(`${file}: no items[] array`);
-  const errs = validateDoc(doc);
+  // Derived cluster fields are recomputed by clusterItems below, so a stale/broken cluster_id,
+  // cluster_size or sources must not block the run. Core and translation fields are still validated.
+  const core = {
+    ...doc,
+    items: doc.items.map((it) => {
+      if (!it || typeof it !== 'object') return it;
+      const { cluster_id: _cid, cluster_size: _cs, sources: _src, ...rest } = it;
+      return rest;
+    }),
+  };
+  const errs = validateDoc(core);
   if (errs.length) {
     throw new Error(`${file}: existing file fails validateDoc (${errs.length} error(s)), not merging: ${errs.slice(0, 5).join('; ')}`);
   }

@@ -912,11 +912,9 @@ export default function App() {
       setNewsLoading(true);
       try {
         // news-data 브랜치 JSON 우선, 실패·무효·빈 경우 Worker /news 폴백 (src/newsData.js)
-        // X 게시물(src/xData.js)은 병렬로 받고, 실패하면 조용히 빈 목록으로 둔다
-        // (뉴스 로드가 실패해도 X 탭용 xPosts 는 채워지도록 X 쪽 상태 저장을 따로 연결)
-        const xp = loadXPosts().catch(() => ({ posts: [], ok: false })).then(x => { setXPosts(x.posts); return x; });
-        const [r, x] = await Promise.all([loadNews(), xp]);
-        setNews(attachXReactions(r.news, x.posts));
+        // X 게시물은 아래 별도 effect에서 독립적으로 받는다 (X 대기 없이 뉴스부터 표시)
+        const r = await loadNews();
+        setNews(r.news);
         setBreakingNews(r.breaking);
         setNewsDates(r.dates);
         setNewsMeta({ latestDate: r.latestDate, via: r.via, total: r.total,
@@ -929,6 +927,17 @@ export default function App() {
       }
     };
     load();
+  }, []);
+
+  /* ── X 게시물 로드 (src/xData.js): 뉴스와 독립, 실패하면 조용히 빈 목록 ── */
+  useEffect(() => {
+    let alive = true;
+    loadXPosts().catch(() => ({ posts: [], ok: false })).then(x => {
+      if (!alive) return;
+      setXPosts(Array.isArray(x && x.posts) ? x.posts : []);
+      setXLoaded(true);
+    });
+    return () => { alive = false; };
   }, []);
 
   /* ── 🆕 로보택시 데이터 로드 (v3.2) ── */
@@ -997,7 +1006,10 @@ export default function App() {
   const [activeSection, setActiveSection] = useState("section-overview");
   const [news, setNews]         = useState([]);
   const [xPosts, setXPosts]     = useState([]);
-  const [xArchiveOpen, setXArchiveOpen] = useState(null); // null = 기본값(수집 게시물 있으면 접힘, 없으면 펼침)
+  const [xLoaded, setXLoaded]   = useState(false);
+  const [xArchiveOpen, setXArchiveOpen] = useState(null); // null = 기본값(로딩 중·수집 게시물 있으면 접힘, 로딩 끝나고 0건이면 펼침)
+  // 카드용 목록: 뉴스와 X 반응을 각각 도착하는 대로 합친다
+  const newsWithX = useMemo(() => attachXReactions(news, xPosts), [news, xPosts]);
   const [newsLoading, setNewsLoading] = useState(true);
   const [newsFilter, setNewsFilter]   = useState("전체");
   const [newsDay, setNewsDay]         = useState(-1); // -1 = 전체 기간 (0은 가장 최근 날짜의 실제 newsDates 인덱스라 센티널로 못 씀)
@@ -2228,7 +2240,8 @@ export default function App() {
 
   /* ── X TAB ── */
   const XTab = () => {
-    const archiveOpen = xArchiveOpen === null ? xPosts.length === 0 : xArchiveOpen;
+    // 사용자가 토글했으면 그 선택, 아니면 로딩이 끝나고 수집 게시물이 0건일 때만 펼침
+    const archiveOpen = xArchiveOpen === null ? (xLoaded && xPosts.length === 0) : xArchiveOpen;
     const newsTitle = id => { const a = news.find(n => n.id === id || (n.memberIds || []).includes(id)); return a ? a.titleKo : null; };
     return (
     <div>
@@ -2238,8 +2251,10 @@ export default function App() {
         <div style={{fontFamily:"'Pretendard',sans-serif",fontSize:13,fontWeight:700,color:"var(--text-1)",marginBottom:8}}>
           {"수집된 X 게시물"+(xPosts.length ? " · "+xPosts.length+"건" : "")}
         </div>
-        {xPosts.length === 0 ? (
-          <div style={{fontFamily:"'Pretendard',sans-serif",fontSize:12,color:"var(--text-3)"}}>수집된 X 게시물이 아직 없습니다</div>
+        {!xLoaded ? (
+          <div style={{fontFamily:"'Pretendard',sans-serif",fontSize:12,color:"var(--text-3)"}}>X 게시물을 불러오는 중…</div>
+        ) : xPosts.length === 0 ? (
+          <div style={{fontFamily:"'Pretendard',sans-serif",fontSize:12,color:"var(--text-3)"}}>수집된 X 게시물이 아직 없습니다. 아래 수동 정리 아카이브를 펼쳐 두었습니다.</div>
         ) : (
           <div style={{display:"flex",flexDirection:"column",gap:8}}>
             {xPosts.map(p => {
@@ -2850,7 +2865,7 @@ export default function App() {
                 <div style={{flex:1,height:1,background:"var(--border)"}} />
                 <span style={{fontFamily:"'Pretendard',sans-serif",fontSize:11,fontWeight:700,color:"var(--text-3)",letterSpacing:"0.1em",textTransform:"uppercase"}}>NEWS</span>
               </div>
-              <NewsTab news={news} newsFilter={newsFilter} setNewsFilter={setNewsFilter}
+              <NewsTab news={newsWithX} newsFilter={newsFilter} setNewsFilter={setNewsFilter}
                 newsDay={newsDay} setNewsDay={setNewsDay} newsDates={newsDates}
                 newsLoading={newsLoading} newsMeta={newsMeta} />
             </div>
@@ -2922,7 +2937,7 @@ export default function App() {
                 <div style={{flex:1,height:1,background:"var(--border)"}} />
                 <span style={{fontFamily:"'Pretendard',sans-serif",fontSize:11,fontWeight:700,color:"var(--text-3)",letterSpacing:"0.1em",textTransform:"uppercase"}}>X 발언</span>
               </div>
-              <XTab />
+              {XTab()}
             </div>
           </section>
           <section id="section-ownership" style={{padding:isMobile?"24px 16px":"32px 24px"}}>

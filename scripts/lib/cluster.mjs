@@ -50,19 +50,30 @@ export function bestDate(item) {
 
 const dayNum = (ymd) => Date.parse(`${ymd}T00:00:00Z`) / DAY_MS;
 
-export function pairMatches(a, b) {
+// Per-item features used by the matcher (computed once per item in clusterItems).
+function features(item) {
+  return {
+    source: item.source,
+    nums: numbers(item.title_en),
+    ents: entities(item.title_en),
+    toks: tokenize(item.title_en),
+    day: dayNum(bestDate(item)),
+  };
+}
+
+function featuresMatch(a, b) {
   if (a.source === b.source) return false;
-  const na = numbers(a.title_en);
-  const nb = numbers(b.title_en);
-  if (na.size && nb.size && overlap(na, nb) === 0) return false;
-  if (overlap(entities(a.title_en), entities(b.title_en)) < 1) return false;
-  const ta = tokenize(a.title_en);
-  const tb = tokenize(b.title_en);
-  if (overlap(ta, tb) < 3) return false;
-  const gap = Math.abs(dayNum(bestDate(a)) - dayNum(bestDate(b)));
+  if (a.nums.size && b.nums.size && overlap(a.nums, b.nums) === 0) return false;
+  if (overlap(a.ents, b.ents) < 1) return false;
+  if (overlap(a.toks, b.toks) < 3) return false;
+  const gap = Math.abs(a.day - b.day);
   if (!(gap <= 2)) return false;
-  const j = jaccard(ta, tb);
+  const j = jaccard(a.toks, b.toks);
   return gap <= 1 ? j >= 0.30 : j >= 0.40;
+}
+
+export function pairMatches(a, b) {
+  return featuresMatch(features(a), features(b));
 }
 
 function processingOrder(a, b) {
@@ -79,15 +90,40 @@ function processingOrder(a, b) {
 
 export function clusterItems(items) {
   const list = Array.isArray(items) ? items : [];
-  const order = list.map((it, idx) => ({ it, idx, d: bestDate(it) })).sort(processingOrder);
-  const clusters = []; // each: array of entries in processing order
+  const order = list.map((it, idx) => ({ it, idx, d: bestDate(it), f: features(it) })).sort(processingOrder);
+  order.forEach((e, pos) => { e.pos = pos; });
+  // A member farther than 2 days from e can never match it, so such clusters are skipped early.
+  const fits = (c, e) => c.every((m) => Math.abs(m.f.day - e.f.day) <= 2) && c.every((m) => featuresMatch(m.f, e.f));
+
+  // 1) Seed: previous groups (same input cluster_id) with >= 2 members that still all match pairwise.
+  const prevGroups = new Map();
   for (const e of order) {
-    const home = clusters.find((c) => c.every((m) => pairMatches(m.it, e.it)));
+    const cid = e.it.cluster_id;
+    if (typeof cid !== 'string') continue;
+    if (!prevGroups.has(cid)) prevGroups.set(cid, []);
+    prevGroups.get(cid).push(e); // processing order, so g[0] is the group's first member
+  }
+  const clusters = []; // creation order; seeds first (by their first member's processing position)
+  const placed = new Set();
+  const seeds = [...prevGroups.values()]
+    .filter((g) => g.length >= 2 && g.every((a, i) => g.slice(i + 1).every((b) => featuresMatch(a.f, b.f))))
+    .sort((a, b) => a[0].pos - b[0].pos);
+  for (const g of seeds) {
+    clusters.push([...g]);
+    for (const e of g) placed.add(e);
+  }
+
+  // 2) Remaining items in processing order: first complete-link cluster (creation order), else a new one.
+  for (const e of order) {
+    if (placed.has(e)) continue;
+    const home = clusters.find((c) => fits(c, e));
     if (home) home.push(e);
     else clusters.push([e]);
   }
+
   const out = new Array(list.length);
-  for (const c of clusters) {
+  for (const cl of clusters) {
+    const c = cl.sort((a, b) => a.pos - b.pos); // members in processing order (representative rule below)
     const ids = new Set(c.map((m) => m.it.id));
     const prev = c.find((m) => typeof m.it.cluster_id === 'string' && ids.has(m.it.cluster_id));
     const repId = prev ? prev.it.cluster_id : c[0].it.id;

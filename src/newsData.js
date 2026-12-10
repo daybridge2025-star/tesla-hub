@@ -10,20 +10,27 @@ const DAY_MS = 86400000;
 const KST_OFFSET_MS = 9 * 3600000;
 
 /* 날짜 내림차순 → 임팩트 내림차순 (NewsTab은 이 정렬을 전제로 그룹을 만든다) */
-function finish(news) {
-  const sorted = [...news].sort((a, b) =>
-    (a.date < b.date ? 1 : a.date > b.date ? -1 : 0) || ((b.impact || 0) - (a.impact || 0)));
-  const dates = [...new Set(sorted.map((n) => n.date).filter(Boolean))].sort().reverse();
+const byDateImpact = (a, b) =>
+  (a.date < b.date ? 1 : a.date > b.date ? -1 : 0) || ((b.impact || 0) - (a.impact || 0));
+
+/* news = shown cards. all = every item in the window (incl. hidden cluster members), used for
+   dates / latestDate / breaking; cardOf maps such an item to the card that represents it. */
+function finish(news, all = news, cardOf = (n) => n) {
+  const sorted = [...news].sort(byDateImpact);
+  const dates = [...new Set(all.map((n) => n.date).filter(Boolean))].sort().reverse();
   const latestDate = dates[0] || null;
-  // breaking: impact 5 only, within latestDate and the day before, at most 3
+  // breaking: impact 5 only, within latestDate and the day before, at most 3 (distinct cards)
   const breakFrom = latestDate ? shiftDate(latestDate, -1) : null;
-  return {
-    news: sorted,
-    breaking: breakFrom ? sorted.filter((n) => n.impact === 5 && n.date >= breakFrom).slice(0, 3) : [],
-    dates,
-    latestDate,
-    total: sorted.length,
-  };
+  const breaking = [];
+  if (breakFrom) {
+    for (const n of [...all].sort(byDateImpact)) {
+      if (breaking.length >= 3) break;
+      if (n.impact !== 5 || !(n.date >= breakFrom)) continue;
+      const c = cardOf(n);
+      if (c && !breaking.includes(c)) breaking.push(c);
+    }
+  }
+  return { news: sorted, breaking, dates, latestDate, total: sorted.length };
 }
 
 /* YYYY-MM-DD + n days (UTC calendar arithmetic, no timezone involved) */
@@ -52,34 +59,49 @@ export function normalizeBranchDoc(doc) {
   // keep only the last 30 days counted from the newest article date (latestDate - 29 .. latestDate)
   const from = latest ? shiftDate(latest, -(NEWS_WINDOW_DAYS - 1)) : "";
   const inWindow = valid.filter((it) => it.date >= from);
-  // event clusters: a member whose representative is also in the window is folded into the representative card
-  const winIds = new Set(inWindow.map((it) => it.id));
-  const isFolded = (it) => typeof it.cluster_id === "string" && it.cluster_id !== it.id && winIds.has(it.cluster_id);
-  const members = new Map();
-  for (const it of inWindow) if (isFolded(it)) {
-    if (!members.has(it.cluster_id)) members.set(it.cluster_id, []);
-    members.get(it.cluster_id).push(it.id);
+  // event clusters: group window items by cluster_id (or id). One card per group.
+  const keyOf = (it) => (typeof it.cluster_id === "string" && it.cluster_id.length > 0 ? it.cluster_id : it.id);
+  const groups = new Map();
+  for (const it of inWindow) {
+    const k = keyOf(it);
+    if (!groups.has(k)) groups.set(k, []);
+    groups.get(k).push(it);
   }
-  return finish(inWindow.filter((it) => !isFolded(it)).map((it) => ({
-    id: it.id,
-    date: it.date,
-    source: it.source,
-    sourceUrl: it.url,
-    titleKo: it.title_ko ?? it.title_en,
-    titleEn: it.title_en,
-    summaryKo: it.summary_ko ?? it.summary_en ?? "",
-    category: it.category,
-    impact: it.impact,
-    sentiment: it.sentiment,
-    translated: it.title_ko != null,
-    publishedAt: it.published_at ?? null,
-    collectedAt: it.collected_at ?? null,
-    clusterSize: 1 + (members.get(it.id) || []).length,
-    memberIds: [it.id, ...(members.get(it.id) || [])],
-    sources: Array.isArray(it.sources) && it.sources.length >= 2
-      ? it.sources.map((s) => ({ id: s.id, source: s.source, url: s.url }))
-      : [],
-  })));
+  const cardByKey = new Map();
+  for (const [k, g] of groups) {
+    const ordered = [...g].sort(byDateId);
+    // original representative if it is in the window, else the earliest member (date, then id)
+    const rep = g.find((it) => it.id === k) || ordered[0];
+    const members = [rep, ...ordered.filter((it) => it !== rep)];
+    // sources are rebuilt from member records (the doc's sources field is not trusted)
+    const sources = members
+      .filter((it) => typeof it.url === "string" && it.url.startsWith("https://")
+        && typeof it.source === "string" && it.source.length > 0)
+      .map((it) => ({ id: it.id, source: it.source, url: it.url }));
+    cardByKey.set(k, {
+      id: rep.id,
+      date: rep.date,
+      source: rep.source,
+      sourceUrl: rep.url,
+      titleKo: rep.title_ko ?? rep.title_en,
+      titleEn: rep.title_en,
+      summaryKo: rep.summary_ko ?? rep.summary_en ?? "",
+      category: rep.category,
+      impact: rep.impact,
+      sentiment: rep.sentiment,
+      translated: rep.title_ko != null,
+      publishedAt: rep.published_at ?? null,
+      collectedAt: rep.collected_at ?? null,
+      clusterSize: members.length,
+      memberIds: members.map((it) => it.id),
+      sources: sources.length >= 2 ? sources : [],
+    });
+  }
+  return finish([...cardByKey.values()], inWindow, (it) => cardByKey.get(keyOf(it)));
+}
+
+function byDateId(a, b) {
+  return (a.date < b.date ? -1 : a.date > b.date ? 1 : 0) || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
 }
 
 export function normalizeWorkerResponse(data) {
