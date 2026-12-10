@@ -14,18 +14,44 @@ function finish(news) {
   const sorted = [...news].sort((a, b) =>
     (a.date < b.date ? 1 : a.date > b.date ? -1 : 0) || ((b.impact || 0) - (a.impact || 0)));
   const dates = [...new Set(sorted.map((n) => n.date).filter(Boolean))].sort().reverse();
+  const latestDate = dates[0] || null;
+  // breaking: impact 5 only, within latestDate and the day before, at most 3
+  const breakFrom = latestDate ? shiftDate(latestDate, -1) : null;
   return {
     news: sorted,
-    breaking: sorted.filter((n) => n.impact === 5).slice(0, 3),
+    breaking: breakFrom ? sorted.filter((n) => n.impact === 5 && n.date >= breakFrom).slice(0, 3) : [],
     dates,
-    latestDate: dates[0] || null,
+    latestDate,
     total: sorted.length,
   };
 }
 
+/* YYYY-MM-DD + n days (UTC calendar arithmetic, no timezone involved) */
+function shiftDate(dateStr, n) {
+  const [y, m, d] = dateStr.split("-").map(Number);
+  return new Date(Date.UTC(y, m - 1, d) + n * DAY_MS).toISOString().slice(0, 10);
+}
+
+function isValidDate(v) {
+  return typeof v === "string" && DATE_RE.test(v) && !Number.isNaN(Date.parse(v + "T00:00:00Z"));
+}
+
+/* branch item: id / title_en must be non-empty strings, date must be YYYY-MM-DD */
+function isValidBranchItem(it) {
+  return !!it && typeof it === "object"
+    && typeof it.id === "string" && it.id.length > 0
+    && typeof it.title_en === "string" && it.title_en.length > 0
+    && isValidDate(it.date);
+}
+
+export const NEWS_WINDOW_DAYS = 30;
+
 export function normalizeBranchDoc(doc) {
-  const items = doc && Array.isArray(doc.items) ? doc.items : [];
-  return finish(items.filter(Boolean).map((it) => ({
+  const valid = (doc && Array.isArray(doc.items) ? doc.items : []).filter(isValidBranchItem);
+  const latest = valid.reduce((m, it) => (it.date > m ? it.date : m), "");
+  // keep only the last 30 days counted from the newest article date (latestDate - 29 .. latestDate)
+  const from = latest ? shiftDate(latest, -(NEWS_WINDOW_DAYS - 1)) : "";
+  return finish(valid.filter((it) => it.date >= from).map((it) => ({
     id: it.id,
     date: it.date,
     source: it.source,
@@ -37,13 +63,14 @@ export function normalizeBranchDoc(doc) {
     impact: it.impact,
     sentiment: it.sentiment,
     translated: it.title_ko != null,
+    publishedAt: it.published_at ?? null,
     collectedAt: it.collected_at ?? null,
   })));
 }
 
 export function normalizeWorkerResponse(data) {
   const items = data && Array.isArray(data.news) ? data.news : [];
-  return finish(items.filter(Boolean).map((n) => ({
+  return finish(items.filter((n) => n && isValidDate(n.date)).map((n) => ({
     id: n.id,
     date: n.date,
     source: n.source,
@@ -55,6 +82,7 @@ export function normalizeWorkerResponse(data) {
     impact: n.impact,
     sentiment: n.sentiment,
     translated: true,
+    publishedAt: null,
     collectedAt: n.collectedAt ?? null,
   })));
 }
@@ -100,7 +128,9 @@ export async function loadNews(fetchFn = fetch) {
     const doc = await fetchJson(fetchFn, BRANCH_NEWS_URL);
     if (!doc || doc.schema !== BRANCH_SCHEMA) throw new Error("invalid schema");
     if (!Array.isArray(doc.items) || doc.items.length === 0) throw new Error("empty items");
-    return { ...normalizeBranchDoc(doc), via: "branch" };
+    const r = normalizeBranchDoc(doc);
+    if (r.total === 0) throw new Error("no valid items");
+    return { ...r, via: "branch" };
   } catch (e) {
     branchErr = e;
   }

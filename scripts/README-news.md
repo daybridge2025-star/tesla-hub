@@ -17,7 +17,19 @@ node scripts/collect-news.mjs --out data/news.json --seed-snapshot worker_news.j
 
 - `--since`: published_at의 KST 날짜가 이 날짜 이상인 RSS 항목만 추가합니다. 지정하면 Not a Tesla App은 여러 페이지를, Teslarati는 WordPress API를 사용합니다.
 - `--prune-days N`: N일보다 오래된 항목을 정리합니다(기본은 정리하지 않음).
-- 종료 코드: 0 저장, 1 모든 소스 실패(파일 유지), 2 검증 오류(파일 유지), 3 인자 오류 또는 기존 파일을 읽을 수 없음(파일 유지).
+- 종료 코드
+  - 0: 저장했거나, 항목 변화가 없어 파일을 그대로 두었습니다("no item changes" 출력).
+  - 1: 모든 소스가 실패했습니다(파일 유지).
+  - 2: 새로 만든 문서가 검증(validateDoc)을 통과하지 못했습니다(파일 유지).
+  - 3: 인자 오류이거나, 기존 `--out` 파일을 읽을 수 없거나 검증에 실패했습니다(번역을 보존하기 위해 병합하지 않고 파일 유지).
+
+## 수집 동작
+
+- **변화 없음**: 항목의 id 집합과 각 항목의 내용이 기존 파일과 같으면 파일을 다시 쓰지 않습니다. `source_status`나 `generated_at`만 바뀌는 경우에도 쓰지 않으므로, 워크플로가 매번 커밋하지 않습니다.
+- **피드 검증**: HTTP 200이어도 본문에 `<rss`, `<channel`, `<feed`가 없으면 그 소스를 실패("not a feed")로 처리합니다.
+- **curl 폴백**: Node fetch가 HTTP 403을 받으면 같은 URL을 `curl`로 한 번 다시 요청합니다(셸을 거치지 않고 인자 배열로 실행). Electrek은 Node fetch에는 403을, 같은 UA의 curl에는 200을 주는 것이 관찰되었습니다(TLS 지문 차단으로 추정). 성공하면 `source_status`에 `via: "curl"`이 붙고, curl이 없거나 실패하면 원래의 `HTTP 403`을 기록합니다.
+- **Not a Tesla App**: `?page=N`이 사실상 무시되어 같은 항목이 반복되므로, 새 id를 하나도 주지 않는 페이지를 만나면 즉시 멈춥니다.
+- **Teslarati (`--since`)**: WordPress `after`는 사이트 현지 시각 기준이라 KST 첫날 일부가 빠질 수 있습니다. 그래서 `after`에는 since 하루 전 날짜를 보내고, 받은 항목을 KST 날짜로 다시 잘라 냅니다. 뒷페이지 JSON이 잘못되면 앞 페이지에서 받은 항목은 유지하고 `source_status.error`에 기록합니다.
 - 테스트: `python -I run_tests.py` (fixture만 사용하며 네트워크에 접속하지 않습니다).
 
 ## 스키마 (`teslahub-news/v1`)

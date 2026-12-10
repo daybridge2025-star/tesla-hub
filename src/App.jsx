@@ -720,7 +720,7 @@ const NewsTab = ({news, newsFilter, setNewsFilter, newsDay, setNewsDay, newsDate
         display:"flex",justifyContent:"space-between",alignItems:"center",
         background:"var(--card-overlay)"}}>
         <span style={{fontFamily:"'JetBrains Mono',monospace",fontSize:10,color:"var(--text-3)"}}>
-          {n.date} {n.collectedAt ? new Date(n.collectedAt).toLocaleTimeString("ko-KR",{hour:"2-digit",minute:"2-digit"})+" KST" : ""}
+          {n.date} {(n.publishedAt || n.collectedAt) ? new Date(n.publishedAt || n.collectedAt).toLocaleTimeString("ko-KR",{hour:"2-digit",minute:"2-digit",timeZone:"Asia/Seoul"})+" KST" : ""}
         </span>
         {n.sourceUrl && (
           <a href={n.sourceUrl} target="_blank" rel="noopener noreferrer"
@@ -992,8 +992,8 @@ export default function App() {
   const [instActs,  setInstActs]  = useState(BASE_INST);
 
   /* ── loading/log states ── */
-  const [ld,   setLd]   = useState({perf:false,earnings:false,xpost:false,ownership:false});
-  const [logs, setLogs] = useState({perf:null,earnings:null,xpost:null,ownership:null,stock:null,fsd:null});
+  const [ld,   setLd]   = useState({perf:false});
+  const [logs, setLogs] = useState({perf:null,stock:null});
   const [updateHistory, setUpdateHistory] = useState([]);
 
   /* ── storage ── */
