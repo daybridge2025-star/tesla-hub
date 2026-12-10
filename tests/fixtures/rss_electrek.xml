@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Tesla: Current and upcoming models, prices, specs, and more | Electrek</title>
+	<atom:link href="https://electrek.co/guides/tesla/feed/" rel="self" type="application/rss+xml" />
+	<link>https://electrek.co/guides/tesla/</link>
+	<description>EV and Tesla News, Green Energy, Ebikes, and more</description>
+	<lastBuildDate>Wed, 09 Dec 2026 15:35:22 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.1.5</generator>
+
+<image>
+	<url>https://electrek.co/wp-content/uploads/sites/3/2017/03/electrek.png?w=32</url>
+	<title>Tesla: Current and upcoming models, prices, specs, and more | Electrek</title>
+	<link>https://electrek.co/guides/tesla/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+<site xmlns="com-wordpress:feed-additions:1">147888724</site>	<item>
+		<title>Tesla is installing 372 Megapacks in a 1.4 GWh Dutch grid battery</title>
+		<link>https://electrek.co/2026/12/09/tesla-megapack-netherlands-mufasa-1-4-gwh-battery/</link>
+					<comments>https://electrek.co/2026/12/09/tesla-megapack-netherlands-mufasa-1-4-gwh-battery/#comments</comments>
+		
+		<dc:creator><![CDATA[Fred Lambert]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 15:35:20 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[energy storage]]></category>
+		<category><![CDATA[europe]]></category>
+		<category><![CDATA[Tesla]]></category>
+		<category><![CDATA[Tesla Megapack]]></category>
+		<guid isPermaLink="false">https://electrek.co/?p=499866</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://electrek.co/wp-content/uploads/sites/3/2026/12/tesla-megapack-mufasa-vlissingen.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">The Netherlands’ biggest grid battery is taking shape in the port of Vlissingen, and it runs on 372 Tesla Megapacks. Project Mufasa is rated at 350 MW / 1.4 GWh and should come online in 2027.</p>
+
+
+
+<p class="wp-block-paragraph">And Tesla isn’t only shipping batteries. It’s running the whole job, from engineering to construction, at a time when Chinese suppliers hold the top three spots in Europe’s storage market.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="energy-storage,tesla,tesla-megapack" data-layer-viewtype="taxonomy-ninetofive_guides" data-post-id="499866" href="https://electrek.co/2026/12/09/tesla-megapack-netherlands-mufasa-1-4-gwh-battery/#more-499866" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://electrek.co/2026/12/09/tesla-megapack-netherlands-mufasa-1-4-gwh-battery/feed/</wfw:commentRss>
+			<slash:comments>19</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">499866</post-id>	</item>
+<item>
+		<title>Tesla&#8217;s 4680 battery chief exits as cells hold back vehicle production</title>
+		<link>https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/</link>
+					<comments>https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/#comments</comments>
+		
+		<dc:creator><![CDATA[Fred Lambert]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 00:34:13 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[4680]]></category>
+		<category><![CDATA[battery technology]]></category>
+		<category><![CDATA[Tesla]]></category>
+		<category><![CDATA[Tesla Cybertruck]]></category>
+		<guid isPermaLink="false">https://electrek.co/?p=499753</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://electrek.co/wp-content/uploads/sites/3/2016/03/img_1665-e1457955946161.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Tesla has lost the executive in charge of its in-house 4680 battery cells, the same cells the company says it needs more of to build more cars.</p>
+
+
+
+<p class="wp-block-paragraph">Bloomberg reported Monday that Bonne Eggleston, Tesla’s vice president of 4680 batteries, quietly left roughly a month ago, citing people familiar with the matter. Neither Eggleston nor Tesla commented on the report.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="tesla" data-layer-viewtype="taxonomy-ninetofive_guides" data-post-id="499753" href="https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/#more-499753" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/feed/</wfw:commentRss>
+			<slash:comments>97</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">499753</post-id>	</item>
+<item>
+		<title>Tesla&#8217;s 2026 Holiday Update bundles FSD v15, Grok for older Model 3/Y</title>
+		<link>https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/</link>
+					<comments>https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/#comments</comments>
+		
+		<dc:creator><![CDATA[Fred Lambert]]></dc:creator>
+		<pubDate>Tue, 08 Dec 2026 21:07:06 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Full Self-Driving]]></category>
+		<category><![CDATA[Grok]]></category>
+		<category><![CDATA[Tesla]]></category>
+		<category><![CDATA[Tesla FSD]]></category>
+		<category><![CDATA[Tesla Model 3]]></category>
+		<category><![CDATA[Tesla Model Y]]></category>
+		<category><![CDATA[Tesla software update]]></category>
+		<guid isPermaLink="false">https://electrek.co/?p=499678</guid>
+
+					<description><![CDATA[<div class="feat-image"><img src="https://electrek.co/wp-content/uploads/sites/3/2026/12/tesla-holiday-update-2026-featured.jpg?quality=82&#038;strip=all&#038;w=1600" /></div><p class="wp-block-paragraph">Tesla has unveiled its 2026 Holiday Update, and “Full Self-Driving” v15 sits at the top of the list. Older Model 3 and Model Y vehicles with Intel chips also finally get Grok.</p>
+
+
+
+<p class="wp-block-paragraph">The package is bigger than last year’s. Beyond the games and Santa Mode, it adds an XL font, touchscreen seat and mirror controls, and a rear display you can switch off entirely.</p>
+
+
+
+ <a data-layer-pagetype="post" data-layer-postcategory="full-self-driving-fsd,tesla" data-layer-viewtype="taxonomy-ninetofive_guides" data-post-id="499678" href="https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/#more-499678" class="more-link">more…</a>]]></description>
+		
+					<wfw:commentRss>https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/feed/</wfw:commentRss>
+			<slash:comments>29</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">499678</post-id>	</item>
+</channel>
+</rss>

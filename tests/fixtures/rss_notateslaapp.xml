@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Not a Tesla App</title>
+		<atom:link href="https://www.notateslaapp.com/rss" rel="self" type="application/rss+xml" />
+		<link>https://www.notateslaapp.com</link>
+		<description>Not a Tesla App - News and Software Update Release Notes</description>
+		<lastBuildDate>Thu, 10 Dec 2026 01:57:41 +0000</lastBuildDate>
+		<language>en</language>
+
+					<item>
+				<title>Tesla’s 2026 Holiday Update Adds Live Scores &amp; New Layout to SiriusXM</title>
+				<link>https://www.notateslaapp.com/news/5167/teslas-2026-holiday-update-adds-live-scores-to-siriusxm</link>
+				<guid isPermaLink="true">https://www.notateslaapp.com/news/5167/teslas-2026-holiday-update-adds-live-scores-to-siriusxm</guid>
+				<pubDate>Wed, 09 Dec 2026 22:22:00 +0000</pubDate>
+
+				<description>
+					<![CDATA[Tesla’s 2026 Holiday Update gives SiriusXM Sports a new layout and live scores during games. Here’s what to expect on Intel and AMD vehicles. <a href="https://www.notateslaapp.com/news/5167/teslas-2026-holiday-update-adds-live-scores-to-siriusxm">Read More</a>]]>
+				</description>
+
+															<media:content url="https://www.notateslaapp.com/img/containers/article_images/2024/siriusxm-tesla-for-you.jpg/95f9ec58ea347727a4ecd2a5c5d696c1/siriusxm-tesla-for-you.jpg" type="image/jpeg" expression="full" width="1200" height="675">
+							<media:description type="plain"><![CDATA[Tesla’s 2026 Holiday Update Adds Live Scores &amp; New Layout to SiriusXM]]></media:description>
+						</media:content>
+												</item>
+<item>
+				<title>Tesla Starts Rolling Out FSD V15.1 to Employees, Adds Support Model 3 and Cybertruck [VIDEO]</title>
+				<link>https://www.notateslaapp.com/news/5166/tesla-starts-rolling-out-fsd-v151-to-employees-adds-support-for-other-models</link>
+				<guid isPermaLink="true">https://www.notateslaapp.com/news/5166/tesla-starts-rolling-out-fsd-v151-to-employees-adds-support-for-other-models</guid>
+				<pubDate>Wed, 09 Dec 2026 21:33:00 +0000</pubDate>
+
+				<description>
+					<![CDATA[FSD v15.1 is rolling out to Tesla employees with software update 2026.44.25.5, with Reality View now running on vehicles other than the Model Y. <a href="https://www.notateslaapp.com/news/5166/tesla-starts-rolling-out-fsd-v151-to-employees-adds-support-for-other-models">Read More</a>]]>
+				</description>
+
+															<media:content url="https://www.notateslaapp.com/img/containers/article_images/2026/cybertruck-fsd-v151.webp/f9a846094fe9698ef2d3a039af3d2d16/cybertruck-fsd-v151.jpg" type="image/jpeg" expression="full" width="1200" height="1158">
+							<media:description type="plain"><![CDATA[Tesla Starts Rolling Out FSD V15.1 to Employees, Adds Support Model 3 and Cybertruck [VIDEO]]]></media:description>
+						</media:content>
+												</item>
+<item>
+				<title>Rivian Autonomy &amp; AI Day 2026 Recap: Point to Point Self-Driving, D2 Robotaxis, Claude &amp; More</title>
+				<link>https://www.notateslaapp.com/news/5165/rivian-autonomy-ai-day-2026-recap-point-to-point-self-driving-d2-robotaxis-claude-more</link>
+				<guid isPermaLink="true">https://www.notateslaapp.com/news/5165/rivian-autonomy-ai-day-2026-recap-point-to-point-self-driving-d2-robotaxis-claude-more</guid>
+				<pubDate>Wed, 09 Dec 2026 20:34:00 +0000</pubDate>
+
+				<description>
+					<![CDATA[Rivian’s Autonomy & AI Day brought a Point to Point timeline, the D2 Uber robotaxi, Claude in the car, and more. Here’s everything that was announced. <a href="https://www.notateslaapp.com/news/5165/rivian-autonomy-ai-day-2026-recap-point-to-point-self-driving-d2-robotaxis-claude-more">Read More</a>]]>
+				</description>
+
+															<media:content url="https://www.notateslaapp.com/img/containers/article_images/2026/rivian-autonomy-&amp;-ai-day-2026-_-livestream-15-2-screenshot.webp/2e7e1f457bf5fac8dd1388874528fd13/rivian-autonomy-&amp;-ai-day-2026-_-livestream-15-2-screenshot.jpg" type="image/jpeg" expression="full" width="1200" height="675">
+							<media:description type="plain"><![CDATA[Rivian Autonomy &amp; AI Day 2026 Recap: Point to Point Self-Driving, D2 Robotaxis, Claude &amp; More]]></media:description>
+						</media:content>
+												</item>
+</channel>
+</rss>

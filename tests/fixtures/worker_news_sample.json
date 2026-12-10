@@ -1,0 +1,78 @@
+{
+ "news": [
+  {
+   "id": "news_2026-11-27_1795752177426_0",
+   "collectedAt": "2026-11-27T04:02:57.426Z",
+   "date": "2026-11-27",
+   "source": "Electrek",
+   "sourceUrl": "https://electrek.co/2026/11/24/tesla-spacex-merger-year-end-deadline-new-congress/",
+   "titleEn": "Tesla (TSLA), SpaceX race for year-end merger deal before new Congress",
+   "titleKo": "테슬라-스페이스X, 새 의회 출범 전 연말까지 합병 합의 추진",
+   "summaryKo": "파이낸셜타임스에 따르면 테슬라와 스페이스X가 12월 31일까지 전량 주식교환 방식의 합병에 합의하기 위해 협상을 벌이고 있다. 이는 민주당이 머스크의 기업들을 조사하겠다고 예고한 새 의회가 1월 3일 출범하기 전에 거래를 마무리하려는 움직임이다. 양측 협상 이사 중 테슬라 측 3명 중 2명은 머스크의 1조 달러 보상안을 설계한 인물로 알려졌다.",
+   "category": "기타",
+   "impact": 4,
+   "sentiment": "neutral"
+  },
+  {
+   "id": "news_2026-11-27_1795752177426_1",
+   "collectedAt": "2026-11-27T04:02:57.426Z",
+   "date": "2026-11-27",
+   "source": "Electrek",
+   "sourceUrl": "https://electrek.co/2026/11/25/tesla-emag-germany-machining-company-optimus/",
+   "titleEn": "Tesla quietly sets up a company at German machine maker EMAG’s HQ",
+   "titleKo": "테슬라, 독일 머신메이커 EMAG 본사에 신설 법인 설립 포착",
+   "summaryKo": "테슬라가 독일 EMAG의 본사 주소를 사업장으로 하는 신규 법인을 등록한 사실이 확인됐다. EMAG는 휴머노이드 로봇 기어 생산에 쓰이는 공작기계를 제조하는 회사다. 양사 모두 거래를 공식 확인하지 않았지만, 이는 테슬라의 옵티머스 대량생산 추진과 맞물려 주목받고 있다.",
+   "category": "Optimus",
+   "impact": 3,
+   "sentiment": "bullish"
+  },
+  {
+   "id": "news_2026-11-21_1795244821325_0",
+   "collectedAt": "2026-11-21T07:07:01.325Z",
+   "date": "2026-11-21",
+   "source": "Not a Tesla App",
+   "sourceUrl": "https://www.notateslaapp.com/news/5047/tesla-assisted-driving-approved-in-italy-12th-eu-country",
+   "titleEn": "Tesla Assisted Driving Approved in Italy, 12th EU Country",
+   "titleKo": "테슬라 '어시스티드 드라이빙', 이탈리아서 승인...EU 12번째 국가",
+   "summaryKo": "이탈리아가 테슬라의 어시스티드 드라이빙(TAD)을 승인하며 유럽연합 내 12번째 승인 국가가 됐다. 오는 12월 EU 전역 투표를 앞둔 가운데, 역내 전면 승인을 위해서는 최소 15개 회원국이 전체 인구의 65% 이상을 대표하며 찬성해야 한다. 이번 이탈리아 승인은 테슬라의 미국 FSD에 해당하는 TAD 기능이 유럽 전역에서 통일된 방식으로 배포될 가능성을 높이는 신호로 해석된다.",
+   "category": "규제",
+   "impact": 3,
+   "sentiment": "bullish"
+  },
+  {
+   "id": "news_2026-11-17_1794899250865_0",
+   "collectedAt": "2026-11-17T07:07:30.865Z",
+   "date": "2026-11-17",
+   "source": "Teslarati",
+   "sourceUrl": "https://www.teslarati.com/tesla-cybercab-arrives-steep-ownership-fine-print/",
+   "titleEn": "Tesla Cybercab ownership will come with plenty of strings attached",
+   "titleKo": "테슬라 사이버캡, 개인 구매 시작됐지만 소유 조건은 까다롭다",
+   "summaryKo": "테슬라의 2인승 무스티어링휠 로보택시 사이버캡이 텍사스 오스틴 지역의 일부 구매자를 대상으로 개인 구매가 시작됐다. 가격은 2만9990달러로 책정됐지만 랩핑이나 커스터마이징 금지 등 다양한 소유 제약이 포함돼 있다. 기존에는 테슬라 자체 로보택시 차량에만 한정됐던 사이버캡이 처음으로 개인 소유로 전환되면서 '소유'의 의미를 재정의하는 조건들이 논란이 되고 있다.",
+   "category": "로보택시",
+   "impact": 4,
+   "sentiment": "neutral"
+  },
+  {
+   "id": "news_2026-11-11_1794355642313_6",
+   "collectedAt": "2026-11-11T00:07:22.313Z",
+   "date": "2026-11-11",
+   "source": "Not a Tesla App",
+   "sourceUrl": "https://www.notateslaapp.com/news/4980/tesla-explains-why-it-dropped-sunroofs-from-its-vehicles",
+   "titleEn": "Tesla Explains Why It Dropped Sunroofs From Its Vehicles",
+   "titleKo": "테슬라, 선루프 없앤 이유 설명 \"거의 안 써\"",
+   "summaryKo": "테슬라는 개방형 선루프를 장착한 차량 소유자 데이터를 분석한 결과 출시 첫 주 이후에는 선루프를 거의 열지 않는다는 점을 확인했다고 밝혔다. 이에 따라 테슬라는 열고 닫을 수 있는 선루프 대신 열을 더 많이 차단하는 고정식 유리 루프로 전환했다. 테슬라는 이 변경이 비용 절감과 함께 차량 성능 및 단열 효과 개선에도 도움이 된다고 설명했다.",
+   "category": "기타",
+   "impact": 1,
+   "sentiment": "neutral"
+  }
+ ],
+ "breaking": [],
+ "dates": [
+  "2026-11-27",
+  "2026-11-21",
+  "2026-11-17",
+  "2026-11-11"
+ ],
+ "total": 5,
+ "updatedAt": "2026-12-10T13:31:50.372Z"
+}
