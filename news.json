@@ -1,31 +1,87 @@
 {
   "schema": "teslahub-news/v1",
-  "generated_at": "2026-12-10T14:12:04.924Z",
-  "latest_date": "2026-12-10",
-  "total": 225,
-  "pending_translation": 118,
+  "generated_at": "2026-12-10T17:57:47.772Z",
+  "latest_date": "2026-12-11",
+  "total": 228,
+  "pending_translation": 121,
   "source_status": {
     "Electrek": {
       "ok": true,
-      "count": 27,
+      "count": 9,
       "error": null,
-      "fetched_at": "2026-12-10T14:12:07.184Z",
-      "via": "curl"
+      "fetched_at": "2026-12-10T17:57:47.915Z"
     },
     "Not a Tesla App": {
       "ok": true,
-      "count": 53,
+      "count": 18,
       "error": null,
-      "fetched_at": "2026-12-10T14:12:09.213Z"
+      "fetched_at": "2026-12-10T17:57:49.031Z"
     },
     "Teslarati": {
       "ok": true,
-      "count": 45,
+      "count": 14,
       "error": null,
-      "fetched_at": "2026-12-10T14:12:12.514Z"
+      "fetched_at": "2026-12-10T17:58:20.150Z"
     }
   },
   "items": [
+    {
+      "id": "n_f6bb611ad2f35f29",
+      "source": "Teslarati",
+      "url": "https://www.teslarati.com/tesla-expands-driverless-cybercab-robotaxi-miami/",
+      "published_at": "2026-12-10T17:34:48.000Z",
+      "date": "2026-12-11",
+      "date_basis": "published",
+      "collected_at": "2026-12-10T17:57:47.772Z",
+      "title_en": "Tesla expands driverless Cybercab Robotaxi rides to Miami",
+      "summary_en": "Tesla has expanded its Cybercab vehicle to Miami, Florida, marking the second state after Texas that the company has launched its driverless, steering wheel-less and pedal-less vehicle in. Rides launched at 11 a.m.",
+      "title_ko": null,
+      "summary_ko": null,
+      "translated_at": null,
+      "translated_by": null,
+      "category": "로보택시",
+      "impact": 3,
+      "sentiment": "bullish",
+      "origin": "rss"
+    },
+    {
+      "id": "n_2e47ffe129f2e121",
+      "source": "Electrek",
+      "url": "https://electrek.co/2026/12/10/tesla-loses-california-robotaxi-secrecy-fight-cpuc/",
+      "published_at": "2026-12-10T17:24:38.000Z",
+      "date": "2026-12-11",
+      "date_basis": "published",
+      "collected_at": "2026-12-10T17:57:47.772Z",
+      "title_en": "Tesla loses California robotaxi secrecy fight, but the rules don’t even apply to it yet",
+      "summary_en": "California’s utility regulator now requires more robotaxi operators to publish where and when their vehicles can drive themselves, brushing aside Tesla’s argument that this information is a trade secret. But Tesla doesn’t have to publish anything.",
+      "title_ko": null,
+      "summary_ko": null,
+      "translated_at": null,
+      "translated_by": null,
+      "category": "로보택시",
+      "impact": 3,
+      "sentiment": "neutral",
+      "origin": "rss"
+    },
+    {
+      "id": "n_39ad1f36fdfb3318",
+      "source": "Electrek",
+      "url": "https://electrek.co/2026/12/10/elon-musk-spacex-wouldnt-pay-up-tesla-tsla-stock/",
+      "published_at": "2026-12-10T14:43:33.000Z",
+      "date": "2026-12-10",
+      "date_basis": "published",
+      "collected_at": "2026-12-10T17:57:47.772Z",
+      "title_en": "Even Elon Musk’s SpaceX wouldn’t pay up for Tesla (TSLA) stock",
+      "summary_en": "Tesla (TSLA) stock closed at $364.70 on Tuesday, just 2.6% higher than on the same day five years ago. Over those five years, the S&P 500 gained 54%.",
+      "title_ko": null,
+      "summary_ko": null,
+      "translated_at": null,
+      "translated_by": null,
+      "category": "주가",
+      "impact": 3,
+      "sentiment": "neutral",
+      "origin": "rss"
+    },
     {
       "id": "n_ea4d942e1f5402bd",
       "source": "Teslarati",
