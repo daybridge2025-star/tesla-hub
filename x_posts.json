@@ -1,6 +1,6 @@
 {
   "schema": "teslahub-x/v1",
-  "generated_at": "2026-12-11T00:44:00Z",
+  "generated_at": "2026-12-11T07:41:21Z",
   "accounts": [
     "SawyerMerritt",
     "Tesla",
@@ -8,8 +8,34 @@
     "elonmusk",
     "SpaceX"
   ],
-  "total": 11,
+  "total": 13,
   "posts": [
+    {
+      "id": "x_2131244917993222234",
+      "post_id": "2131244917993222234",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-11T04:29:19Z",
+      "date": "2026-12-11",
+      "url": "https://x.com/SawyerMerritt/status/2131244917993222234",
+      "text_ko": "테슬라 로보택시 앱이 마이애미 사이버캡 탑승 서비스 개시 이후 미국 앱스토어 여행 부문 1위에 올랐다.",
+      "related_article_ids": [
+        "n_f6bb611ad2f35f29"
+      ],
+      "collected_at": "2026-12-11T07:41:21Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2131202658601967660",
+      "post_id": "2131202658601967660",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-11T01:41:24Z",
+      "date": "2026-12-11",
+      "url": "https://x.com/SawyerMerritt/status/2131202658601967660",
+      "text_ko": "네바다에서 테슬라 세미 트럭 53대가 새로 포착됐다는 소식.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-11T07:41:21Z",
+      "collected_by": "grok-routine"
+    },
     {
       "id": "x_2131172877269348369",
       "post_id": "2131172877269348369",
