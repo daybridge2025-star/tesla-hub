@@ -1,27 +1,27 @@
 {
   "schema": "teslahub-news/v1",
-  "generated_at": "2026-12-10T17:57:47.772Z",
+  "generated_at": "2026-12-11T14:30:00.244Z",
   "latest_date": "2026-12-11",
   "total": 228,
   "pending_translation": 41,
   "source_status": {
     "Electrek": {
       "ok": true,
-      "count": 9,
+      "count": 7,
       "error": null,
-      "fetched_at": "2026-12-10T17:57:47.915Z"
+      "fetched_at": "2026-12-11T14:30:00.386Z"
     },
     "Not a Tesla App": {
       "ok": true,
-      "count": 18,
+      "count": 15,
       "error": null,
-      "fetched_at": "2026-12-10T17:57:49.031Z"
+      "fetched_at": "2026-12-11T14:30:01.427Z"
     },
     "Teslarati": {
       "ok": true,
-      "count": 14,
+      "count": 10,
       "error": null,
-      "fetched_at": "2026-12-10T17:58:20.150Z"
+      "fetched_at": "2026-12-11T14:30:14.640Z"
     }
   },
   "items": [
@@ -42,7 +42,9 @@
       "category": "로보택시",
       "impact": 3,
       "sentiment": "bullish",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_f6bb611ad2f35f29",
+      "cluster_size": 1
     },
     {
       "id": "n_2e47ffe129f2e121",
@@ -61,7 +63,9 @@
       "category": "로보택시",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_2e47ffe129f2e121",
+      "cluster_size": 1
     },
     {
       "id": "n_39ad1f36fdfb3318",
@@ -80,7 +84,9 @@
       "category": "주가",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_39ad1f36fdfb3318",
+      "cluster_size": 1
     },
     {
       "id": "n_ea4d942e1f5402bd",
@@ -99,7 +105,9 @@
       "category": "기타",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_ea4d942e1f5402bd",
+      "cluster_size": 1
     },
     {
       "id": "n_c5c886a1a178df12",
@@ -118,7 +126,9 @@
       "category": "기타",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_c5c886a1a178df12",
+      "cluster_size": 1
     },
     {
       "id": "n_a513b8ecf4b5dac2",
@@ -137,7 +147,9 @@
       "category": "FSD",
       "impact": 3,
       "sentiment": "bullish",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_a513b8ecf4b5dac2",
+      "cluster_size": 1
     },
     {
       "id": "n_a7c7b2cd34f15012",
@@ -156,7 +168,9 @@
       "category": "로보택시",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_a7c7b2cd34f15012",
+      "cluster_size": 1
     },
     {
       "id": "n_33550db8a4ebf3b8",
@@ -175,7 +189,9 @@
       "category": "FSD",
       "impact": 3,
       "sentiment": "bullish",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_33550db8a4ebf3b8",
+      "cluster_size": 1
     },
     {
       "id": "n_a73b2fab4e73b508",
@@ -194,7 +210,9 @@
       "category": "FSD",
       "impact": 3,
       "sentiment": "bullish",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_a73b2fab4e73b508",
+      "cluster_size": 1
     },
     {
       "id": "n_9e66cb8cf2ec612e",
@@ -213,7 +231,9 @@
       "category": "로보택시",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_9e66cb8cf2ec612e",
+      "cluster_size": 1
     },
     {
       "id": "n_31d0798f72642861",
@@ -232,7 +252,9 @@
       "category": "에너지",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_31d0798f72642861",
+      "cluster_size": 1
     },
     {
       "id": "n_d76ca1f03ef6ba3a",
@@ -251,7 +273,9 @@
       "category": "기타",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_d76ca1f03ef6ba3a",
+      "cluster_size": 1
     },
     {
       "id": "n_ed7cfcfe6b0a574f",
@@ -270,7 +294,9 @@
       "category": "FSD",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_d6b80ee60775bfd7",
+      "cluster_size": 2
     },
     {
       "id": "n_aceabdf6070a9f61",
@@ -289,7 +315,9 @@
       "category": "기타",
       "impact": 3,
       "sentiment": "bearish",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_aceabdf6070a9f61",
+      "cluster_size": 1
     },
     {
       "id": "n_e1d5c893261e6ec9",
@@ -308,7 +336,9 @@
       "category": "FSD",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_ec69417c69f27616",
+      "cluster_size": 2
     },
     {
       "id": "n_ec69417c69f27616",
@@ -327,7 +357,21 @@
       "category": "FSD",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_ec69417c69f27616",
+      "cluster_size": 2,
+      "sources": [
+        {
+          "id": "n_ec69417c69f27616",
+          "source": "Electrek",
+          "url": "https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/"
+        },
+        {
+          "id": "n_e1d5c893261e6ec9",
+          "source": "Not a Tesla App",
+          "url": "https://www.notateslaapp.com/news/5156/tesla-announces-2026-holiday-update-fsd-v15-grok-on-intel-car-decals-more"
+        }
+      ]
     },
     {
       "id": "n_88cffa74f60db881",
@@ -346,7 +390,9 @@
       "category": "기타",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_88cffa74f60db881",
+      "cluster_size": 1
     },
     {
       "id": "n_3be61d426ef9dd7a",
@@ -365,7 +411,9 @@
       "category": "로보택시",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_3be61d426ef9dd7a",
+      "cluster_size": 1
     },
     {
       "id": "n_cdf4522d93f1fafb",
@@ -384,7 +432,9 @@
       "category": "기타",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_cdf4522d93f1fafb",
+      "cluster_size": 1
     },
     {
       "id": "n_c679051c52962afa",
@@ -403,7 +453,9 @@
       "category": "FSD",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_c679051c52962afa",
+      "cluster_size": 1
     },
     {
       "id": "n_d0130bdb8996a588",
@@ -422,7 +474,9 @@
       "category": "기타",
       "impact": 4,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_d0130bdb8996a588",
+      "cluster_size": 1
     },
     {
       "id": "n_7227b031fe2143c0",
@@ -441,7 +495,9 @@
       "category": "규제",
       "impact": 3,
       "sentiment": "bearish",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_7227b031fe2143c0",
+      "cluster_size": 1
     },
     {
       "id": "n_0a1fc445e104cdf8",
@@ -460,7 +516,9 @@
       "category": "머스크발언",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_0a1fc445e104cdf8",
+      "cluster_size": 1
     },
     {
       "id": "n_d6b80ee60775bfd7",
@@ -479,7 +537,21 @@
       "category": "기타",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_d6b80ee60775bfd7",
+      "cluster_size": 2,
+      "sources": [
+        {
+          "id": "n_d6b80ee60775bfd7",
+          "source": "Not a Tesla App",
+          "url": "https://www.notateslaapp.com/news/5150/tesla-teases-its-2026-holiday-update-and-we-could-see-the-feature-list-this-week"
+        },
+        {
+          "id": "n_ed7cfcfe6b0a574f",
+          "source": "Teslarati",
+          "url": "https://www.teslarati.com/tesla-2026-holiday-update-adds-many-new-requested-features-functions/"
+        }
+      ]
     },
     {
       "id": "n_a398224399759ce8",
@@ -498,7 +570,9 @@
       "category": "기타",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_a398224399759ce8",
+      "cluster_size": 1
     },
     {
       "id": "n_cc0426371a9291a6",
@@ -517,7 +591,9 @@
       "category": "로보택시",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_cc0426371a9291a6",
+      "cluster_size": 1
     },
     {
       "id": "n_8dc2cc35eb7b4862",
@@ -536,7 +612,9 @@
       "category": "머스크발언",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_8dc2cc35eb7b4862",
+      "cluster_size": 1
     },
     {
       "id": "n_d02fafbc87bd8c71",
@@ -555,7 +633,9 @@
       "category": "로보택시",
       "impact": 3,
       "sentiment": "bullish",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_d02fafbc87bd8c71",
+      "cluster_size": 1
     },
     {
       "id": "n_15e5c99b8033da0b",
@@ -574,7 +654,9 @@
       "category": "로보택시",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_15e5c99b8033da0b",
+      "cluster_size": 1
     },
     {
       "id": "n_4f9b1888448de4fb",
@@ -593,7 +675,9 @@
       "category": "FSD",
       "impact": 3,
       "sentiment": "bullish",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_4f9b1888448de4fb",
+      "cluster_size": 1
     },
     {
       "id": "n_41b7bad599408985",
@@ -612,7 +696,9 @@
       "category": "기타",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_41b7bad599408985",
+      "cluster_size": 1
     },
     {
       "id": "n_0beb048a84cf123a",
@@ -631,7 +717,9 @@
       "category": "FSD",
       "impact": 3,
       "sentiment": "bullish",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_0beb048a84cf123a",
+      "cluster_size": 1
     },
     {
       "id": "n_f5807b4ea1ec4014",
@@ -650,7 +738,9 @@
       "category": "기타",
       "impact": 4,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_20ec2e47a1458433",
+      "cluster_size": 3
     },
     {
       "id": "n_a90f4c30164f6df8",
@@ -669,7 +759,9 @@
       "category": "주가",
       "impact": 4,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_20ec2e47a1458433",
+      "cluster_size": 3
     },
     {
       "id": "n_20ec2e47a1458433",
@@ -688,7 +780,26 @@
       "category": "주가",
       "impact": 4,
       "sentiment": "bearish",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_20ec2e47a1458433",
+      "cluster_size": 3,
+      "sources": [
+        {
+          "id": "n_20ec2e47a1458433",
+          "source": "Electrek",
+          "url": "https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/"
+        },
+        {
+          "id": "n_a90f4c30164f6df8",
+          "source": "Not a Tesla App",
+          "url": "https://www.notateslaapp.com/news/5141/tesla-spacex-scrap-merger-talks-after-failing-to-reach-agreement-on-valuation"
+        },
+        {
+          "id": "n_f5807b4ea1ec4014",
+          "source": "Teslarati",
+          "url": "https://www.teslarati.com/tesla-spacex-tsla-spcx-call-off-merger-talks-officially/"
+        }
+      ]
     },
     {
       "id": "n_5c7661ac36d1a242",
@@ -707,7 +818,9 @@
       "category": "FSD",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_5c7661ac36d1a242",
+      "cluster_size": 1
     },
     {
       "id": "n_038009325680f544",
@@ -726,7 +839,9 @@
       "category": "로보택시",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_038009325680f544",
+      "cluster_size": 1
     },
     {
       "id": "n_7be4a262445ccf27",
@@ -745,7 +860,9 @@
       "category": "기타",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_7be4a262445ccf27",
+      "cluster_size": 1
     },
     {
       "id": "n_3575c733d6463817",
@@ -764,7 +881,9 @@
       "category": "FSD",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_3575c733d6463817",
+      "cluster_size": 1
     },
     {
       "id": "n_588e584631ba7089",
@@ -783,7 +902,9 @@
       "category": "기타",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_588e584631ba7089",
+      "cluster_size": 1
     },
     {
       "id": "n_7f6f13a1f4a1c52f",
@@ -802,7 +923,9 @@
       "category": "기타",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_7f6f13a1f4a1c52f",
+      "cluster_size": 1
     },
     {
       "id": "n_d1e6d6d7712ff9db",
@@ -821,7 +944,9 @@
       "category": "로보택시",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_d1e6d6d7712ff9db",
+      "cluster_size": 1
     },
     {
       "id": "n_0e1d5b038ed59f66",
@@ -840,7 +965,9 @@
       "category": "규제",
       "impact": 4,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_0e1d5b038ed59f66",
+      "cluster_size": 1
     },
     {
       "id": "n_af4dfc53a9601e76",
@@ -859,7 +986,9 @@
       "category": "에너지",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_8f8e5dd397aea965",
+      "cluster_size": 2
     },
     {
       "id": "n_0cc986643d9a26b6",
@@ -878,7 +1007,9 @@
       "category": "FSD",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_0cc986643d9a26b6",
+      "cluster_size": 1
     },
     {
       "id": "n_bcc9d0261840b77b",
@@ -897,7 +1028,9 @@
       "category": "실적",
       "impact": 4,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_bcc9d0261840b77b",
+      "cluster_size": 1
     },
     {
       "id": "n_8f8e5dd397aea965",
@@ -916,7 +1049,21 @@
       "category": "에너지",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_8f8e5dd397aea965",
+      "cluster_size": 2,
+      "sources": [
+        {
+          "id": "n_8f8e5dd397aea965",
+          "source": "Not a Tesla App",
+          "url": "https://www.notateslaapp.com/news/5135/teslas-mobile-robovan-diner-is-coming-to-superchargers"
+        },
+        {
+          "id": "n_af4dfc53a9601e76",
+          "source": "Teslarati",
+          "url": "https://www.teslarati.com/tesla-robovan-diner-supercharger/"
+        }
+      ]
     },
     {
       "id": "n_5003c6dc2d75d866",
@@ -935,7 +1082,9 @@
       "category": "기타",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_5003c6dc2d75d866",
+      "cluster_size": 1
     },
     {
       "id": "n_cda49973ede47a02",
@@ -954,7 +1103,9 @@
       "category": "규제",
       "impact": 4,
       "sentiment": "bearish",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_cda49973ede47a02",
+      "cluster_size": 1
     },
     {
       "id": "n_1b641ffd3b7123c2",
@@ -973,7 +1124,9 @@
       "category": "기타",
       "impact": 3,
       "sentiment": "bullish",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_1b641ffd3b7123c2",
+      "cluster_size": 1
     },
     {
       "id": "n_2038c4b7b0b9472d",
@@ -992,7 +1145,9 @@
       "category": "FSD",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_2038c4b7b0b9472d",
+      "cluster_size": 1
     },
     {
       "id": "n_487cdc07c180282e",
@@ -1011,7 +1166,9 @@
       "category": "FSD",
       "impact": 3,
       "sentiment": "bullish",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_487cdc07c180282e",
+      "cluster_size": 1
     },
     {
       "id": "n_04c702fbf50a9992",
@@ -1030,7 +1187,9 @@
       "category": "로보택시",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_04c702fbf50a9992",
+      "cluster_size": 1
     },
     {
       "id": "n_d4c5da43bd471a29",
@@ -1049,7 +1208,9 @@
       "category": "머스크발언",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_d4c5da43bd471a29",
+      "cluster_size": 1
     },
     {
       "id": "n_abdfb17b9dc19a46",
@@ -1068,7 +1229,9 @@
       "category": "FSD",
       "impact": 3,
       "sentiment": "bullish",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_abdfb17b9dc19a46",
+      "cluster_size": 1
     },
     {
       "id": "n_62fc9a731afb23b8",
@@ -1087,7 +1250,9 @@
       "category": "FSD",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_62fc9a731afb23b8",
+      "cluster_size": 1
     },
     {
       "id": "n_5a5414a4babcb76c",
@@ -1106,7 +1271,9 @@
       "category": "FSD",
       "impact": 3,
       "sentiment": "bullish",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_5a5414a4babcb76c",
+      "cluster_size": 1
     },
     {
       "id": "n_4309e46f6036092f",
@@ -1125,7 +1292,9 @@
       "category": "로보택시",
       "impact": 3,
       "sentiment": "bullish",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_700db8763541d72f",
+      "cluster_size": 2
     },
     {
       "id": "n_425848f8e4e2c112",
@@ -1144,7 +1313,9 @@
       "category": "기타",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_425848f8e4e2c112",
+      "cluster_size": 1
     },
     {
       "id": "n_dfdeffe955c7a4ac",
@@ -1163,7 +1334,9 @@
       "category": "FSD",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_7db84e9e35b8c823",
+      "cluster_size": 2
     },
     {
       "id": "n_877a83e91906c6ad",
@@ -1182,7 +1355,9 @@
       "category": "실적",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_877a83e91906c6ad",
+      "cluster_size": 1
     },
     {
       "id": "n_7db84e9e35b8c823",
@@ -1201,7 +1376,21 @@
       "category": "FSD",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_7db84e9e35b8c823",
+      "cluster_size": 2,
+      "sources": [
+        {
+          "id": "n_7db84e9e35b8c823",
+          "source": "Not a Tesla App",
+          "url": "https://www.notateslaapp.com/news/5128/musk-says-fsd-transfers-are-coming-back-for-hw3-owners"
+        },
+        {
+          "id": "n_dfdeffe955c7a4ac",
+          "source": "Teslarati",
+          "url": "https://www.teslarati.com/elon-musk-fsd-hw3-upgrade/"
+        }
+      ]
     },
     {
       "id": "n_f7bcb6228a0b4b3a",
@@ -1220,7 +1409,9 @@
       "category": "로보택시",
       "impact": 3,
       "sentiment": "bullish",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_f7bcb6228a0b4b3a",
+      "cluster_size": 1
     },
     {
       "id": "n_713360cfdfd362e9",
@@ -1239,7 +1430,9 @@
       "category": "머스크발언",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_713360cfdfd362e9",
+      "cluster_size": 1
     },
     {
       "id": "n_e240c7fdf051c95d",
@@ -1258,7 +1451,9 @@
       "category": "로보택시",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_e240c7fdf051c95d",
+      "cluster_size": 1
     },
     {
       "id": "n_1c2d8ae8441a5434",
@@ -1277,7 +1472,9 @@
       "category": "FSD",
       "impact": 3,
       "sentiment": "bullish",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_1c2d8ae8441a5434",
+      "cluster_size": 1
     },
     {
       "id": "n_e19be6b956dc1a11",
@@ -1296,7 +1493,9 @@
       "category": "로보택시",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_e19be6b956dc1a11",
+      "cluster_size": 1
     },
     {
       "id": "n_4f480f75cdf7d64e",
@@ -1315,7 +1514,9 @@
       "category": "기타",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_4f480f75cdf7d64e",
+      "cluster_size": 1
     },
     {
       "id": "n_5f8f05d07623fc5b",
@@ -1334,7 +1535,9 @@
       "category": "기타",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_5f8f05d07623fc5b",
+      "cluster_size": 1
     },
     {
       "id": "n_60a623704c7285a9",
@@ -1353,7 +1556,9 @@
       "category": "로보택시",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_60a623704c7285a9",
+      "cluster_size": 1
     },
     {
       "id": "n_3d3c20f900c10cfa",
@@ -1372,7 +1577,9 @@
       "category": "FSD",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_9146c47f3344a430",
+      "cluster_size": 2
     },
     {
       "id": "n_9146c47f3344a430",
@@ -1391,7 +1598,21 @@
       "category": "기타",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_9146c47f3344a430",
+      "cluster_size": 2,
+      "sources": [
+        {
+          "id": "n_9146c47f3344a430",
+          "source": "Electrek",
+          "url": "https://electrek.co/2026/12/03/tesla-ai4-5-chip-cancelled-no-next-car-computer/"
+        },
+        {
+          "id": "n_3d3c20f900c10cfa",
+          "source": "Not a Tesla App",
+          "url": "https://www.notateslaapp.com/news/5124/tesla-reportedly-cancels-next-gen-ai45-fsd-computer"
+        }
+      ]
     },
     {
       "id": "n_71c67b174822dcda",
@@ -1410,7 +1631,9 @@
       "category": "기타",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_71c67b174822dcda",
+      "cluster_size": 1
     },
     {
       "id": "n_2a5439bbd916dd42",
@@ -1429,7 +1652,9 @@
       "category": "기타",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_2a5439bbd916dd42",
+      "cluster_size": 1
     },
     {
       "id": "n_9d8fccce64094dcf",
@@ -1448,7 +1673,9 @@
       "category": "FSD",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_9d8fccce64094dcf",
+      "cluster_size": 1
     },
     {
       "id": "n_109ac907ff5ca85a",
@@ -1467,7 +1694,9 @@
       "category": "에너지",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_109ac907ff5ca85a",
+      "cluster_size": 1
     },
     {
       "id": "n_01ac1f858377e31f",
@@ -1486,7 +1715,9 @@
       "category": "로보택시",
       "impact": 4,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_01ac1f858377e31f",
+      "cluster_size": 1
     },
     {
       "id": "n_324497506045b97b",
@@ -1505,7 +1736,9 @@
       "category": "로보택시",
       "impact": 3,
       "sentiment": "bullish",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_a83be430d3bae093",
+      "cluster_size": 2
     },
     {
       "id": "n_700db8763541d72f",
@@ -1524,7 +1757,21 @@
       "category": "로보택시",
       "impact": 3,
       "sentiment": "bullish",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_700db8763541d72f",
+      "cluster_size": 2,
+      "sources": [
+        {
+          "id": "n_700db8763541d72f",
+          "source": "Not a Tesla App",
+          "url": "https://www.notateslaapp.com/news/5120/tesla-expands-austin-robotaxi-service-area-by-more-than-50"
+        },
+        {
+          "id": "n_4309e46f6036092f",
+          "source": "Teslarati",
+          "url": "https://www.teslarati.com/tesla-expands-austin-robotaxi-geofence-to-include-major-suburbs/"
+        }
+      ]
     },
     {
       "id": "n_20054f2c8cef4c02",
@@ -1543,7 +1790,9 @@
       "category": "기타",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_20054f2c8cef4c02",
+      "cluster_size": 1
     },
     {
       "id": "n_5825de4548f6e241",
@@ -1562,7 +1811,9 @@
       "category": "실적",
       "impact": 4,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_5825de4548f6e241",
+      "cluster_size": 1
     },
     {
       "id": "n_a0cb2b21ee5e8ca4",
@@ -1581,7 +1832,9 @@
       "category": "머스크발언",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_a0cb2b21ee5e8ca4",
+      "cluster_size": 1
     },
     {
       "id": "n_b2524e1d023aa6b6",
@@ -1600,7 +1853,9 @@
       "category": "기타",
       "impact": 3,
       "sentiment": "bullish",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_b2524e1d023aa6b6",
+      "cluster_size": 1
     },
     {
       "id": "n_49c7081f7760f7e7",
@@ -1619,7 +1874,9 @@
       "category": "FSD",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_49c7081f7760f7e7",
+      "cluster_size": 1
     },
     {
       "id": "n_d0c29d81e5136469",
@@ -1638,7 +1895,9 @@
       "category": "기타",
       "impact": 4,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_d0c29d81e5136469",
+      "cluster_size": 1
     },
     {
       "id": "n_a83be430d3bae093",
@@ -1657,7 +1916,21 @@
       "category": "로보택시",
       "impact": 3,
       "sentiment": "bullish",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_a83be430d3bae093",
+      "cluster_size": 2,
+      "sources": [
+        {
+          "id": "n_a83be430d3bae093",
+          "source": "Teslarati",
+          "url": "https://www.teslarati.com/welcome-to-vice-city-tesla-cybercab-gets-a-miami-launch-date/"
+        },
+        {
+          "id": "n_324497506045b97b",
+          "source": "Not a Tesla App",
+          "url": "https://www.notateslaapp.com/news/5121/tesla-to-launch-cybercab-rides-in-miami-on-december-10"
+        }
+      ]
     },
     {
       "id": "n_b8f5cc6ccee450c0",
@@ -1676,7 +1949,9 @@
       "category": "FSD",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_b8f5cc6ccee450c0",
+      "cluster_size": 1
     },
     {
       "id": "n_1ee3d421ea84c394",
@@ -1695,7 +1970,9 @@
       "category": "기타",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_1ee3d421ea84c394",
+      "cluster_size": 1
     },
     {
       "id": "n_983f44c8b7a86d66",
@@ -1714,7 +1991,9 @@
       "category": "FSD",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_983f44c8b7a86d66",
+      "cluster_size": 1
     },
     {
       "id": "n_51bab1c8e026f891",
@@ -1733,7 +2012,9 @@
       "category": "기타",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_51bab1c8e026f891",
+      "cluster_size": 1
     },
     {
       "id": "n_e2fee8d12e11dbc5",
@@ -1752,7 +2033,9 @@
       "category": "FSD",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_e2fee8d12e11dbc5",
+      "cluster_size": 1
     },
     {
       "id": "n_00b8f0f1fdb1907b",
@@ -1771,7 +2054,9 @@
       "category": "기타",
       "impact": 3,
       "sentiment": "bullish",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_00b8f0f1fdb1907b",
+      "cluster_size": 1
     },
     {
       "id": "n_8dc8987da041b206",
@@ -1790,7 +2075,9 @@
       "category": "기타",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_8dc8987da041b206",
+      "cluster_size": 1
     },
     {
       "id": "n_9e0bcae9ac96aaf4",
@@ -1809,7 +2096,9 @@
       "category": "기타",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_9e0bcae9ac96aaf4",
+      "cluster_size": 1
     },
     {
       "id": "n_34696711cf6daaa2",
@@ -1828,7 +2117,9 @@
       "category": "기타",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_34696711cf6daaa2",
+      "cluster_size": 1
     },
     {
       "id": "n_ea8cdaf7301afb30",
@@ -1847,7 +2138,9 @@
       "category": "실적",
       "impact": 4,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_ea8cdaf7301afb30",
+      "cluster_size": 1
     },
     {
       "id": "n_9b535721fd0ebb23",
@@ -1866,7 +2159,9 @@
       "category": "기타",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_9b535721fd0ebb23",
+      "cluster_size": 1
     },
     {
       "id": "n_9439256047a0439c",
@@ -1885,7 +2180,9 @@
       "category": "머스크발언",
       "impact": 3,
       "sentiment": "bearish",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_9439256047a0439c",
+      "cluster_size": 1
     },
     {
       "id": "n_1f527c6ce1b02390",
@@ -1904,7 +2201,9 @@
       "category": "에너지",
       "impact": 3,
       "sentiment": "bullish",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_1f527c6ce1b02390",
+      "cluster_size": 1
     },
     {
       "id": "n_405c4cc261c00253",
@@ -1923,7 +2222,9 @@
       "category": "로보택시",
       "impact": 2,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_405c4cc261c00253",
+      "cluster_size": 1
     },
     {
       "id": "n_e6dcb2e7a92b8a88",
@@ -1942,7 +2243,9 @@
       "category": "규제",
       "impact": 4,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_e6dcb2e7a92b8a88",
+      "cluster_size": 1
     },
     {
       "id": "n_cf53cd86a1c716b9",
@@ -1961,7 +2264,9 @@
       "category": "기타",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_cf53cd86a1c716b9",
+      "cluster_size": 1
     },
     {
       "id": "n_56d3f253940bfba5",
@@ -1980,7 +2285,9 @@
       "category": "FSD",
       "impact": 3,
       "sentiment": "bullish",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_56d3f253940bfba5",
+      "cluster_size": 1
     },
     {
       "id": "n_49bc21c91fee98ae",
@@ -1999,7 +2306,9 @@
       "category": "기타",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_49bc21c91fee98ae",
+      "cluster_size": 1
     },
     {
       "id": "n_28acd5efac19850f",
@@ -2018,7 +2327,9 @@
       "category": "FSD",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_28acd5efac19850f",
+      "cluster_size": 1
     },
     {
       "id": "n_7a62e525d23ef34f",
@@ -2037,7 +2348,9 @@
       "category": "주가",
       "impact": 4,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_7a62e525d23ef34f",
+      "cluster_size": 1
     },
     {
       "id": "n_64688e137e99e6d9",
@@ -2056,7 +2369,9 @@
       "category": "규제",
       "impact": 3,
       "sentiment": "bullish",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_64688e137e99e6d9",
+      "cluster_size": 1
     },
     {
       "id": "n_23ddbc7548995251",
@@ -2075,7 +2390,9 @@
       "category": "기타",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_23ddbc7548995251",
+      "cluster_size": 1
     },
     {
       "id": "n_0ec5225510068f06",
@@ -2094,7 +2411,9 @@
       "category": "에너지",
       "impact": 3,
       "sentiment": "bearish",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_0ec5225510068f06",
+      "cluster_size": 1
     },
     {
       "id": "n_092da38dd0adf1d5",
@@ -2113,7 +2432,9 @@
       "category": "머스크발언",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_092da38dd0adf1d5",
+      "cluster_size": 1
     },
     {
       "id": "n_1109202998257992",
@@ -2132,7 +2453,9 @@
       "category": "기타",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_1109202998257992",
+      "cluster_size": 1
     },
     {
       "id": "n_30d1b99fb8267706",
@@ -2151,7 +2474,9 @@
       "category": "Optimus",
       "impact": 4,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_30d1b99fb8267706",
+      "cluster_size": 1
     },
     {
       "id": "n_257cce541c6a1870",
@@ -2170,7 +2495,9 @@
       "category": "기타",
       "impact": 3,
       "sentiment": "bullish",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_257cce541c6a1870",
+      "cluster_size": 1
     },
     {
       "id": "n_d380e1e4b21ec9f6",
@@ -2189,7 +2516,9 @@
       "category": "Optimus",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_d380e1e4b21ec9f6",
+      "cluster_size": 1
     },
     {
       "id": "n_14e4ed74ba3fb922",
@@ -2208,7 +2537,9 @@
       "category": "주가",
       "impact": 2,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_14e4ed74ba3fb922",
+      "cluster_size": 1
     },
     {
       "id": "n_22a6d946a0629897",
@@ -2228,7 +2559,9 @@
       "impact": 3,
       "sentiment": "bearish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-27_1795752177426_2"
+      "legacy_id": "news_2026-11-27_1795752177426_2",
+      "cluster_id": "n_22a6d946a0629897",
+      "cluster_size": 1
     },
     {
       "id": "n_26ec80e65f376f9f",
@@ -2248,7 +2581,9 @@
       "impact": 1,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-27_1795752177426_13"
+      "legacy_id": "news_2026-11-27_1795752177426_13",
+      "cluster_id": "n_26ec80e65f376f9f",
+      "cluster_size": 1
     },
     {
       "id": "n_2d84f6d5167752ed",
@@ -2268,7 +2603,9 @@
       "impact": 3,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-27_1795752177426_4"
+      "legacy_id": "news_2026-11-27_1795752177426_4",
+      "cluster_id": "n_2d84f6d5167752ed",
+      "cluster_size": 1
     },
     {
       "id": "n_56cc33c6a9532f25",
@@ -2288,7 +2625,9 @@
       "impact": 2,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-27_1795752177426_7"
+      "legacy_id": "news_2026-11-27_1795752177426_7",
+      "cluster_id": "n_56cc33c6a9532f25",
+      "cluster_size": 1
     },
     {
       "id": "n_66df1938267c335e",
@@ -2308,7 +2647,9 @@
       "impact": 2,
       "sentiment": "bullish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-27_1795752177426_5"
+      "legacy_id": "news_2026-11-27_1795752177426_5",
+      "cluster_id": "n_66df1938267c335e",
+      "cluster_size": 1
     },
     {
       "id": "n_87cd49c4a5b0765e",
@@ -2328,7 +2669,9 @@
       "impact": 4,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-27_1795752177426_0"
+      "legacy_id": "news_2026-11-27_1795752177426_0",
+      "cluster_id": "n_87cd49c4a5b0765e",
+      "cluster_size": 1
     },
     {
       "id": "n_89352a3bdb2070b5",
@@ -2348,7 +2691,9 @@
       "impact": 2,
       "sentiment": "bullish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-27_1795752177426_6"
+      "legacy_id": "news_2026-11-27_1795752177426_6",
+      "cluster_id": "n_89352a3bdb2070b5",
+      "cluster_size": 1
     },
     {
       "id": "n_8f87466c05fbebef",
@@ -2368,7 +2713,9 @@
       "impact": 1,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-27_1795752177426_12"
+      "legacy_id": "news_2026-11-27_1795752177426_12",
+      "cluster_id": "n_8f87466c05fbebef",
+      "cluster_size": 1
     },
     {
       "id": "n_a24320438cb9d47b",
@@ -2388,7 +2735,9 @@
       "impact": 2,
       "sentiment": "bullish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-27_1795752177426_9"
+      "legacy_id": "news_2026-11-27_1795752177426_9",
+      "cluster_id": "n_a24320438cb9d47b",
+      "cluster_size": 1
     },
     {
       "id": "n_acca0e9ebf433fd5",
@@ -2408,7 +2757,9 @@
       "impact": 2,
       "sentiment": "bullish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-27_1795752177426_10"
+      "legacy_id": "news_2026-11-27_1795752177426_10",
+      "cluster_id": "n_acca0e9ebf433fd5",
+      "cluster_size": 1
     },
     {
       "id": "n_b16f3049297465b9",
@@ -2428,7 +2779,9 @@
       "impact": 2,
       "sentiment": "bullish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-27_1795752177426_8"
+      "legacy_id": "news_2026-11-27_1795752177426_8",
+      "cluster_id": "n_b16f3049297465b9",
+      "cluster_size": 1
     },
     {
       "id": "n_b21f456cde87de93",
@@ -2448,7 +2801,9 @@
       "impact": 1,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-27_1795752177426_11"
+      "legacy_id": "news_2026-11-27_1795752177426_11",
+      "cluster_id": "n_b21f456cde87de93",
+      "cluster_size": 1
     },
     {
       "id": "n_bc33de8c3f8b641c",
@@ -2468,7 +2823,9 @@
       "impact": 3,
       "sentiment": "bullish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-27_1795752177426_1"
+      "legacy_id": "news_2026-11-27_1795752177426_1",
+      "cluster_id": "n_bc33de8c3f8b641c",
+      "cluster_size": 1
     },
     {
       "id": "n_ff8b84b89670fdd6",
@@ -2488,7 +2845,9 @@
       "impact": 3,
       "sentiment": "bullish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-27_1795752177426_3"
+      "legacy_id": "news_2026-11-27_1795752177426_3",
+      "cluster_id": "n_ff8b84b89670fdd6",
+      "cluster_size": 1
     },
     {
       "id": "n_521e443d9b027b76",
@@ -2507,7 +2866,9 @@
       "category": "기타",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_521e443d9b027b76",
+      "cluster_size": 1
     },
     {
       "id": "n_8b2fdf053b9b35e0",
@@ -2526,7 +2887,9 @@
       "category": "FSD",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_8b2fdf053b9b35e0",
+      "cluster_size": 1
     },
     {
       "id": "n_2b97a551eac2c4cd",
@@ -2545,7 +2908,9 @@
       "category": "기타",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_2b97a551eac2c4cd",
+      "cluster_size": 1
     },
     {
       "id": "n_0411cd3446b5a18c",
@@ -2564,7 +2929,9 @@
       "category": "FSD",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_0411cd3446b5a18c",
+      "cluster_size": 1
     },
     {
       "id": "n_fcd381cb2496d01f",
@@ -2583,7 +2950,9 @@
       "category": "로보택시",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_fcd381cb2496d01f",
+      "cluster_size": 1
     },
     {
       "id": "n_d720d648686abb6e",
@@ -2602,7 +2971,9 @@
       "category": "FSD",
       "impact": 3,
       "sentiment": "neutral",
-      "origin": "rss"
+      "origin": "rss",
+      "cluster_id": "n_d720d648686abb6e",
+      "cluster_size": 1
     },
     {
       "id": "n_08a20d472ab0abe4",
@@ -2622,7 +2993,9 @@
       "impact": 2,
       "sentiment": "bearish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-22_1795306035183_4"
+      "legacy_id": "news_2026-11-22_1795306035183_4",
+      "cluster_id": "n_08a20d472ab0abe4",
+      "cluster_size": 1
     },
     {
       "id": "n_4c52fed102fc51c1",
@@ -2642,7 +3015,9 @@
       "impact": 3,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-22_1795306035183_2"
+      "legacy_id": "news_2026-11-22_1795306035183_2",
+      "cluster_id": "n_4c52fed102fc51c1",
+      "cluster_size": 1
     },
     {
       "id": "n_764e84f5773aa646",
@@ -2662,7 +3037,9 @@
       "impact": 3,
       "sentiment": "bullish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-22_1795306035183_1"
+      "legacy_id": "news_2026-11-22_1795306035183_1",
+      "cluster_id": "n_764e84f5773aa646",
+      "cluster_size": 1
     },
     {
       "id": "n_b2fc919518ec9ca9",
@@ -2682,7 +3059,9 @@
       "impact": 4,
       "sentiment": "bullish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-22_1795306035183_0"
+      "legacy_id": "news_2026-11-22_1795306035183_0",
+      "cluster_id": "n_b2fc919518ec9ca9",
+      "cluster_size": 1
     },
     {
       "id": "n_c353ee7f5d658ab1",
@@ -2702,7 +3081,9 @@
       "impact": 2,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-22_1795306035183_3"
+      "legacy_id": "news_2026-11-22_1795306035183_3",
+      "cluster_id": "n_c353ee7f5d658ab1",
+      "cluster_size": 1
     },
     {
       "id": "n_0148a7fb3d62c592",
@@ -2722,7 +3103,9 @@
       "impact": 3,
       "sentiment": "bullish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-21_1795219651413_1"
+      "legacy_id": "news_2026-11-21_1795219651413_1",
+      "cluster_id": "n_0148a7fb3d62c592",
+      "cluster_size": 1
     },
     {
       "id": "n_030d7537e371b8cc",
@@ -2742,7 +3125,9 @@
       "impact": 1,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-21_1795219651413_5"
+      "legacy_id": "news_2026-11-21_1795219651413_5",
+      "cluster_id": "n_030d7537e371b8cc",
+      "cluster_size": 1
     },
     {
       "id": "n_4e1f82ebc2909749",
@@ -2762,7 +3147,9 @@
       "impact": 3,
       "sentiment": "bullish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-21_1795244821325_0"
+      "legacy_id": "news_2026-11-21_1795244821325_0",
+      "cluster_id": "n_d4b6f3afde46f33c",
+      "cluster_size": 2
     },
     {
       "id": "n_6320db7346a08456",
@@ -2782,7 +3169,9 @@
       "impact": 2,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-21_1795244821325_1"
+      "legacy_id": "news_2026-11-21_1795244821325_1",
+      "cluster_id": "n_6320db7346a08456",
+      "cluster_size": 1
     },
     {
       "id": "n_ad3e3fb8ddc9d7a1",
@@ -2802,7 +3191,9 @@
       "impact": 3,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-21_1795219651413_2"
+      "legacy_id": "news_2026-11-21_1795219651413_2",
+      "cluster_id": "n_ad3e3fb8ddc9d7a1",
+      "cluster_size": 1
     },
     {
       "id": "n_c2732d201eae7eca",
@@ -2822,7 +3213,9 @@
       "impact": 2,
       "sentiment": "bullish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-21_1795219651413_4"
+      "legacy_id": "news_2026-11-21_1795219651413_4",
+      "cluster_id": "n_c2732d201eae7eca",
+      "cluster_size": 1
     },
     {
       "id": "n_cd9a4a990265f795",
@@ -2842,7 +3235,9 @@
       "impact": 3,
       "sentiment": "bearish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-21_1795219651413_3"
+      "legacy_id": "news_2026-11-21_1795219651413_3",
+      "cluster_id": "n_cd9a4a990265f795",
+      "cluster_size": 1
     },
     {
       "id": "n_d4b6f3afde46f33c",
@@ -2862,7 +3257,21 @@
       "impact": 4,
       "sentiment": "bullish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-21_1795219651413_0"
+      "legacy_id": "news_2026-11-21_1795219651413_0",
+      "cluster_id": "n_d4b6f3afde46f33c",
+      "cluster_size": 2,
+      "sources": [
+        {
+          "id": "n_d4b6f3afde46f33c",
+          "source": "Electrek",
+          "url": "https://electrek.co/2026/11/20/tesla-fsd-italy-approval-assisted-driving/"
+        },
+        {
+          "id": "n_4e1f82ebc2909749",
+          "source": "Not a Tesla App",
+          "url": "https://www.notateslaapp.com/news/5047/tesla-assisted-driving-approved-in-italy-12th-eu-country"
+        }
+      ]
     },
     {
       "id": "n_0195aa2d50920246",
@@ -2882,7 +3291,9 @@
       "impact": 4,
       "sentiment": "bearish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-20_1795133243904_1"
+      "legacy_id": "news_2026-11-20_1795133243904_1",
+      "cluster_id": "n_0195aa2d50920246",
+      "cluster_size": 1
     },
     {
       "id": "n_0495e03cd7be8c06",
@@ -2902,7 +3313,9 @@
       "impact": 4,
       "sentiment": "bullish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-20_1795158415594_0"
+      "legacy_id": "news_2026-11-20_1795158415594_0",
+      "cluster_id": "n_0495e03cd7be8c06",
+      "cluster_size": 1
     },
     {
       "id": "n_68c11ab422df029f",
@@ -2922,7 +3335,9 @@
       "impact": 3,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-20_1795133243904_3"
+      "legacy_id": "news_2026-11-20_1795133243904_3",
+      "cluster_id": "n_68c11ab422df029f",
+      "cluster_size": 1
     },
     {
       "id": "n_6f5922723dd42a5d",
@@ -2942,7 +3357,9 @@
       "impact": 3,
       "sentiment": "bearish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-20_1795133243904_2"
+      "legacy_id": "news_2026-11-20_1795133243904_2",
+      "cluster_id": "n_6f5922723dd42a5d",
+      "cluster_size": 1
     },
     {
       "id": "n_8b75bc08d63b8195",
@@ -2962,7 +3379,9 @@
       "impact": 4,
       "sentiment": "bullish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-20_1795133243904_0"
+      "legacy_id": "news_2026-11-20_1795133243904_0",
+      "cluster_id": "n_8b75bc08d63b8195",
+      "cluster_size": 1
     },
     {
       "id": "n_a4bc09f99ca1edf6",
@@ -2982,7 +3401,9 @@
       "impact": 2,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-20_1795133243904_4"
+      "legacy_id": "news_2026-11-20_1795133243904_4",
+      "cluster_id": "n_a4bc09f99ca1edf6",
+      "cluster_size": 1
     },
     {
       "id": "n_bdf139c546cc19ad",
@@ -3002,7 +3423,9 @@
       "impact": 3,
       "sentiment": "bullish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-20_1795158415594_1"
+      "legacy_id": "news_2026-11-20_1795158415594_1",
+      "cluster_id": "n_bdf139c546cc19ad",
+      "cluster_size": 1
     },
     {
       "id": "n_200bf8dbedf89101",
@@ -3022,7 +3445,9 @@
       "impact": 3,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-19_1795046843287_2"
+      "legacy_id": "news_2026-11-19_1795046843287_2",
+      "cluster_id": "n_200bf8dbedf89101",
+      "cluster_size": 1
     },
     {
       "id": "n_5ca87dc957e4b3eb",
@@ -3042,7 +3467,9 @@
       "impact": 1,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-19_1795046843287_7"
+      "legacy_id": "news_2026-11-19_1795046843287_7",
+      "cluster_id": "n_5ca87dc957e4b3eb",
+      "cluster_size": 1
     },
     {
       "id": "n_6704de6fdce9a75a",
@@ -3062,7 +3489,9 @@
       "impact": 2,
       "sentiment": "bullish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-19_1795046843287_5"
+      "legacy_id": "news_2026-11-19_1795046843287_5",
+      "cluster_id": "n_6704de6fdce9a75a",
+      "cluster_size": 1
     },
     {
       "id": "n_6ffda3678c70d843",
@@ -3082,7 +3511,9 @@
       "impact": 2,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-19_1795046843287_4"
+      "legacy_id": "news_2026-11-19_1795046843287_4",
+      "cluster_id": "n_6ffda3678c70d843",
+      "cluster_size": 1
     },
     {
       "id": "n_70e415e3c4593ad9",
@@ -3102,7 +3533,9 @@
       "impact": 3,
       "sentiment": "bullish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-19_1795046843287_1"
+      "legacy_id": "news_2026-11-19_1795046843287_1",
+      "cluster_id": "n_70e415e3c4593ad9",
+      "cluster_size": 1
     },
     {
       "id": "n_87c81674f75d08eb",
@@ -3122,7 +3555,9 @@
       "impact": 2,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-19_1795072021611_2"
+      "legacy_id": "news_2026-11-19_1795072021611_2",
+      "cluster_id": "n_87c81674f75d08eb",
+      "cluster_size": 1
     },
     {
       "id": "n_983201dfc7aee2cb",
@@ -3142,7 +3577,9 @@
       "impact": 1,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-19_1795046843287_8"
+      "legacy_id": "news_2026-11-19_1795046843287_8",
+      "cluster_id": "n_983201dfc7aee2cb",
+      "cluster_size": 1
     },
     {
       "id": "n_bfdc6c50db798610",
@@ -3162,7 +3599,9 @@
       "impact": 1,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-19_1795072021611_3"
+      "legacy_id": "news_2026-11-19_1795072021611_3",
+      "cluster_id": "n_bfdc6c50db798610",
+      "cluster_size": 1
     },
     {
       "id": "n_bfe683d0c103510b",
@@ -3182,7 +3621,9 @@
       "impact": 3,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-19_1795046843287_0"
+      "legacy_id": "news_2026-11-19_1795046843287_0",
+      "cluster_id": "n_bfe683d0c103510b",
+      "cluster_size": 1
     },
     {
       "id": "n_c327be995dbaf0ae",
@@ -3202,7 +3643,9 @@
       "impact": 4,
       "sentiment": "bullish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-19_1795072021611_0"
+      "legacy_id": "news_2026-11-19_1795072021611_0",
+      "cluster_id": "n_c327be995dbaf0ae",
+      "cluster_size": 1
     },
     {
       "id": "n_cce3038300738b69",
@@ -3222,7 +3665,9 @@
       "impact": 2,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-19_1795072021611_1"
+      "legacy_id": "news_2026-11-19_1795072021611_1",
+      "cluster_id": "n_cce3038300738b69",
+      "cluster_size": 1
     },
     {
       "id": "n_d656c234bc73a855",
@@ -3242,7 +3687,9 @@
       "impact": 2,
       "sentiment": "bearish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-19_1795046843287_3"
+      "legacy_id": "news_2026-11-19_1795046843287_3",
+      "cluster_id": "n_d656c234bc73a855",
+      "cluster_size": 1
     },
     {
       "id": "n_f19ce01e7054d2a0",
@@ -3262,7 +3709,9 @@
       "impact": 2,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-19_1795046843287_6"
+      "legacy_id": "news_2026-11-19_1795046843287_6",
+      "cluster_id": "n_f19ce01e7054d2a0",
+      "cluster_size": 1
     },
     {
       "id": "n_1305988af9eccf75",
@@ -3282,7 +3731,9 @@
       "impact": 2,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-18_1794960455846_5"
+      "legacy_id": "news_2026-11-18_1794960455846_5",
+      "cluster_id": "n_1305988af9eccf75",
+      "cluster_size": 1
     },
     {
       "id": "n_382faf76a98526f6",
@@ -3302,7 +3753,9 @@
       "impact": 1,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-18_1794960455846_6"
+      "legacy_id": "news_2026-11-18_1794960455846_6",
+      "cluster_id": "n_382faf76a98526f6",
+      "cluster_size": 1
     },
     {
       "id": "n_4276c32868ff03cd",
@@ -3322,7 +3775,9 @@
       "impact": 3,
       "sentiment": "bearish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-18_1794960455846_2"
+      "legacy_id": "news_2026-11-18_1794960455846_2",
+      "cluster_id": "n_4276c32868ff03cd",
+      "cluster_size": 1
     },
     {
       "id": "n_75992bb710ace8e2",
@@ -3342,7 +3797,9 @@
       "impact": 2,
       "sentiment": "bullish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-18_1794960455846_4"
+      "legacy_id": "news_2026-11-18_1794960455846_4",
+      "cluster_id": "n_75992bb710ace8e2",
+      "cluster_size": 1
     },
     {
       "id": "n_929964560b4872d3",
@@ -3362,7 +3819,9 @@
       "impact": 2,
       "sentiment": "bullish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-18_1794960455846_3"
+      "legacy_id": "news_2026-11-18_1794960455846_3",
+      "cluster_id": "n_929964560b4872d3",
+      "cluster_size": 1
     },
     {
       "id": "n_ae1476150be038c6",
@@ -3382,7 +3841,9 @@
       "impact": 4,
       "sentiment": "bullish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-18_1794985784790_0"
+      "legacy_id": "news_2026-11-18_1794985784790_0",
+      "cluster_id": "n_ae1476150be038c6",
+      "cluster_size": 1
     },
     {
       "id": "n_c5de599e96ff9e64",
@@ -3402,7 +3863,9 @@
       "impact": 3,
       "sentiment": "bearish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-18_1794960455846_0"
+      "legacy_id": "news_2026-11-18_1794960455846_0",
+      "cluster_id": "n_c5de599e96ff9e64",
+      "cluster_size": 1
     },
     {
       "id": "n_d8c16c32f7771699",
@@ -3422,7 +3885,9 @@
       "impact": 3,
       "sentiment": "bullish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-18_1794960455846_1"
+      "legacy_id": "news_2026-11-18_1794960455846_1",
+      "cluster_id": "n_d8c16c32f7771699",
+      "cluster_size": 1
     },
     {
       "id": "n_e257c3f81a3bfdb2",
@@ -3442,7 +3907,9 @@
       "impact": 2,
       "sentiment": "bullish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-18_1794985784790_1"
+      "legacy_id": "news_2026-11-18_1794985784790_1",
+      "cluster_id": "n_e257c3f81a3bfdb2",
+      "cluster_size": 1
     },
     {
       "id": "n_01f9b84818dd47f4",
@@ -3462,7 +3929,9 @@
       "impact": 5,
       "sentiment": "bearish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-17_1794874074540_2"
+      "legacy_id": "news_2026-11-17_1794874074540_2",
+      "cluster_id": "n_01f9b84818dd47f4",
+      "cluster_size": 1
     },
     {
       "id": "n_0662756d2d04c86d",
@@ -3482,7 +3951,9 @@
       "impact": 5,
       "sentiment": "bearish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-17_1794874074540_3"
+      "legacy_id": "news_2026-11-17_1794874074540_3",
+      "cluster_id": "n_0662756d2d04c86d",
+      "cluster_size": 1
     },
     {
       "id": "n_1afaf62e156b86b1",
@@ -3502,7 +3973,9 @@
       "impact": 5,
       "sentiment": "bearish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-17_1794874074540_1"
+      "legacy_id": "news_2026-11-17_1794874074540_1",
+      "cluster_id": "n_1afaf62e156b86b1",
+      "cluster_size": 1
     },
     {
       "id": "n_2c9b6dc403bcf524",
@@ -3522,7 +3995,9 @@
       "impact": 4,
       "sentiment": "bullish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-17_1794874074540_5"
+      "legacy_id": "news_2026-11-17_1794874074540_5",
+      "cluster_id": "n_2c9b6dc403bcf524",
+      "cluster_size": 1
     },
     {
       "id": "n_be9c28ba1801b942",
@@ -3542,7 +4017,9 @@
       "impact": 4,
       "sentiment": "bullish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-17_1794874074540_4"
+      "legacy_id": "news_2026-11-17_1794874074540_4",
+      "cluster_id": "n_be9c28ba1801b942",
+      "cluster_size": 1
     },
     {
       "id": "n_c2f41a5e9f8ff212",
@@ -3562,7 +4039,9 @@
       "impact": 5,
       "sentiment": "bearish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-17_1794874074540_0"
+      "legacy_id": "news_2026-11-17_1794874074540_0",
+      "cluster_id": "n_c2f41a5e9f8ff212",
+      "cluster_size": 1
     },
     {
       "id": "n_d61cbcccbc92a1b8",
@@ -3582,7 +4061,9 @@
       "impact": 2,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-17_1794874074540_7"
+      "legacy_id": "news_2026-11-17_1794874074540_7",
+      "cluster_id": "n_d61cbcccbc92a1b8",
+      "cluster_size": 1
     },
     {
       "id": "n_e0714227d5189f53",
@@ -3602,7 +4083,9 @@
       "impact": 4,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-17_1794899250865_0"
+      "legacy_id": "news_2026-11-17_1794899250865_0",
+      "cluster_id": "n_e0714227d5189f53",
+      "cluster_size": 1
     },
     {
       "id": "n_e6d7a44d1a67585e",
@@ -3622,7 +4105,9 @@
       "impact": 3,
       "sentiment": "bullish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-17_1794874074540_6"
+      "legacy_id": "news_2026-11-17_1794874074540_6",
+      "cluster_id": "n_e6d7a44d1a67585e",
+      "cluster_size": 1
     },
     {
       "id": "n_28f189a5d60b7710",
@@ -3642,7 +4127,9 @@
       "impact": 2,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-16_1794813044425_1"
+      "legacy_id": "news_2026-11-16_1794813044425_1",
+      "cluster_id": "n_28f189a5d60b7710",
+      "cluster_size": 1
     },
     {
       "id": "n_4c681ef5eecfec9b",
@@ -3662,7 +4149,9 @@
       "impact": 2,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-16_1794787623380_1"
+      "legacy_id": "news_2026-11-16_1794787623380_1",
+      "cluster_id": "n_4c681ef5eecfec9b",
+      "cluster_size": 1
     },
     {
       "id": "n_9007f27f62b53ffe",
@@ -3682,7 +4171,9 @@
       "impact": 4,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-16_1794813044425_0"
+      "legacy_id": "news_2026-11-16_1794813044425_0",
+      "cluster_id": "n_9007f27f62b53ffe",
+      "cluster_size": 1
     },
     {
       "id": "n_c2e85415b354946f",
@@ -3702,7 +4193,9 @@
       "impact": 3,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-16_1794787623380_0"
+      "legacy_id": "news_2026-11-16_1794787623380_0",
+      "cluster_id": "n_c2e85415b354946f",
+      "cluster_size": 1
     },
     {
       "id": "n_08cc86382669f911",
@@ -3722,7 +4215,9 @@
       "impact": 1,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-15_1794701253079_3"
+      "legacy_id": "news_2026-11-15_1794701253079_3",
+      "cluster_id": "n_08cc86382669f911",
+      "cluster_size": 1
     },
     {
       "id": "n_5b49c8acc43e5ff5",
@@ -3742,7 +4237,9 @@
       "impact": 4,
       "sentiment": "bearish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-15_1794701253079_0"
+      "legacy_id": "news_2026-11-15_1794701253079_0",
+      "cluster_id": "n_5b49c8acc43e5ff5",
+      "cluster_size": 1
     },
     {
       "id": "n_6be1e78672b3c25a",
@@ -3762,7 +4259,9 @@
       "impact": 3,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-15_1794726478620_0"
+      "legacy_id": "news_2026-11-15_1794726478620_0",
+      "cluster_id": "n_6be1e78672b3c25a",
+      "cluster_size": 1
     },
     {
       "id": "n_c3ee76cee5541eaa",
@@ -3782,7 +4281,9 @@
       "impact": 2,
       "sentiment": "bullish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-15_1794701253079_2"
+      "legacy_id": "news_2026-11-15_1794701253079_2",
+      "cluster_id": "n_c3ee76cee5541eaa",
+      "cluster_size": 1
     },
     {
       "id": "n_fca39d6ca021e886",
@@ -3802,7 +4303,9 @@
       "impact": 4,
       "sentiment": "bullish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-15_1794701253079_1"
+      "legacy_id": "news_2026-11-15_1794701253079_1",
+      "cluster_id": "n_fca39d6ca021e886",
+      "cluster_size": 1
     },
     {
       "id": "n_0e4e2cd8cc79acfd",
@@ -3822,7 +4325,9 @@
       "impact": 2,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-14_1794640014366_2"
+      "legacy_id": "news_2026-11-14_1794640014366_2",
+      "cluster_id": "n_0e4e2cd8cc79acfd",
+      "cluster_size": 1
     },
     {
       "id": "n_10234ddaa9cabebf",
@@ -3842,7 +4347,9 @@
       "impact": 3,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-14_1794614836239_2"
+      "legacy_id": "news_2026-11-14_1794614836239_2",
+      "cluster_id": "n_10234ddaa9cabebf",
+      "cluster_size": 1
     },
     {
       "id": "n_2bcaf90f9e40024c",
@@ -3862,7 +4369,9 @@
       "impact": 4,
       "sentiment": "bearish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-14_1794640014366_0"
+      "legacy_id": "news_2026-11-14_1794640014366_0",
+      "cluster_id": "n_2bcaf90f9e40024c",
+      "cluster_size": 1
     },
     {
       "id": "n_4d860da5d495b075",
@@ -3882,7 +4391,9 @@
       "impact": 4,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-14_1794614836239_1"
+      "legacy_id": "news_2026-11-14_1794614836239_1",
+      "cluster_id": "n_4d860da5d495b075",
+      "cluster_size": 1
     },
     {
       "id": "n_736c53e5e7d598c6",
@@ -3902,7 +4413,9 @@
       "impact": 1,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-14_1794614836239_4"
+      "legacy_id": "news_2026-11-14_1794614836239_4",
+      "cluster_id": "n_736c53e5e7d598c6",
+      "cluster_size": 1
     },
     {
       "id": "n_8a8ef9f8dcff15f7",
@@ -3922,7 +4435,9 @@
       "impact": 2,
       "sentiment": "bearish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-14_1794614836239_3"
+      "legacy_id": "news_2026-11-14_1794614836239_3",
+      "cluster_id": "n_8a8ef9f8dcff15f7",
+      "cluster_size": 1
     },
     {
       "id": "n_a31c990c2270c9a2",
@@ -3942,7 +4457,9 @@
       "impact": 5,
       "sentiment": "bullish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-14_1794614836239_0"
+      "legacy_id": "news_2026-11-14_1794614836239_0",
+      "cluster_id": "n_a31c990c2270c9a2",
+      "cluster_size": 1
     },
     {
       "id": "n_e5fad5eb90d857ce",
@@ -3962,7 +4479,9 @@
       "impact": 3,
       "sentiment": "bearish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-14_1794640014366_1"
+      "legacy_id": "news_2026-11-14_1794640014366_1",
+      "cluster_id": "n_e5fad5eb90d857ce",
+      "cluster_size": 1
     },
     {
       "id": "n_18ad91081ed68acf",
@@ -3982,7 +4501,9 @@
       "impact": 4,
       "sentiment": "bullish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-13_1794553679754_1"
+      "legacy_id": "news_2026-11-13_1794553679754_1",
+      "cluster_id": "n_18ad91081ed68acf",
+      "cluster_size": 1
     },
     {
       "id": "n_2d822463634f7a17",
@@ -4002,7 +4523,9 @@
       "impact": 3,
       "sentiment": "bearish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-13_1794553679754_3"
+      "legacy_id": "news_2026-11-13_1794553679754_3",
+      "cluster_id": "n_2d822463634f7a17",
+      "cluster_size": 1
     },
     {
       "id": "n_75a0862f064fee72",
@@ -4022,7 +4545,9 @@
       "impact": 5,
       "sentiment": "bullish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-13_1794553679754_0"
+      "legacy_id": "news_2026-11-13_1794553679754_0",
+      "cluster_id": "n_75a0862f064fee72",
+      "cluster_size": 1
     },
     {
       "id": "n_863b434c488e9945",
@@ -4042,7 +4567,9 @@
       "impact": 3,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-13_1794553679754_4"
+      "legacy_id": "news_2026-11-13_1794553679754_4",
+      "cluster_id": "n_863b434c488e9945",
+      "cluster_size": 1
     },
     {
       "id": "n_f713e1680cc2a1d1",
@@ -4062,7 +4589,9 @@
       "impact": 3,
       "sentiment": "bearish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-13_1794553679754_2"
+      "legacy_id": "news_2026-11-13_1794553679754_2",
+      "cluster_id": "n_f713e1680cc2a1d1",
+      "cluster_size": 1
     },
     {
       "id": "n_ff9c87c6435d8038",
@@ -4082,7 +4611,9 @@
       "impact": 2,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-13_1794553679754_5"
+      "legacy_id": "news_2026-11-13_1794553679754_5",
+      "cluster_id": "n_ff9c87c6435d8038",
+      "cluster_size": 1
     },
     {
       "id": "n_216fc57a5ebef15c",
@@ -4102,7 +4633,9 @@
       "impact": 4,
       "sentiment": "bullish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-12_1794442106100_2"
+      "legacy_id": "news_2026-11-12_1794442106100_2",
+      "cluster_id": "n_216fc57a5ebef15c",
+      "cluster_size": 1
     },
     {
       "id": "n_6b67dbe77599fa3f",
@@ -4122,7 +4655,9 @@
       "impact": 1,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-12_1794442106100_6"
+      "legacy_id": "news_2026-11-12_1794442106100_6",
+      "cluster_id": "n_6b67dbe77599fa3f",
+      "cluster_size": 1
     },
     {
       "id": "n_755f82646c813c17",
@@ -4142,7 +4677,9 @@
       "impact": 2,
       "sentiment": "bullish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-12_1794442106100_4"
+      "legacy_id": "news_2026-11-12_1794442106100_4",
+      "cluster_id": "n_755f82646c813c17",
+      "cluster_size": 1
     },
     {
       "id": "n_8386114fa3779338",
@@ -4162,7 +4699,9 @@
       "impact": 3,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-12_1794442106100_3"
+      "legacy_id": "news_2026-11-12_1794442106100_3",
+      "cluster_id": "n_8386114fa3779338",
+      "cluster_size": 1
     },
     {
       "id": "n_92122fa72bd47148",
@@ -4182,7 +4721,9 @@
       "impact": 3,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-12_1794467221813_0"
+      "legacy_id": "news_2026-11-12_1794467221813_0",
+      "cluster_id": "n_92122fa72bd47148",
+      "cluster_size": 1
     },
     {
       "id": "n_b3e58170b15285c7",
@@ -4202,7 +4743,9 @@
       "impact": 4,
       "sentiment": "bullish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-12_1794442106100_1"
+      "legacy_id": "news_2026-11-12_1794442106100_1",
+      "cluster_id": "n_b3e58170b15285c7",
+      "cluster_size": 1
     },
     {
       "id": "n_cb0c2f3fd4f685b6",
@@ -4222,7 +4765,9 @@
       "impact": 1,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-12_1794442106100_7"
+      "legacy_id": "news_2026-11-12_1794442106100_7",
+      "cluster_id": "n_cb0c2f3fd4f685b6",
+      "cluster_size": 1
     },
     {
       "id": "n_d033ee2f55c5532d",
@@ -4242,7 +4787,9 @@
       "impact": 2,
       "sentiment": "bullish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-12_1794442106100_5"
+      "legacy_id": "news_2026-11-12_1794442106100_5",
+      "cluster_id": "n_d033ee2f55c5532d",
+      "cluster_size": 1
     },
     {
       "id": "n_eda25ec2e18bfac0",
@@ -4262,7 +4809,9 @@
       "impact": 4,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-12_1794442106100_0"
+      "legacy_id": "news_2026-11-12_1794442106100_0",
+      "cluster_id": "n_eda25ec2e18bfac0",
+      "cluster_size": 1
     },
     {
       "id": "n_0e9940e33cb28705",
@@ -4282,7 +4831,9 @@
       "impact": 2,
       "sentiment": "bullish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-11_1794355642313_4"
+      "legacy_id": "news_2026-11-11_1794355642313_4",
+      "cluster_id": "n_0e9940e33cb28705",
+      "cluster_size": 1
     },
     {
       "id": "n_363cf66171a1fe2e",
@@ -4302,7 +4853,9 @@
       "impact": 3,
       "sentiment": "bearish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-11_1794355642313_1"
+      "legacy_id": "news_2026-11-11_1794355642313_1",
+      "cluster_id": "n_363cf66171a1fe2e",
+      "cluster_size": 1
     },
     {
       "id": "n_419a7031686eb6e3",
@@ -4322,7 +4875,9 @@
       "impact": 3,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-11_1794380852867_0"
+      "legacy_id": "news_2026-11-11_1794380852867_0",
+      "cluster_id": "n_419a7031686eb6e3",
+      "cluster_size": 1
     },
     {
       "id": "n_91204de485a342a9",
@@ -4342,7 +4897,9 @@
       "impact": 3,
       "sentiment": "bearish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-11_1794355642313_2"
+      "legacy_id": "news_2026-11-11_1794355642313_2",
+      "cluster_id": "n_91204de485a342a9",
+      "cluster_size": 1
     },
     {
       "id": "n_a57489c939d74fbd",
@@ -4362,7 +4919,9 @@
       "impact": 3,
       "sentiment": "bearish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-11_1794380852867_1"
+      "legacy_id": "news_2026-11-11_1794380852867_1",
+      "cluster_id": "n_a57489c939d74fbd",
+      "cluster_size": 1
     },
     {
       "id": "n_a9ca88ccaca1a81f",
@@ -4382,7 +4941,9 @@
       "impact": 1,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-11_1794380852867_2"
+      "legacy_id": "news_2026-11-11_1794380852867_2",
+      "cluster_id": "n_a9ca88ccaca1a81f",
+      "cluster_size": 1
     },
     {
       "id": "n_c2596720e79a28cc",
@@ -4402,7 +4963,9 @@
       "impact": 1,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-11_1794355642313_5"
+      "legacy_id": "news_2026-11-11_1794355642313_5",
+      "cluster_id": "n_c2596720e79a28cc",
+      "cluster_size": 1
     },
     {
       "id": "n_d54f2301d4bb5b28",
@@ -4422,7 +4985,9 @@
       "impact": 4,
       "sentiment": "bearish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-11_1794355642313_0"
+      "legacy_id": "news_2026-11-11_1794355642313_0",
+      "cluster_id": "n_d54f2301d4bb5b28",
+      "cluster_size": 1
     },
     {
       "id": "n_e8b7ede8f33f8b95",
@@ -4442,7 +5007,9 @@
       "impact": 3,
       "sentiment": "bullish",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-11_1794355642313_3"
+      "legacy_id": "news_2026-11-11_1794355642313_3",
+      "cluster_id": "n_e8b7ede8f33f8b95",
+      "cluster_size": 1
     },
     {
       "id": "n_fa088f8cce8d8201",
@@ -4462,7 +5029,9 @@
       "impact": 1,
       "sentiment": "neutral",
       "origin": "worker-snapshot",
-      "legacy_id": "news_2026-11-11_1794355642313_6"
+      "legacy_id": "news_2026-11-11_1794355642313_6",
+      "cluster_id": "n_fa088f8cce8d8201",
+      "cluster_size": 1
     }
   ]
 }
