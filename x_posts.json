@@ -1,0 +1,150 @@
+{
+  "schema": "teslahub-x/v1",
+  "generated_at": "2026-12-11T00:44:00Z",
+  "accounts": [
+    "SawyerMerritt",
+    "Tesla",
+    "robotaxi",
+    "elonmusk",
+    "SpaceX"
+  ],
+  "total": 11,
+  "posts": [
+    {
+      "id": "x_2131172877269348369",
+      "post_id": "2131172877269348369",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-10T23:43:03Z",
+      "date": "2026-12-11",
+      "url": "https://x.com/SawyerMerritt/status/2131172877269348369",
+      "text_ko": "마이애미 사이버캡 론칭 행사에서 현재 운행 중인 사이버캡이 200대이고 다음 날 약 100대가 추가돼 300대가 된다고 전했다. 수개월 내 수천 대를 더 투입할 계획이다.",
+      "related_article_ids": [
+        "n_f6bb611ad2f35f29"
+      ],
+      "collected_at": "2026-12-11T00:44:00Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2131168125748216296",
+      "post_id": "2131168125748216296",
+      "handle": "Tesla",
+      "posted_at": "2026-12-10T23:24:11Z",
+      "date": "2026-12-11",
+      "url": "https://x.com/Tesla/status/2131168125748216296",
+      "text_ko": "테슬라 앱에 차량용 'Passport'와 가정용 'Recharged' 연간 리포트 기능이 배포되기 시작했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-11T00:44:00Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2131125871763427536",
+      "post_id": "2131125871763427536",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-10T20:36:16Z",
+      "date": "2026-12-11",
+      "url": "https://x.com/SawyerMerritt/status/2131125871763427536",
+      "text_ko": "테슬라가 FSD V14를 중남미 지역 테슬라 직원 전원에게 제공한다고 발표했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-11T00:44:00Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2131099740523704517",
+      "post_id": "2131099740523704517",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-10T18:52:26Z",
+      "date": "2026-12-11",
+      "url": "https://x.com/SawyerMerritt/status/2131099740523704517",
+      "text_ko": "스페이스X가 항공사·항공당국에 발사·재진입·공역 정보를 실시간 무료 제공하는 항공 플랫폼 'Cleared'의 세부 내용을 공개했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-11T00:44:00Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2131076735848341869",
+      "post_id": "2131076735848341869",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-10T17:21:01Z",
+      "date": "2026-12-11",
+      "url": "https://x.com/SawyerMerritt/status/2131076735848341869",
+      "text_ko": "테슬라 로보택시 선단이 누적 1,200만 마일을 자율주행했다. 마이애미 사이버캡 약 200대 가동으로 증가 속도가 빨라질 전망이다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-11T00:44:00Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2131072935544623383",
+      "post_id": "2131072935544623383",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-10T17:05:55Z",
+      "date": "2026-12-11",
+      "url": "https://x.com/SawyerMerritt/status/2131072935544623383",
+      "text_ko": "테슬라가 텍사스·플로리다에 무감독 로보택시 2,500대 이상을 등록했다. 사이버캡 1,439대, 모델 Y 1,108대이며 플로리다는 589대다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-11T00:44:00Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2131068882966241614",
+      "post_id": "2131068882966241614",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-10T16:49:49Z",
+      "date": "2026-12-11",
+      "url": "https://x.com/SawyerMerritt/status/2131068882966241614",
+      "text_ko": "플로리다 당국 자료상 테슬라가 마이애미 운행 개시에 앞서 사이버캡 215대를 등록한 것으로 보인다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-11T00:44:00Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2131056484650037700",
+      "post_id": "2131056484650037700",
+      "handle": "robotaxi",
+      "posted_at": "2026-12-10T16:00:33Z",
+      "date": "2026-12-11",
+      "url": "https://x.com/robotaxi/status/2131056484650037700",
+      "text_ko": "로보택시 공식 계정이 마이애미에서 사이버캡 호출이 앱으로 시작됐다고 알렸다.",
+      "related_article_ids": [
+        "n_f6bb611ad2f35f29"
+      ],
+      "collected_at": "2026-12-11T00:44:00Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2131041170205896823",
+      "post_id": "2131041170205896823",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-10T14:59:42Z",
+      "date": "2026-12-10",
+      "url": "https://x.com/SawyerMerritt/status/2131041170205896823",
+      "text_ko": "스페이스X 애리조나 콜로서스 3 시설은 완공 시 테슬라 메가팩 약 4,800대(약 40억 달러 규모)를 사용한다고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-11T00:44:00Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2131022853718024298",
+      "post_id": "2131022853718024298",
+      "handle": "SpaceX",
+      "posted_at": "2026-12-10T13:46:55Z",
+      "date": "2026-12-10",
+      "url": "https://x.com/SpaceX/status/2131022853718024298",
+      "text_ko": "스페이스X가 캘리포니아 4E 발사대에서 팰컨 9로 NRO의 NROL-53 임무를 발사했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-11T00:44:00Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2130916735486144583",
+      "post_id": "2130916735486144583",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-10T06:45:14Z",
+      "date": "2026-12-10",
+      "url": "https://x.com/SawyerMerritt/status/2130916735486144583",
+      "text_ko": "스페이스X가 애리조나 코치스 카운티가 자사 캠퍼스 건립을 위한 특별사용 허가를 승인했다고 밝혔다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-11T00:44:00Z",
+      "collected_by": "grok-routine"
+    }
+  ]
+}
