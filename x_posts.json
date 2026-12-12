@@ -1,6 +1,6 @@
 {
   "schema": "teslahub-x/v1",
-  "generated_at": "2026-12-12T00:45:03Z",
+  "generated_at": "2026-12-12T07:43:50Z",
   "accounts": [
     "SawyerMerritt",
     "Tesla",
@@ -8,8 +8,32 @@
     "elonmusk",
     "SpaceX"
   ],
-  "total": 16,
+  "total": 18,
   "posts": [
+    {
+      "id": "x_2131629169985384676",
+      "post_id": "2131629169985384676",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-12T05:56:12Z",
+      "date": "2026-12-12",
+      "url": "https://x.com/SawyerMerritt/status/2131629169985384676",
+      "text_ko": "마이애미 모델Y 로보택시를 탄 시각장애인 두 명이 안전하고 부드러웠다며 소감을 전한 영상 게시물.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-12T07:43:50Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2131558618168271246",
+      "post_id": "2131558618168271246",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-12T01:15:51Z",
+      "date": "2026-12-12",
+      "url": "https://x.com/SawyerMerritt/status/2131558618168271246",
+      "text_ko": "테슬라가 FSD(감독형)를 칠레·콜롬비아·우루과이·아르헨티나에 곧 출시한다고 발표. 5번째 대륙(남미)에서 FSD 감독형 이용 가능.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-12T07:43:50Z",
+      "collected_by": "grok-routine"
+    },
     {
       "id": "x_2131550510012580140",
       "post_id": "2131550510012580140",
