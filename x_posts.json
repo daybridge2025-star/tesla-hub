@@ -1,6 +1,6 @@
 {
   "schema": "teslahub-x/v1",
-  "generated_at": "2026-12-11T07:41:21Z",
+  "generated_at": "2026-12-12T00:45:03Z",
   "accounts": [
     "SawyerMerritt",
     "Tesla",
@@ -8,8 +8,44 @@
     "elonmusk",
     "SpaceX"
   ],
-  "total": 13,
+  "total": 16,
   "posts": [
+    {
+      "id": "x_2131550510012580140",
+      "post_id": "2131550510012580140",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-12T00:43:38Z",
+      "date": "2026-12-12",
+      "url": "https://x.com/SawyerMerritt/status/2131550510012580140",
+      "text_ko": "최근 약 2주간 테슬라가 텍사스·플로리다에서 로보택시 1,023대를 신규 등록해 기록을 세웠고, 이 중 87%가 사이버캡이라는 내용. 누적 3,000대 돌파 임박.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-12T00:45:03Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2131547392231063673",
+      "post_id": "2131547392231063673",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-12T00:31:15Z",
+      "date": "2026-12-12",
+      "url": "https://x.com/SawyerMerritt/status/2131547392231063673",
+      "text_ko": "테슬라가 텍사스에서 하루 만에 사이버캡 337대를 등록해 일일 최대치를 기록. 사이버캡·모델Y 로보택시 누적 등록은 2,295대(사이버캡 68%).",
+      "related_article_ids": [],
+      "collected_at": "2026-12-12T00:45:03Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2131486113667973211",
+      "post_id": "2131486113667973211",
+      "handle": "SpaceX",
+      "posted_at": "2026-12-11T20:27:45Z",
+      "date": "2026-12-12",
+      "url": "https://x.com/SpaceX/status/2131486113667973211",
+      "text_ko": "스페이스X가 팰컨9으로 캘리포니아에서 NROL-53 임무를 발사해 궤도에 올렸다고 발표.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-12T00:45:03Z",
+      "collected_by": "grok-routine"
+    },
     {
       "id": "x_2131244917993222234",
       "post_id": "2131244917993222234",
