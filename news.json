@@ -3,7 +3,7 @@
   "generated_at": "2026-12-11T14:30:00.244Z",
   "latest_date": "2026-12-11",
   "total": 228,
-  "pending_translation": 1,
+  "pending_translation": 0,
   "source_status": {
     "Electrek": {
       "ok": true,
@@ -2964,10 +2964,10 @@
       "collected_at": "2026-12-10T14:12:04.924Z",
       "title_en": "Tesla Full Self-Driving v15: Reality View review, new features explained",
       "summary_en": "Tesla has officially started rolling out the Full Self-Driving version 15 update, and we were lucky enough to get it in the first wave on Saturday night.",
-      "title_ko": null,
-      "summary_ko": null,
-      "translated_at": null,
-      "translated_by": null,
+      "title_ko": "테슬라 FSD v15 리뷰: 리얼리티 뷰와 새 기능 설명",
+      "summary_ko": "테슬라가 FSD(Full Self-Driving) 버전 15 업데이트 배포를 공식 시작했으며, 토요일 밤 첫 배포 물결에서 업데이트를 받았다.",
+      "translated_at": "2026-12-12T08:20:36.922Z",
+      "translated_by": "grok-routine",
       "category": "FSD",
       "impact": 3,
       "sentiment": "neutral",
