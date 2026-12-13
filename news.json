@@ -1,30 +1,93 @@
 {
   "schema": "teslahub-news/v1",
-  "generated_at": "2026-12-12T14:20:21.817Z",
-  "latest_date": "2026-12-12",
-  "total": 241,
-  "pending_translation": 13,
+  "generated_at": "2026-12-13T12:45:52.128Z",
+  "latest_date": "2026-12-13",
+  "total": 244,
+  "pending_translation": 16,
   "source_status": {
     "Electrek": {
       "ok": true,
-      "count": 6,
+      "count": 4,
       "error": null,
-      "fetched_at": "2026-12-12T14:20:21.954Z"
+      "fetched_at": "2026-12-13T12:45:52.309Z"
     },
     "Not a Tesla App": {
       "ok": true,
-      "count": 21,
+      "count": 14,
       "error": null,
-      "fetched_at": "2026-12-12T14:20:23.788Z"
+      "fetched_at": "2026-12-13T12:45:53.309Z"
     },
     "Teslarati": {
       "ok": true,
-      "count": 10,
+      "count": 9,
       "error": null,
-      "fetched_at": "2026-12-12T14:20:25.011Z"
+      "fetched_at": "2026-12-13T12:46:05.590Z"
     }
   },
   "items": [
+    {
+      "id": "n_76205126b4672abd",
+      "source": "Teslarati",
+      "url": "https://www.teslarati.com/tesla-cybercab-cat-miami-elon-musk/",
+      "published_at": "2026-12-13T05:15:40.000Z",
+      "date": "2026-12-13",
+      "date_basis": "published",
+      "collected_at": "2026-12-13T12:45:52.128Z",
+      "title_en": "Tesla Cybercab held hostage in Miami by a cat, and Elon Musk is laughing",
+      "summary_en": "Elon Musk responds after a cat refuses to move from a Tesla Cybercab in Miami.",
+      "title_ko": null,
+      "summary_ko": null,
+      "translated_at": null,
+      "translated_by": null,
+      "category": "로보택시",
+      "impact": 3,
+      "sentiment": "neutral",
+      "origin": "rss",
+      "cluster_id": "n_76205126b4672abd",
+      "cluster_size": 1
+    },
+    {
+      "id": "n_4c6833e71e14983e",
+      "source": "Teslarati",
+      "url": "https://www.teslarati.com/elon-musk-debunks-tesla-spacex-merger-rumors-fake-news/",
+      "published_at": "2026-12-12T15:50:15.000Z",
+      "date": "2026-12-13",
+      "date_basis": "published",
+      "collected_at": "2026-12-13T12:45:52.128Z",
+      "title_en": "Elon Musk debunks Tesla-SpaceX merger rumors: ‘Fake news’",
+      "summary_en": "Elon Musk took to X to debunk rumors regarding the now-terminated Tesla-SpaceX merger. The CEO spelled out simply that the report, which claimed Musk was more explicitly involved in the talks, was “Fake news.”",
+      "title_ko": null,
+      "summary_ko": null,
+      "translated_at": null,
+      "translated_by": null,
+      "category": "기타",
+      "impact": 4,
+      "sentiment": "neutral",
+      "origin": "rss",
+      "cluster_id": "n_4c6833e71e14983e",
+      "cluster_size": 1
+    },
+    {
+      "id": "n_33f36d5a5919e518",
+      "source": "Teslarati",
+      "url": "https://www.teslarati.com/the-boring-company-finishes-the-tunnel-unlv-once-said-no-to/",
+      "published_at": "2026-12-12T14:48:13.000Z",
+      "date": "2026-12-12",
+      "date_basis": "published",
+      "collected_at": "2026-12-13T12:45:52.128Z",
+      "title_en": "The Boring Company finishes the tunnel UNLV once said no to",
+      "summary_en": "The Boring Company’s Vegas tunnel will add two Loop stations, including UNLV’s first campus stop.",
+      "title_ko": null,
+      "summary_ko": null,
+      "translated_at": null,
+      "translated_by": null,
+      "category": "기타",
+      "impact": 3,
+      "sentiment": "neutral",
+      "origin": "rss",
+      "cluster_id": "n_33f36d5a5919e518",
+      "cluster_size": 1
+    },
     {
       "id": "n_6473809b213b4cb2",
       "source": "Not a Tesla App",
