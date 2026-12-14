@@ -1,30 +1,51 @@
 {
   "schema": "teslahub-news/v1",
-  "generated_at": "2026-12-13T12:45:52.128Z",
-  "latest_date": "2026-12-13",
-  "total": 244,
-  "pending_translation": 16,
+  "generated_at": "2026-12-14T13:25:01.493Z",
+  "latest_date": "2026-12-14",
+  "total": 245,
+  "pending_translation": 17,
   "source_status": {
     "Electrek": {
       "ok": true,
-      "count": 4,
+      "count": 2,
       "error": null,
-      "fetched_at": "2026-12-13T12:45:52.309Z"
+      "fetched_at": "2026-12-14T13:25:01.668Z"
     },
     "Not a Tesla App": {
       "ok": true,
-      "count": 14,
+      "count": 10,
       "error": null,
-      "fetched_at": "2026-12-13T12:45:53.309Z"
+      "fetched_at": "2026-12-14T13:25:02.561Z"
     },
     "Teslarati": {
       "ok": true,
-      "count": 9,
+      "count": 7,
       "error": null,
-      "fetched_at": "2026-12-13T12:46:05.590Z"
+      "fetched_at": "2026-12-14T13:25:04.553Z"
     }
   },
   "items": [
+    {
+      "id": "n_8d95285433e7c3ff",
+      "source": "Teslarati",
+      "url": "https://www.teslarati.com/every-tesla-owner-with-ai4-just-got-big-robotaxi-news-from-elon-musk/",
+      "published_at": "2026-12-14T06:38:17.000Z",
+      "date": "2026-12-14",
+      "date_basis": "published",
+      "collected_at": "2026-12-14T13:25:01.493Z",
+      "title_en": "Every Tesla owner with AI4 just got big Robotaxi news from Elon Musk",
+      "summary_en": "Elon Musk says every Tesla built with AI4 can be a Robotaxi, not just Cybercab.",
+      "title_ko": null,
+      "summary_ko": null,
+      "translated_at": null,
+      "translated_by": null,
+      "category": "로보택시",
+      "impact": 3,
+      "sentiment": "neutral",
+      "origin": "rss",
+      "cluster_id": "n_8d95285433e7c3ff",
+      "cluster_size": 1
+    },
     {
       "id": "n_76205126b4672abd",
       "source": "Teslarati",
