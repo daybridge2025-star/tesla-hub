@@ -1,30 +1,51 @@
 {
   "schema": "teslahub-news/v1",
-  "generated_at": "2026-12-17T05:20:55.429Z",
+  "generated_at": "2026-12-17T14:04:43.411Z",
   "latest_date": "2026-12-17",
-  "total": 277,
-  "pending_translation": 0,
+  "total": 278,
+  "pending_translation": 1,
   "source_status": {
     "Electrek": {
       "ok": true,
       "count": 6,
       "error": null,
-      "fetched_at": "2026-12-17T05:20:55.586Z"
+      "fetched_at": "2026-12-17T14:04:43.519Z"
     },
     "Not a Tesla App": {
       "ok": true,
       "count": 9,
       "error": null,
-      "fetched_at": "2026-12-17T05:20:56.595Z"
+      "fetched_at": "2026-12-17T14:04:44.564Z"
     },
     "Teslarati": {
       "ok": true,
-      "count": 11,
+      "count": 12,
       "error": null,
-      "fetched_at": "2026-12-17T05:20:58.536Z"
+      "fetched_at": "2026-12-17T14:04:46.538Z"
     }
   },
   "items": [
+    {
+      "id": "n_697e9136dba662d0",
+      "source": "Teslarati",
+      "url": "https://www.teslarati.com/spacex-shares-trump-accounts-kids/",
+      "published_at": "2026-12-17T07:06:39.000Z",
+      "date": "2026-12-17",
+      "date_basis": "published",
+      "collected_at": "2026-12-17T14:04:43.411Z",
+      "title_en": "Millions of kids could own SpaceX stock by Christmas, Musk hints",
+      "summary_en": "Elon Musk says the Treasury will likely deliver SpaceX shares to kids’ Trump Accounts Tuesday.",
+      "title_ko": null,
+      "summary_ko": null,
+      "translated_at": null,
+      "translated_by": null,
+      "category": "주가",
+      "impact": 3,
+      "sentiment": "neutral",
+      "origin": "rss",
+      "cluster_id": "n_697e9136dba662d0",
+      "cluster_size": 1
+    },
     {
       "id": "n_bc4bcf571bcfa9ba",
       "source": "Teslarati",
