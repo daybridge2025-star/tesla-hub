@@ -1,6 +1,6 @@
 {
   "schema": "teslahub-x/v1",
-  "generated_at": "2026-12-12T07:43:50Z",
+  "generated_at": "2026-12-17T00:40:46Z",
   "accounts": [
     "SawyerMerritt",
     "Tesla",
@@ -8,8 +8,146 @@
     "elonmusk",
     "SpaceX"
   ],
-  "total": 18,
+  "total": 29,
   "posts": [
+    {
+      "id": "x_2133321776952173051",
+      "post_id": "2133321776952173051",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-16T22:02:01Z",
+      "date": "2026-12-17",
+      "url": "https://x.com/SawyerMerritt/status/2133321776952173051",
+      "text_ko": "테슬라 전 세계 FSD(감독형) 누적 주행거리가 190억 마일을 넘었다. 하루 평균 약 4,800만 마일 수준.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-17T00:40:46Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2133251821405626867",
+      "post_id": "2133251821405626867",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-16T17:24:02Z",
+      "date": "2026-12-17",
+      "url": "https://x.com/SawyerMerritt/status/2133251821405626867",
+      "text_ko": "테슬라가 프랑스 누적 인도 25만 대를 발표했다. FSD(감독형)는 1월 프랑스 출시가 예상된다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-17T00:40:46Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2133251222199275728",
+      "post_id": "2133251222199275728",
+      "handle": "SpaceX",
+      "posted_at": "2026-12-16T17:21:39Z",
+      "date": "2026-12-17",
+      "url": "https://x.com/SpaceX/status/2133251222199275728",
+      "text_ko": "스페이스X가 플로리다 기가베이에서 슈퍼헤비 부스터 24를 세워 시험 전 점검을 진행 중이라고 밝혔다. 이후 39A 발사장으로 옮겨 새 발사장 첫 추진제 충전 시험을 할 예정.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-17T00:40:46Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2133236719264624823",
+      "post_id": "2133236719264624823",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-16T16:24:02Z",
+      "date": "2026-12-17",
+      "url": "https://x.com/SawyerMerritt/status/2133236719264624823",
+      "text_ko": "테슬라가 캘리포니아 차량국(DMV)에 운전자 없는 주행 시험 허가를 신청했고, DMV가 이를 검토 중이라고 확인됐다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-17T00:40:46Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2133224793931460749",
+      "post_id": "2133224793931460749",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-16T15:36:38Z",
+      "date": "2026-12-17",
+      "url": "https://x.com/SawyerMerritt/status/2133224793931460749",
+      "text_ko": "한국 국토교통부가 중국산 테슬라에 FSD(감독형)를 허용하기 전에 트랙·공도 시험을 포함한 자체 안전 심사를 진행한다고 밝혔다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-17T00:40:46Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2133223988725719483",
+      "post_id": "2133223988725719483",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-16T15:33:26Z",
+      "date": "2026-12-17",
+      "url": "https://x.com/SawyerMerritt/status/2133223988725719483",
+      "text_ko": "테슬라 로보택시 누적 주행거리가 1,500만 마일을 넘었다. 하루 평균 주행은 2주 전 23만 마일에서 38만 마일로 늘었다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-17T00:40:46Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2132921798912348608",
+      "post_id": "2132921798912348608",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-15T19:32:39Z",
+      "date": "2026-12-16",
+      "url": "https://x.com/SawyerMerritt/status/2132921798912348608",
+      "text_ko": "검증 장비를 단 테슬라 세미가 고속도로에서 포착됐다. 카메라 10대와 카메라 세척 장치를 갖췄다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-17T00:40:46Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2132804482845044994",
+      "post_id": "2132804482845044994",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-15T11:46:28Z",
+      "date": "2026-12-15",
+      "url": "https://x.com/SawyerMerritt/status/2132804482845044994",
+      "text_ko": "테슬라 FSD(감독형, 유럽명 Tesla Assisted Driving)가 EU에서 공식 승인돼 27개 회원국 확대의 길이 열렸다는 소식.",
+      "related_article_ids": [
+        "n_7db7ffd33a177e17",
+        "n_40a0c751b922419f",
+        "n_b12a52838391dfd2"
+      ],
+      "collected_at": "2026-12-17T00:40:46Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2132636652249980996",
+      "post_id": "2132636652249980996",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-15T00:39:35Z",
+      "date": "2026-12-15",
+      "url": "https://x.com/SawyerMerritt/status/2132636652249980996",
+      "text_ko": "테슬라가 로보택시 주행거리 카운터를 늘어난 차량 규모에 맞게 갱신했다. 하루 평균 36만 7천 마일로 12일 전보다 60% 늘었다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-17T00:40:46Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2132631812543221845",
+      "post_id": "2132631812543221845",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-15T00:20:21Z",
+      "date": "2026-12-15",
+      "url": "https://x.com/SawyerMerritt/status/2132631812543221845",
+      "text_ko": "테슬라 FSD V15.1.2 배포가 시작됐다. 릴리스 노트 변경은 없다.",
+      "related_article_ids": [
+        "n_472399407ac97448"
+      ],
+      "collected_at": "2026-12-17T00:40:46Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2132631552983011828",
+      "post_id": "2132631552983011828",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-15T00:19:19Z",
+      "date": "2026-12-15",
+      "url": "https://x.com/SawyerMerritt/status/2132631552983011828",
+      "text_ko": "테슬라 FSD V14.1.2 배포가 시작됐다. 릴리스 노트 변경은 없다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-17T00:40:46Z",
+      "collected_by": "grok-routine"
+    },
     {
       "id": "x_2131629169985384676",
       "post_id": "2131629169985384676",
