@@ -1,6 +1,6 @@
 {
   "schema": "teslahub-x/v1",
-  "generated_at": "2026-12-17T00:40:46Z",
+  "generated_at": "2026-12-17T07:41:39Z",
   "accounts": [
     "SawyerMerritt",
     "Tesla",
@@ -8,8 +8,80 @@
     "elonmusk",
     "SpaceX"
   ],
-  "total": 29,
+  "total": 35,
   "posts": [
+    {
+      "id": "x_2133450016438018557",
+      "post_id": "2133450016438018557",
+      "handle": "SpaceX",
+      "posted_at": "2026-12-17T06:31:36Z",
+      "date": "2026-12-17",
+      "url": "https://x.com/SpaceX/status/2133450016438018557",
+      "text_ko": "스페이스X 팰컨9 1단 부스터가 'Of Course I Still Love You' 드론십에 착륙했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-17T07:41:39Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2133443806246978029",
+      "post_id": "2133443806246978029",
+      "handle": "SpaceX",
+      "posted_at": "2026-12-17T06:06:55Z",
+      "date": "2026-12-17",
+      "url": "https://x.com/SpaceX/status/2133443806246978029",
+      "text_ko": "스페이스X가 캘리포니아 4E 발사장에서 팰컨9로 USSF-491 임무를 발사했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-17T07:41:39Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2133428954883145969",
+      "post_id": "2133428954883145969",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-17T05:07:54Z",
+      "date": "2026-12-17",
+      "url": "https://x.com/SawyerMerritt/status/2133428954883145969",
+      "text_ko": "스페이스X 스타링크가 위성 인터넷 트래픽 기준 14개 시장에서 최대 인터넷 사업자가 됐고, 114개 국가·지역에서 5대 네트워크에 들었다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-17T07:41:39Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2133427421948887508",
+      "post_id": "2133427421948887508",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-17T05:01:49Z",
+      "date": "2026-12-17",
+      "url": "https://x.com/SawyerMerritt/status/2133427421948887508",
+      "text_ko": "테슬라 기가 베를린이 처음으로 모델 Y를 현재 확장 단계의 최대 생산 능력인 주당 7,500대 속도로 생산하고 있다. 연간 설치 능력은 37만 5천 대다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-17T07:41:39Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2133376308071796929",
+      "post_id": "2133376308071796929",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-17T01:38:42Z",
+      "date": "2026-12-17",
+      "url": "https://x.com/SawyerMerritt/status/2133376308071796929",
+      "text_ko": "스페이스X 그윈 쇼트웰 사장이 루이지애나 스타베이스 1단계 허가가 2027년 2월 승인될 것으로 예상된다고 밝혔다. 루이지애나 첫 스타십 발사는 2029년으로 제시됐다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-17T07:41:39Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2133361399678251377",
+      "post_id": "2133361399678251377",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-17T00:39:28Z",
+      "date": "2026-12-17",
+      "url": "https://x.com/SawyerMerritt/status/2133361399678251377",
+      "text_ko": "테슬라가 캘리포니아 블루밍턴에 메가차저 18기, 최대 충전 속도 1.2MW 규모의 역대 최대 테슬라 세미 충전소를 열었다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-17T07:41:39Z",
+      "collected_by": "grok-routine"
+    },
     {
       "id": "x_2133321776952173051",
       "post_id": "2133321776952173051",
