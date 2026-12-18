@@ -1,6 +1,6 @@
 {
   "schema": "teslahub-x/v1",
-  "generated_at": "2026-12-17T07:41:39Z",
+  "generated_at": "2026-12-18T00:41:04Z",
   "accounts": [
     "SawyerMerritt",
     "Tesla",
@@ -8,8 +8,118 @@
     "elonmusk",
     "SpaceX"
   ],
-  "total": 35,
+  "total": 44,
   "posts": [
+    {
+      "id": "x_2133719890888708596",
+      "post_id": "2133719890888708596",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-18T00:23:59Z",
+      "date": "2026-12-18",
+      "url": "https://x.com/SawyerMerritt/status/2133719890888708596",
+      "text_ko": "미국 민주당 상원의원 13명이 스페이스X와 맺은 BEAD 합의를 비판하는 서한을 상무부에 보냈다. 스페이스X는 연방 광대역 보조금 7억 3,800만 달러를 포기하고 적격 가구에 스타링크 장비를 무상 제공하기로 했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-18T00:41:04Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2133699885652447513",
+      "post_id": "2133699885652447513",
+      "handle": "elonmusk",
+      "posted_at": "2026-12-17T23:04:29Z",
+      "date": "2026-12-18",
+      "url": "https://x.com/elonmusk/status/2133699885652447513",
+      "text_ko": "테슬라 캘리포니아 메가팩토리가 지난주 메가팩 2 XL 3만 번째 제품을 생산했다. 4년간 누적 에너지 저장 규모는 117GWh 이상이다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-18T00:41:04Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2133661331056107562",
+      "post_id": "2133661331056107562",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-17T20:31:17Z",
+      "date": "2026-12-18",
+      "url": "https://x.com/SawyerMerritt/status/2133661331056107562",
+      "text_ko": "테슬라가 호주와 뉴질랜드의 HW3 모델 3·Y 소유자에게 FSD V14 라이트 배포를 시작했다고 발표했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-18T00:41:04Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2133653537037099196",
+      "post_id": "2133653537037099196",
+      "handle": "elonmusk",
+      "posted_at": "2026-12-17T20:00:19Z",
+      "date": "2026-12-18",
+      "url": "https://x.com/elonmusk/status/2133653537037099196",
+      "text_ko": "일론 머스크가 스페이스X 주식이 크리스마스 며칠 전에 배포될 것이라고 밝혔다.",
+      "related_article_ids": [
+        "n_697e9136dba662d0"
+      ],
+      "collected_at": "2026-12-18T00:41:04Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2133620207138586924",
+      "post_id": "2133620207138586924",
+      "handle": "SpaceX",
+      "posted_at": "2026-12-17T17:47:52Z",
+      "date": "2026-12-18",
+      "url": "https://x.com/SpaceX/status/2133620207138586924",
+      "text_ko": "스페이스X가 슈퍼헤비 부스터 24를 플로리다 케네디우주센터 39A 발사단지로 옮겼다. 초기 점검 뒤 첫 추진제 충전은 금요일로 예정됐다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-18T00:41:04Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2133597992154177823",
+      "post_id": "2133597992154177823",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-17T16:19:36Z",
+      "date": "2026-12-18",
+      "url": "https://x.com/SawyerMerritt/status/2133597992154177823",
+      "text_ko": "미 의회가 중국·러시아·이란·북한산 차량을 최소 2042년까지 미국에서 금지하는 법안을 통과시켜 대통령에게 보냈다. 서명되면 완성차 제한은 2027년 1월 1일부터 적용된다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-18T00:41:04Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2133594066654728430",
+      "post_id": "2133594066654728430",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-17T16:04:00Z",
+      "date": "2026-12-18",
+      "url": "https://x.com/SawyerMerritt/status/2133594066654728430",
+      "text_ko": "스페이스X가 플로리다 39A 발사단지에서 새 스타십 궤도 발사대를 슈퍼헤비 부스터와 함께 처음으로 들어 올려 시험하고 있다. 플로리다 첫 스타십 발사는 1월로 예상된다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-18T00:41:04Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2133591830742610292",
+      "post_id": "2133591830742610292",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-17T15:55:07Z",
+      "date": "2026-12-18",
+      "url": "https://x.com/SawyerMerritt/status/2133591830742610292",
+      "text_ko": "테슬라가 12월 14일 스위스에 'Tesla Robotaxi' 상표를 출원했다. 자율주행차, 호출 앱, 운송 서비스 등을 포함하며 등록 심사 중이다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-18T00:41:04Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2133588431238480247",
+      "post_id": "2133588431238480247",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-17T15:41:36Z",
+      "date": "2026-12-18",
+      "url": "https://x.com/SawyerMerritt/status/2133588431238480247",
+      "text_ko": "테슬라가 미국 여러 쇼룸과 서비스센터에서 옵티머스 학습용 데이터를 모으고 있다. 캘리포니아 토런스 서비스센터에서는 수개월째 청소와 상자 옮기기 같은 작업으로 데이터를 수집해 왔다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-18T00:41:04Z",
+      "collected_by": "grok-routine"
+    },
     {
       "id": "x_2133450016438018557",
       "post_id": "2133450016438018557",
