@@ -3,7 +3,7 @@
   "generated_at": "2026-12-17T14:04:43.411Z",
   "latest_date": "2026-12-17",
   "total": 278,
-  "pending_translation": 1,
+  "pending_translation": 0,
   "source_status": {
     "Electrek": {
       "ok": true,
@@ -35,10 +35,10 @@
       "collected_at": "2026-12-17T14:04:43.411Z",
       "title_en": "Millions of kids could own SpaceX stock by Christmas, Musk hints",
       "summary_en": "Elon Musk says the Treasury will likely deliver SpaceX shares to kids’ Trump Accounts Tuesday.",
-      "title_ko": null,
-      "summary_ko": null,
-      "translated_at": null,
-      "translated_by": null,
+      "title_ko": "머스크, 크리스마스까지 수백만 명의 아이들이 스페이스X 주식을 보유할 수 있다고 시사",
+      "summary_ko": "일론 머스크는 재무부가 화요일에 아이들의 트럼프 계좌로 스페이스X 주식을 지급할 가능성이 높다고 밝혔다.",
+      "translated_at": "2026-12-18T01:21:16Z",
+      "translated_by": "grok-routine",
       "category": "주가",
       "impact": 3,
       "sentiment": "neutral",
