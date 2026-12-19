@@ -1,30 +1,93 @@
 {
   "schema": "teslahub-news/v1",
-  "generated_at": "2026-12-18T13:44:09.524Z",
-  "latest_date": "2026-12-18",
-  "total": 296,
-  "pending_translation": 0,
+  "generated_at": "2026-12-19T04:38:31.972Z",
+  "latest_date": "2026-12-19",
+  "total": 299,
+  "pending_translation": 3,
   "source_status": {
     "Electrek": {
       "ok": true,
-      "count": 7,
+      "count": 4,
       "error": null,
-      "fetched_at": "2026-12-18T13:44:09.654Z"
+      "fetched_at": "2026-12-19T04:38:32.097Z"
     },
     "Not a Tesla App": {
       "ok": true,
-      "count": 19,
+      "count": 12,
       "error": null,
-      "fetched_at": "2026-12-18T13:44:10.601Z"
+      "fetched_at": "2026-12-19T04:38:33.169Z"
     },
     "Teslarati": {
       "ok": true,
-      "count": 14,
+      "count": 15,
       "error": null,
-      "fetched_at": "2026-12-18T13:44:12.571Z"
+      "fetched_at": "2026-12-19T04:38:35.066Z"
     }
   },
   "items": [
+    {
+      "id": "n_0f5db4ac274d08e3",
+      "source": "Teslarati",
+      "url": "https://www.teslarati.com/tesla-giga-texas-ecological-paradise-approved/",
+      "published_at": "2026-12-18T23:48:13.000Z",
+      "date": "2026-12-19",
+      "date_basis": "published",
+      "collected_at": "2026-12-19T04:38:31.972Z",
+      "title_en": "Tesla’s “Ecological paradise” gets green light from City of Austin",
+      "summary_en": "Austin approved and released Tesla’s site plan for its Giga Texas ecological paradise riverfront park.",
+      "title_ko": null,
+      "summary_ko": null,
+      "translated_at": null,
+      "translated_by": null,
+      "category": "규제",
+      "impact": 3,
+      "sentiment": "neutral",
+      "origin": "rss",
+      "cluster_id": "n_0f5db4ac274d08e3",
+      "cluster_size": 1
+    },
+    {
+      "id": "n_1b8a8249b0f56407",
+      "source": "Teslarati",
+      "url": "https://www.teslarati.com/tesla-expand-robotaxi-switzerland/",
+      "published_at": "2026-12-18T17:35:41.000Z",
+      "date": "2026-12-19",
+      "date_basis": "published",
+      "collected_at": "2026-12-19T04:38:31.972Z",
+      "title_en": "Tesla looks to expand Robotaxi to Switzerland",
+      "summary_en": "Tesla is looking to expand Robotaxi all the way to Switzerland, new filings show, as the company prepares to take its autonomous ride-hailing service international, just like it has with its Full Self-Driving suite.",
+      "title_ko": null,
+      "summary_ko": null,
+      "translated_at": null,
+      "translated_by": null,
+      "category": "로보택시",
+      "impact": 3,
+      "sentiment": "bullish",
+      "origin": "rss",
+      "cluster_id": "n_1b8a8249b0f56407",
+      "cluster_size": 1
+    },
+    {
+      "id": "n_208a677e4b21bab8",
+      "source": "Teslarati",
+      "url": "https://www.teslarati.com/tesla-model-3-y-product-pages/",
+      "published_at": "2026-12-18T17:15:21.000Z",
+      "date": "2026-12-19",
+      "date_basis": "published",
+      "collected_at": "2026-12-19T04:38:31.972Z",
+      "title_en": "Tesla redesigns Model Y and Model 3 product pages with new trim layouts",
+      "summary_en": "Tesla redesigned Model 3 and Model Y product pages with dedicated pages for every trim.",
+      "title_ko": null,
+      "summary_ko": null,
+      "translated_at": null,
+      "translated_by": null,
+      "category": "기타",
+      "impact": 3,
+      "sentiment": "neutral",
+      "origin": "rss",
+      "cluster_id": "n_208a677e4b21bab8",
+      "cluster_size": 1
+    },
     {
       "id": "n_a92b5064369fd2bc",
       "source": "Teslarati",
