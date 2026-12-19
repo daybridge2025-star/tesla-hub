@@ -1,6 +1,6 @@
 {
   "schema": "teslahub-x/v1",
-  "generated_at": "2026-12-18T07:41:21Z",
+  "generated_at": "2026-12-19T00:39:45Z",
   "accounts": [
     "SawyerMerritt",
     "Tesla",
@@ -8,8 +8,146 @@
     "elonmusk",
     "SpaceX"
   ],
-  "total": 49,
+  "total": 60,
   "posts": [
+    {
+      "id": "x_2134080920768430110",
+      "post_id": "2134080920768430110",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-19T00:18:35Z",
+      "date": "2026-12-19",
+      "url": "https://x.com/SawyerMerritt/status/2134080920768430110",
+      "text_ko": "스페이스X가 BEAD 합의를 비판한 민주당 상원의원 13명에게 보내는 3쪽 서한을 공개했다. 서한은 스타링크가 BEAD 프로그램의 필요성을 사실상 없앴다며 폐지와 연방 자금의 납세자 반환을 주장했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-19T00:39:45Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2134077146549158116",
+      "post_id": "2134077146549158116",
+      "handle": "SpaceX",
+      "posted_at": "2026-12-19T00:03:35Z",
+      "date": "2026-12-19",
+      "url": "https://x.com/SpaceX/status/2134077146549158116",
+      "text_ko": "스페이스X가 BEAD 대상 가구에 납세자 돈 없이 광대역을 제공하기로 했다고 밝혔다. 주가 참여하면 스타링크가 연방 보조금 없이 수십만 BEAD 가구를 연결한다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-19T00:39:45Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2134075648557596787",
+      "post_id": "2134075648557596787",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-18T23:57:38Z",
+      "date": "2026-12-19",
+      "url": "https://x.com/SawyerMerritt/status/2134075648557596787",
+      "text_ko": "웨이모가 뉴욕주에서 로보택시 합법화를 다시 추진하고 있다. 호컬 주지사가 자율주행 호출차량 허용안을 철회한 지 약 1년 만에 주지사실과 주의회를 설득하고 있다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-19T00:39:45Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2134070703486115984",
+      "post_id": "2134070703486115984",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-18T23:37:59Z",
+      "date": "2026-12-19",
+      "url": "https://x.com/SawyerMerritt/status/2134070703486115984",
+      "text_ko": "텍사스 차량국 자료에 따르면 테슬라가 로보택시용 사이버캡 99대를 텍사스에 추가 등록했다. 텍사스 누적 등록은 사이버캡·모델 Y 로보택시 2,446대이며 이 중 70%가 사이버캡이다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-19T00:39:45Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2134040401988227159",
+      "post_id": "2134040401988227159",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-18T21:37:35Z",
+      "date": "2026-12-19",
+      "url": "https://x.com/SawyerMerritt/status/2134040401988227159",
+      "text_ko": "FSD V15.1.3의 눈 내리는 산타 모드로 노을 진 호숫가를 주행하는 영상이 공개됐다.",
+      "related_article_ids": [
+        "n_a92b5064369fd2bc"
+      ],
+      "collected_at": "2026-12-19T00:39:45Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2134032270730383401",
+      "post_id": "2134032270730383401",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-18T21:05:16Z",
+      "date": "2026-12-19",
+      "url": "https://x.com/SawyerMerritt/status/2134032270730383401",
+      "text_ko": "그레그 애벗 텍사스 주지사가 기가 텍사스의 첨단 칩 생산 시설을 지원하기 위해 테슬라에 텍사스 반도체 혁신 기금 4천만 달러를 지원한다고 발표했다. 이 사업은 80억 달러 투자, 200만 제곱피트 확장, 신규 일자리 약 500개를 포함한다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-19T00:39:45Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2134009407730295123",
+      "post_id": "2134009407730295123",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-18T19:34:25Z",
+      "date": "2026-12-19",
+      "url": "https://x.com/SawyerMerritt/status/2134009407730295123",
+      "text_ko": "NHTSA 자료 기준 2026년 테슬라 리콜은 6건으로 2025년보다 45% 줄었고 6년 만에 가장 적다. 같은 기간 포드는 99건으로 가장 많았다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-19T00:39:45Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2134003978182807803",
+      "post_id": "2134003978182807803",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-18T19:12:50Z",
+      "date": "2026-12-19",
+      "url": "https://x.com/SawyerMerritt/status/2134003978182807803",
+      "text_ko": "테슬라가 라스베이거스에 첫 테슬라 세미 충전소를 열었다. 이로써 캘리포니아·네바다·조지아·텍사스·일리노이·노스캐롤라이나 6개 주에 메가차저 충전소 10곳이 운영된다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-19T00:39:45Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2133995501670592889",
+      "post_id": "2133995501670592889",
+      "handle": "SpaceX",
+      "posted_at": "2026-12-18T18:39:09Z",
+      "date": "2026-12-19",
+      "url": "https://x.com/SpaceX/status/2133995501670592889",
+      "text_ko": "스페이스X가 스타십 16차 비행을 앞두고 슈퍼헤비를 스타베이스 발사대로 옮겼다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-19T00:39:45Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2133945520406106448",
+      "post_id": "2133945520406106448",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-18T15:20:33Z",
+      "date": "2026-12-19",
+      "url": "https://x.com/SawyerMerritt/status/2133945520406106448",
+      "text_ko": "올랜도시 허가 기록에 따르면 테슬라가 약 8만 8천 제곱피트 규모 로보택시 허브 건축 허가를 받았다. 킹스포인트 파크웨이의 기존 창고를 개조하며 공사·전기 비용은 약 356만 달러로 추산된다.",
+      "related_article_ids": [
+        "n_044c7aa1a9825d42"
+      ],
+      "collected_at": "2026-12-19T00:39:45Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2133833086345359448",
+      "post_id": "2133833086345359448",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-18T07:53:47Z",
+      "date": "2026-12-18",
+      "url": "https://x.com/SawyerMerritt/status/2133833086345359448",
+      "text_ko": "테슬라 FSD V15.1.3의 업데이트된 산타 모드에 추가된 눈 효과를 보여주는 영상이 공개됐다.",
+      "related_article_ids": [
+        "n_a92b5064369fd2bc"
+      ],
+      "collected_at": "2026-12-19T00:39:45Z",
+      "collected_by": "grok-routine"
+    },
     {
       "id": "x_2133828089914257702",
       "post_id": "2133828089914257702",
