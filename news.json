@@ -1,30 +1,51 @@
 {
   "schema": "teslahub-news/v1",
-  "generated_at": "2026-12-19T04:38:31.972Z",
-  "latest_date": "2026-12-19",
-  "total": 299,
-  "pending_translation": 0,
+  "generated_at": "2026-12-20T04:27:36.020Z",
+  "latest_date": "2026-12-20",
+  "total": 300,
+  "pending_translation": 1,
   "source_status": {
     "Electrek": {
       "ok": true,
-      "count": 4,
+      "count": 3,
       "error": null,
-      "fetched_at": "2026-12-19T04:38:32.097Z"
+      "fetched_at": "2026-12-20T04:27:36.105Z"
     },
     "Not a Tesla App": {
       "ok": true,
-      "count": 12,
+      "count": 7,
       "error": null,
-      "fetched_at": "2026-12-19T04:38:33.169Z"
+      "fetched_at": "2026-12-20T04:27:37.106Z"
     },
     "Teslarati": {
       "ok": true,
-      "count": 15,
+      "count": 13,
       "error": null,
-      "fetched_at": "2026-12-19T04:38:35.066Z"
+      "fetched_at": "2026-12-20T04:27:39.144Z"
     }
   },
   "items": [
+    {
+      "id": "n_591c4892587af7a0",
+      "source": "Teslarati",
+      "url": "https://www.teslarati.com/text-messaging-tesla-grok-just-got-so-much-better/",
+      "published_at": "2026-12-19T17:06:15.000Z",
+      "date": "2026-12-20",
+      "date_basis": "published",
+      "collected_at": "2026-12-20T04:27:36.020Z",
+      "title_en": "Tesla improved texting in your car with Grok, but SpaceX just made it even better",
+      "summary_en": "Text messaging in your Tesla with Grok just got a huge upgrade thanks to the team, who made some improvements based on our recommendations last night. Tesla rolled out a new texting with Grok feature with the Holiday Update, which improved the messaging feature within Teslas.",
+      "title_ko": null,
+      "summary_ko": null,
+      "translated_at": null,
+      "translated_by": null,
+      "category": "기타",
+      "impact": 3,
+      "sentiment": "neutral",
+      "origin": "rss",
+      "cluster_id": "n_591c4892587af7a0",
+      "cluster_size": 1
+    },
     {
       "id": "n_0f5db4ac274d08e3",
       "source": "Teslarati",
