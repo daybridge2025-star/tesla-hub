@@ -1,6 +1,6 @@
 {
   "schema": "teslahub-x/v1",
-  "generated_at": "2026-12-19T00:39:45Z",
+  "generated_at": "2026-12-20T00:39:53Z",
   "accounts": [
     "SawyerMerritt",
     "Tesla",
@@ -8,8 +8,128 @@
     "elonmusk",
     "SpaceX"
   ],
-  "total": 60,
+  "total": 70,
   "posts": [
+    {
+      "id": "x_2134415601892540529",
+      "post_id": "2134415601892540529",
+      "handle": "elonmusk",
+      "posted_at": "2026-12-19T22:28:29Z",
+      "date": "2026-12-20",
+      "url": "https://x.com/elonmusk/status/2134415601892540529",
+      "text_ko": "일론 머스크가 스타십 16차 비행이 월요일 발사를 준비하고 있다고 밝혔다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-20T00:39:53Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2134363928826159404",
+      "post_id": "2134363928826159404",
+      "handle": "SpaceX",
+      "posted_at": "2026-12-19T19:03:09Z",
+      "date": "2026-12-20",
+      "url": "https://x.com/SpaceX/status/2134363928826159404",
+      "text_ko": "스페이스X가 스타십 16차 비행을 앞두고 기체 결합을 위해 스타십을 스타베이스 발사대로 옮기고 있다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-20T00:39:53Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2134328100313870386",
+      "post_id": "2134328100313870386",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-19T16:40:47Z",
+      "date": "2026-12-20",
+      "url": "https://x.com/SawyerMerritt/status/2134328100313870386",
+      "text_ko": "중고 사이버트럭 평균 가격이 지난 한 달 동안 22% 올랐다. 6개월 전 약 6만 8천 달러였던 2024년형 사이버트럭의 중고가는 현재 약 8만 7천 달러다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-20T00:39:53Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2134323945314886002",
+      "post_id": "2134323945314886002",
+      "handle": "elonmusk",
+      "posted_at": "2026-12-19T16:24:17Z",
+      "date": "2026-12-20",
+      "url": "https://x.com/elonmusk/status/2134323945314886002",
+      "text_ko": "일론 머스크가 스타링크 대역폭 업그레이드가 예정돼 있다고 밝혔다. 인용된 안내는 V3 위성의 넓은 대역폭을 바탕으로 2027년부터 소비자와 기업에 기가비트에 가까운 속도를 제공한다고 했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-20T00:39:53Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2134308776975212799",
+      "post_id": "2134308776975212799",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-19T15:24:00Z",
+      "date": "2026-12-20",
+      "url": "https://x.com/SawyerMerritt/status/2134308776975212799",
+      "text_ko": "호주의 AI3 탑재 테슬라 소유자에게 FSD V14.3 라이트 배포가 시작되고 있다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-20T00:39:53Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2134306728690827281",
+      "post_id": "2134306728690827281",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-19T15:15:52Z",
+      "date": "2026-12-20",
+      "url": "https://x.com/SawyerMerritt/status/2134306728690827281",
+      "text_ko": "새 스타링크 미니 2가 호주·뉴질랜드·영국·유럽에서 사전 주문을 받기 시작했다. 교체형 배터리로 한 번 충전 시 최대 4.5시간 연결되며, 배터리와 킥스탠드를 포함한 무게는 1.6kg이다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-20T00:39:53Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2134284318491251151",
+      "post_id": "2134284318491251151",
+      "handle": "SpaceX",
+      "posted_at": "2026-12-19T13:46:49Z",
+      "date": "2026-12-19",
+      "url": "https://x.com/SpaceX/status/2134284318491251151",
+      "text_ko": "스페이스X 팰컨9가 플로리다에서 아마존 레오 LF-04 임무를 발사해 궤도에 올렸다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-20T00:39:53Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2134263723246211419",
+      "post_id": "2134263723246211419",
+      "handle": "SpaceX",
+      "posted_at": "2026-12-19T12:24:58Z",
+      "date": "2026-12-19",
+      "url": "https://x.com/SpaceX/status/2134263723246211419",
+      "text_ko": "스페이스X가 아마존 레오 LF-04 위성 전체의 궤도 배치가 성공했다고 확인했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-20T00:39:53Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2134249162304557263",
+      "post_id": "2134249162304557263",
+      "handle": "SpaceX",
+      "posted_at": "2026-12-19T11:27:07Z",
+      "date": "2026-12-19",
+      "url": "https://x.com/SpaceX/status/2134249162304557263",
+      "text_ko": "스페이스X 팰컨9 1단 부스터가 'A Shortfall of Gravitas' 드론십에 착륙했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-20T00:39:53Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2134101343388229731",
+      "post_id": "2134101343388229731",
+      "handle": "elonmusk",
+      "posted_at": "2026-12-19T01:39:44Z",
+      "date": "2026-12-19",
+      "url": "https://x.com/elonmusk/status/2134101343388229731",
+      "text_ko": "일론 머스크가 스타링크 기가비트급 연결이 상업용 여객기에도 제공될 것이라고 밝혔다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-20T00:39:53Z",
+      "collected_by": "grok-routine"
+    },
     {
       "id": "x_2134080920768430110",
       "post_id": "2134080920768430110",
