@@ -1,6 +1,6 @@
 {
   "schema": "teslahub-x/v1",
-  "generated_at": "2026-12-20T00:39:53Z",
+  "generated_at": "2026-12-20T07:42:06Z",
   "accounts": [
     "SawyerMerritt",
     "Tesla",
@@ -8,8 +8,56 @@
     "elonmusk",
     "SpaceX"
   ],
-  "total": 70,
+  "total": 74,
   "posts": [
+    {
+      "id": "x_2134496398334918823",
+      "post_id": "2134496398334918823",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-20T03:49:33Z",
+      "date": "2026-12-20",
+      "url": "https://x.com/SawyerMerritt/status/2134496398334918823",
+      "text_ko": "테슬라가 앱 업데이트에 사이버캡 지원 기능을 추가해 배포했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-20T07:42:06Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2134459230656864631",
+      "post_id": "2134459230656864631",
+      "handle": "SpaceX",
+      "posted_at": "2026-12-20T01:21:51Z",
+      "date": "2026-12-20",
+      "url": "https://x.com/SpaceX/status/2134459230656864631",
+      "text_ko": "스페이스X가 플로리다 LC-39A 스타십 발사대에서 슈퍼헤비 부스터 24의 첫 추진제 충전 작업을 했다. 부스터는 엔진 장착을 위해 기가베이로 돌아가며 1월 정적 연소 시험이 예정돼 있다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-20T07:42:06Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2134429297074925976",
+      "post_id": "2134429297074925976",
+      "handle": "elonmusk",
+      "posted_at": "2026-12-19T23:22:54Z",
+      "date": "2026-12-20",
+      "url": "https://x.com/elonmusk/status/2134429297074925976",
+      "text_ko": "일론 머스크가 날씨가 좋아지면 스타십이 내일 비행할 가능성이 있다고 밝혔다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-20T07:42:06Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2134422369355649485",
+      "post_id": "2134422369355649485",
+      "handle": "Tesla",
+      "posted_at": "2026-12-19T22:55:23Z",
+      "date": "2026-12-20",
+      "url": "https://x.com/Tesla/status/2134422369355649485",
+      "text_ko": "테슬라가 텍사스 사업 현황을 정리한 글을 공개했다. 텍사스 고용 인원은 2만 5천 명을 넘고, 2020년 이후 공장과 설비 등에 약 250억 달러를 투자했다고 밝혔다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-20T07:42:06Z",
+      "collected_by": "grok-routine"
+    },
     {
       "id": "x_2134415601892540529",
       "post_id": "2134415601892540529",
