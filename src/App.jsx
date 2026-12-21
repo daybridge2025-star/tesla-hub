@@ -158,25 +158,26 @@ const latestIsoDate = list => (list || []).map(x => x && x.date)
 /* ═══════════════════════════════════════
    BASE DATA
 ═══════════════════════════════════════ */
-/* ── 다음 실적 발표 (2026-12-01 기준: Q4'26 공식 일정 미공지 · 외부 추정 1/27/2027은 회사 확인 아님) · 발표일 공지 시 utc·etLabel·krLabel 입력 ── */
+/* ── 다음 실적 발표 (2026-12-21 기준: Q4'26 공식 일정 미공지 · 외부 추정 1/27/2027은 회사 확인 아님) · 발표일 공지 시 utc·etLabel·krLabel 입력 ── */
 const NEXT_EARNINGS = { label: "Q4'26", utc: null, etLabel: "발표일 미정 (IR 공지 대기 · 1월 말 예상)", krLabel: "테슬라 IR 공지 후 갱신" };
-/* ── 로보택시 수동 스냅샷: robotaxitracker.com이 봇 확인을 도입해 Worker 자동 수집이 중단됨(2026-07-22 이후). 공개 메인 화면 직접 확인(2026-12-01) · 갱신 시 직접 교체
-      주의: 12/01부터 사이트가 "무감독 운행"에 'DMV 등록만'(도로 미목격) 차량을 포함해 표시 → 11/03의 604대와 집계 기준이 다름 ── */
+/* ── 로보택시 수동 스냅샷: robotaxitracker.com이 봇 확인을 도입해 Worker 자동 수집이 중단됨(2026-07-22 이후). 공개 메인 화면 직접 확인(2026-12-21) · 갱신 시 직접 교체
+      주의: 12/01부터 사이트가 "무감독 운행"에 'DMV 등록만'(도로 미목격) 차량을 포함해 표시 → 11/03의 604대와 집계 기준이 다름
+      miles = 테슬라 로보택시 안전 보고서(tesla.com/robotaxi/safety) 공식 카운터 "Miles Driven Autonomously" 직접 확인(12/21 05:10 UTC) ── */
 const ROBO_MANUAL = {
-  date: "2026-12-01",
-  inService: 1364, onRoad: 977, dmvOnly: 387, added30d: 300,
-  miles: "3.11M", milesAsOf: "10/18", weeklyMiles: "558K", txAdded30d: 597, txCybercab: 1107, txModelY: null,
-  cities: [["Austin",777],["Dallas",250],["Houston",162],["San Antonio",66],["Fort Worth",49],["Tampa",28],["Miami",19],["Orlando",13]],
-  cybercabs: 598, cybercabShare: "약 44%(계산)",
-  txRegistered: 1841, trips: 9734,
-  news: ["San Antonio 무감독 출시 (11/9, 8번째 도시 · 텍사스 5번째)", "Fort Worth 출시 (11/2)", "다음 후보: Las Vegas·Phoenix·Jacksonville (Q3 콜)", "운영시간 6am~2am (10/30)", "NHTSA 사고 보고 65건 (9월 접수분까지, 사이트 집계)"],
+  date: "2026-12-21",
+  inService: 1860, onRoad: 1374, dmvOnly: 486, added30d: 422,
+  miles: "16.73M", milesAsOf: "12/21", txAdded30d: 939, txCybercab: 1712, txModelY: null,
+  cities: [["Austin",880],["Dallas",374],["Miami",275],["Houston",163],["San Antonio",66],["Fort Worth",63],["Tampa",29],["Orlando","10+"]],
+  cybercabs: 1067, cybercabShare: "약 57%(사이트 집계)",
+  txRegistered: 2446, trips: 11087,
+  news: ["Miami Cybercab 운행 시작 (12/10 보도 · Austin·Dallas 이어 3번째)", "Austin 서비스 지역 약 56% 확대 → 690 sq mi (12/2 보도)", "Miami 약 125 sq mi로 확대 (12/7 보도)", "다음: Las Vegas·Phoenix·Jacksonville (12/3 주총 재확인 · 일정 미정)", "테슬라 집계: 로보택시 부상자 0명·에어백 전개 0건 (공식 안전 보고서)", "Bay Area는 안전요원 탑승이라 제외"],
 };
-/* ── FSD 누적 마일: tesla.com/fsd/safety 공식 카운터 직접 확인(2026-12-01 03:19 UTC). dailyMiles=카운터 증가 속도 실측(15초, ≈45.2M/일). 충돌 통계(collisionPer·vsHuman)는 2026-05-03 값 그대로(미갱신) ── */
+/* ── FSD 누적 마일: tesla.com/fsd/safety 공식 카운터 직접 확인(2026-12-21 05:08 UTC). dailyMiles=카운터 증가 속도 실측(20초, ≈45.3M/일). 충돌 통계(collisionPer·vsHuman)는 2026-05-03 값 그대로(미갱신) ── */
 const FSD_MILES_BASE = {
-  totalMiles: 18286512523,
-  cityMiles:  7282182423,
-  dailyMiles: 45200000,
-  updatedDate: "2026-12-01",
+  totalMiles: 19195091271,
+  cityMiles:  7653873729,
+  dailyMiles: 45300000,
+  updatedDate: "2026-12-21",
   collisionPer: 5300000,
   vsHuman: 660000,
   collisionAsOf: "2026-05-03",
@@ -492,14 +493,14 @@ const CEO_TL = [
   {y:"2026.06",t:"SpaceX 나스닥 상장 — 역대 최대 IPO",d:"6/12 SPCX 티커로 상장. 공모가 $135 → 첫날 시가 $150·종가 $160.95(+19%, NBC 보도). $75B 조달로 역대 최대 IPO. 머스크 SpaceX 지분가치 약 $690~866억 추산. 6/24 $250억 채권 발행(브릿지론 $175억 상환 목적, 현금보유 $1,008억)."},
   {y:"2026.06",t:"세계 최초 '트릴리어네어' 등극",d:"SpaceX 상장 직후 순자산 약 $1.05~1.1조 달성, 인류 역사상 최초의 1조 달러 자산가. Tesla 지분 + SpaceX 지분 합산. 2위 Larry Page와 약 $700B 이상 격차."},
   {y:"2026.06",t:"2018년 보상안 행사 — 지분 약 28% 수준",d:"6/16 옵션 행사로 3.04억주 취득(행사가 $23.34, Form 4 확인). 세금 원천징수 1,753만주 차감 후 순증 약 2.86억주. 직접 보유 7.10억주 + 별도 보유 4.13억주 = 총 약 11.2억주 → 발행주식 3.95B 기준 약 28.4%(기존 19.9% 표기는 기준 불명으로 정정). 신규 주식은 2028년 1월까지 베스팅 후 5년 락업(2033년까지 매도 불가)."},
-  {y:"2026",t:"물리적 AI 전환 가속",d:"Terafab 착공(Giga Texas 연구팹 4월, 본 부지 Grimes County 8월 발표), Model S·X 단종, Robotaxi 8개 도시 무감독 운영(텍사스 5·플로리다 3, San Antonio 11/9 출시 · 1,364대, 12/1 Robotaxi Tracker), MEGAPOD 상표 출원(2026.06), Roadster 10/15 텍사스 McGregor에서 공개(가격 미공개, 양산 목표 2028 보도). NatPower $5B 메가팩 계약(유럽 역대 최대). Cars.com 6년 연속 미국산 차량 1위(Model 3 #1, Model Y #2)."},
+  {y:"2026",t:"물리적 AI 전환 가속",d:"Terafab 착공(Giga Texas 연구팹 4월, 본 부지 Grimes County 8월 발표), Model S·X 단종, Robotaxi 8개 도시 무감독 운영(텍사스 5·플로리다 3, San Antonio 11/9 출시 · 1,860대, 12/21 Robotaxi Tracker), Tesla–SpaceX 합병 논의 종료(12/7, Tesla 8-K), MEGAPOD 상표 출원(2026.06), Roadster 10/15 텍사스 McGregor에서 공개(가격 미공개, 양산 목표 2028 보도). NatPower $5B 메가팩 계약(유럽 역대 최대). Cars.com 6년 연속 미국산 차량 1위(Model 3 #1, Model Y #2)."},
 ];
 
 const CEO_MILESTONES = [
   {n:"차량 2,000만대 인도",cur:"920만대",pct:46},
   {n:"FSD 구독자 1,000만명",cur:"174만명 (17.4%)",pct:17},
   {n:"Optimus 100만대 인도",cur:"파일럿 단계",pct:2},
-  {n:"Robotaxi 100만대 상업 운행",cur:"8개 도시 · 무감독 1,364대 · Cybercab 598대 (12/1, Robotaxi Tracker)",pct:1},
+  {n:"Robotaxi 100만대 상업 운행",cur:"8개 도시 · 무감독 1,860대 · Cybercab 1,067대 (12/21, Robotaxi Tracker)",pct:1},
   {n:"2025 보상: 트랜치 획득",cur:"0 / 12 (2026.04.30 기준)",pct:0},
   {n:"조정 EBITDA $500억",cur:"$58.4억 (12%)",pct:12},
 ];
@@ -516,11 +517,16 @@ const VALUES = [
 const XCATS = ["ALL","Tesla전략","FSD","Robotaxi","Cybercab","Optimus","AI·Dojo","Terafab","DOGE·정치","X·기술"];
 
 const ANALYST_TARGETS = [
-  {date:"2026.11.30",inst:"CLSA",analyst:"—",rating:"Outperform",tp:520,color:"#10b981",reason:"Outperform으로 상향, 목표가 $400→$520 (GuruFocus 11/30, 2차 출처).",badge:"🆕"},
-  {date:"2026.11.24",inst:"Seaport Global",analyst:"—",rating:"Buy",tp:475,color:"#10b981",reason:"커버리지 개시 Buy, 목표가 $475 (GuruFocus 11/24, 2차 출처).",badge:"🆕"},
-  {date:"2026.11.24",inst:"UBS",analyst:"Joseph Spak",rating:"Neutral",tp:430,color:"#fbbf24",reason:"Neutral 유지, 목표가 $425→$430 (Benzinga 11/24). 10/7 기록 $391 이후 중간 상향분은 미확인.",badge:"🆕"},
-  {date:"2026.11.20",inst:"HSBC",analyst:"—",rating:"Hold",tp:359,color:"#94A3B8",reason:"Reduce→Hold 상향, 목표가 $157→$359 (Blockchain.News 11/20, 2차 출처).",badge:"🆕"},
-  {date:"2026.11.12",inst:"GLJ Research",analyst:"—",rating:"Sell",tp:24.86,color:"#E31937",reason:"Sell·$24.86 재확인 (TipRanks 11/12). 극단적 약세 이탈값.",badge:"🆕"},
+  {date:"2026.12.18",inst:"Seaport Global",analyst:"—",rating:"Buy",tp:483,color:"#10b981",reason:"목표가 $475→$483 상향 (MarketBeat 계열 보도 12/18, 2차 출처).",badge:"🆕"},
+  {date:"2026.12.14",inst:"Stifel",analyst:"Stephen Gengaro",rating:"Buy",tp:426,color:"#10b981",reason:"Buy 유지, 목표가 $491→$426 하향 (GuruFocus 12/14, 2차 출처). 밸류에이션 부담 반영.",badge:"🆕"},
+  {date:"2026.12.08",inst:"BNP Paribas Exane",analyst:"—",rating:"Underperform",tp:268,color:"#E31937",reason:"Neutral→Underperform 하향, 목표가 $420→$268. 합병 무산으로 SpaceX 프리미엄 소멸·현금 소진 부각 (DefenseWorld 12/9, 2차 출처).",badge:"🆕"},
+  {date:"2026.12.07",inst:"Baird",analyst:"—",rating:"Neutral",tp:375,color:"#94A3B8",reason:"Outperform→Neutral 하향, 목표가 $475→$375 (12/7 보도, 2차 출처). 합병 무산 당일.",badge:"🆕"},
+  {date:"2026.12.04",inst:"Morgan Stanley",analyst:"—",rating:"Equal-Weight",tp:440,color:"#fbbf24",reason:"Equal-Weight 유지, 목표가 $410→$440 (price-target.com 12/4, 2차 출처).",badge:"🆕"},
+  {date:"2026.11.30",inst:"CLSA",analyst:"—",rating:"Outperform",tp:520,color:"#10b981",reason:"Outperform으로 상향, 목표가 $400→$520 (GuruFocus 11/30, 2차 출처).",badge:null},
+  {date:"2026.11.24",inst:"Seaport Global",analyst:"—",rating:"Buy",tp:475,color:"#10b981",reason:"커버리지 개시 Buy, 목표가 $475 (GuruFocus 11/24, 2차 출처).",badge:null},
+  {date:"2026.11.24",inst:"UBS",analyst:"Joseph Spak",rating:"Neutral",tp:430,color:"#fbbf24",reason:"Neutral 유지, 목표가 $425→$430 (Benzinga 11/24). 10/7 기록 $391 이후 중간 상향분은 미확인.",badge:null},
+  {date:"2026.11.20",inst:"HSBC",analyst:"—",rating:"Hold",tp:359,color:"#94A3B8",reason:"Reduce→Hold 상향, 목표가 $157→$359 (Blockchain.News 11/20, 2차 출처).",badge:null},
+  {date:"2026.11.12",inst:"GLJ Research",analyst:"—",rating:"Sell",tp:24.86,color:"#E31937",reason:"Sell·$24.86 재확인 (TipRanks 11/12). 극단적 약세 이탈값.",badge:null},
   {date:"2026.10.15",inst:"Barclays",analyst:"Dan Levy",rating:"Hold",tp:370,color:"#94A3B8",reason:"Hold 유지, 목표가 $370 (StockAnalysis 10/15). MarketBeat 7/14 기록($360→$370)과 날짜 상충.",badge:null},
   {date:"2026.10.12",inst:"RBC Capital",analyst:"Tom Narayan",rating:"Buy",tp:480,color:"#10b981",reason:"Buy(Outperform) 유지, 목표가 $480 (StockAnalysis 10/12). 1월 $320 기록보다 상향.",badge:null},
   {date:"2026.10.12",inst:"Jefferies",analyst:"Philippe Houchois",rating:"Hold",tp:400,color:"#94A3B8",reason:"목표가 $350→$400 상향, Hold 유지 (MarketBeat·StockAnalysis 공통). 아래 6/22 기록 $375와 직전값이 달라 확인 필요.",badge:null},
@@ -1036,7 +1042,7 @@ export default function App() {
   /* ── stock state ── */
   const [stock, setStock] = useState({
     price:413.73, prevClose:400.00, high52w:498.83, low52w:297.38,
-    volume:"45.6M", date:"2026-11-30", shares:SHARES_OUT_B,
+    volume:"57.4M", date:"2026-12-18", shares:SHARES_OUT_B,
   });
   const [ldStock, setLdStock] = useState(false);
   const [fsdMiles, setFsdMiles] = useState(FSD_MILES_BASE);
@@ -1222,7 +1228,7 @@ export default function App() {
     try {
       await Promise.all(["tsla:quarterly","tsla:quarterly:v2","tsla:calls","tsla:posts","tsla:inst","tsla:stock"].map(k => LS.delete(k)));
       setQuarterly(BASE_Q); setCalls(BASE_CALLS); setPosts(BASE_POSTS); setInstActs(BASE_INST);
-      setStock({price:413.73,prevClose:400.00,high52w:498.83,low52w:297.38,volume:"45.6M",date:"2026-11-30",shares:SHARES_OUT_B});
+      setStock({price:393.33,prevClose:376.03,high52w:498.83,low52w:297.38,volume:"57.4M",date:"2026-12-18",shares:SHARES_OUT_B});
       setUpdateHistory([]); setSaveToast({ok:true,msg:"초기화 완료"});
       setTimeout(() => setSaveToast(null), 2500);
     } catch(e) { setSaveToast({ok:false,msg:"초기화 실패: "+e.message}); }
@@ -1303,7 +1309,7 @@ export default function App() {
           {(!roboLatest || roboLatest.date < ROBO_MANUAL.date) && (
             <div style={{marginBottom:12,padding:"12px 14px",background:"rgba(56,189,248,.08)",border:"1px solid var(--border)",borderRadius:10,fontFamily:"'Pretendard',sans-serif"}}>
               <div style={{fontSize:11,color:"var(--text-3)",marginBottom:8}}>
-                수동 입력 · 기준일 {ROBO_MANUAL.date} · robotaxitracker.com 공개 화면 (자동 수집은 사이트 운영자 허가 대기로 중지 · 11/3과 집계 기준 다름: 'DMV만' 포함)
+                수동 입력 · 기준일 {ROBO_MANUAL.date} · robotaxitracker.com 공개 화면 (자동 수집은 사이트 운영자 허가 대기로 중지 · 12/1부터 'DMV만' 포함 집계 · Bay Area(안전요원 탑승) 제외)
               </div>
               <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit, minmax(120px, 1fr))",gap:10}}>
                 <KPI label="무감독 운행" value={ROBO_MANUAL.inService.toLocaleString()} sub={`도로 ${ROBO_MANUAL.onRoad} · DMV만 ${ROBO_MANUAL.dmvOnly} · 30일 +${ROBO_MANUAL.added30d}`} color={GR} />
@@ -1313,7 +1319,7 @@ export default function App() {
                 ) : (
                   <KPI label="텍사스 등록" value={`${ROBO_MANUAL.txRegistered.toLocaleString()}대`} sub={`30일 +${ROBO_MANUAL.txAdded30d} · Cybercab ${ROBO_MANUAL.txCybercab}${ROBO_MANUAL.txModelY != null ? ` / Model Y ${ROBO_MANUAL.txModelY}` : ""}`} color={"#f59e0b"} />
                 )}
-                <KPI label="무감독 누적 마일" value={ROBO_MANUAL.miles} sub={`${ROBO_MANUAL.milesAsOf} 기준 · 주간 +${ROBO_MANUAL.weeklyMiles} (테슬라 집계)`} color={GR} />
+                <KPI label="자율주행 누적 마일" value={ROBO_MANUAL.miles} sub={`${ROBO_MANUAL.milesAsOf} · 테슬라 로보택시 공식 카운터`} color={GR} />
                 <KPI label="누적 운행 기록" value={ROBO_MANUAL.trips.toLocaleString()} sub="trips logged" color={AC} />
               </div>
               <div style={{fontSize:11,color:"var(--text-2)",marginTop:8}}>
@@ -1448,8 +1454,8 @@ export default function App() {
               ["🔴 Model S·X 단종","Q2'26 생산 종료. Fremont → Optimus 100만대/년 전환.",R],
               ["🔵 Terafab 착공","Giga Texas 연구팹 2026.04 착공 · 본 부지 Grimes County 건설 확정(8/6). 투자 $16.8B+는 SpaceX 발표.",AC],
               ["🟡 CapEx 가이던스 하향","2026 자본지출 약 $20B로 하향(Q3 콜, 기존 $25B+ · 보도 기준, 녹취 미확인). 2025 $8.5B의 약 2.4배. AI·Optimus·Cybercab.",YL],
-              ["🟢 Robotaxi 확장","8개 도시 무감독 운행 · 1,364대(도로 977·DMV만 387 — 11/3의 604대와 집계 기준 다름) · Cybercab 598대 · 무감독 누적 3.11M 마일(10/18, 테슬라 집계). San Antonio 11/9 출시(8번째), Fort Worth 11/2 출시. 다음 후보 Las Vegas·Phoenix·Jacksonville(Q3 콜). 출처: Robotaxi Tracker 12/1.",GR],
-              ["🟣 Tesla–SpaceX 합병 검토","양사 이사회가 각각 특별위원회 구성(10/20 머스크 발언 · Tesla 10-Q 10/22 명시), 재무자문사 선임(보도). 12/1 기준 계약 미체결. '연말 전 전주식 합의 가능' 은 WSJ 보도일 뿐 회사 발표 아님.","#a78bfa"],
+              ["🟢 Robotaxi 확장","8개 도시 무감독 운행 · 1,860대(도로 1,374·DMV만 486, 30일 +422) · Cybercab 1,067대 · 자율주행 누적 16.73M 마일(12/21, 테슬라 공식 카운터). Miami Cybercab 운행 시작(12/10 보도), Austin 지역 약 56% 확대(12/2 보도). 다음 Las Vegas·Phoenix·Jacksonville(12/3 주총 재확인, 일정 미정). 출처: Robotaxi Tracker 12/21.",GR],
+              ["⚫ Tesla–SpaceX 합병 논의 종료","12/7 Tesla 8-K(공시 원문): 양사 특별위원회가 가치평가 등 조건에 합의하지 못해 논의 종료, Tesla 특별위원회 해산·자문사 계약 종료. 보도: 테슬라 주가 대비 10~30% 프리미엄 범위에서 불발(CNBC). 이후 Baird·BNP Paribas 투자의견 하향.","#a78bfa"],
             ].map(([t,d,c],i) => (
               <div key={i} style={{background:c+"0d",border:"1px solid "+c+"30",borderRadius:3,padding:"12px 14px"}}>
                 <div style={{fontFamily:"'Pretendard',sans-serif",fontSize:10,fontWeight:700,color:c,marginBottom:6}}>{t}</div>
@@ -1983,7 +1989,7 @@ export default function App() {
               </div>
             </div>
             <div style={card}>
-              <div style={lbl}>FSD 글로벌 승인 현황 (2026.12.01 기준)</div>
+              <div style={lbl}>FSD 글로벌 승인 현황 (2026.12.21 기준)</div>
               <div style={{display:"grid",gridTemplateColumns:isMobile?"1fr":"1fr 1fr",gap:20,marginTop:14}}>
                 <div>
                   <div style={{fontFamily:"'Pretendard',sans-serif",fontSize:12,color:GR,letterSpacing:0.5,marginBottom:8}}>✅ 승인 완료</div>
@@ -1994,8 +2000,8 @@ export default function App() {
                   ))}
                 </div>
                 <div>
-                  <div style={{fontFamily:"'Pretendard',sans-serif",fontSize:12,color:YL,letterSpacing:0.5,marginBottom:8}}>🟢 유럽 국가별 승인 12개국 · EU 표결 12/15 (11월 말 보도)</div>
-                  {[["🇨🇳 중국","전면 승인 미확인 (당국 발표 없음)"],["🇧🇪 벨기에","승인 완료 (2026.06 보도)"],["🇪🇸 스페인","80,000km 무사고 완료"],["🇬🇧 영국","2026년 승인 예상"],["🇪🇺 EU 전체","12/15 표결 예정 · EC 안전 보완 요구(11/30 보도)"],["🇫🇷 프랑스·🇩🇪 독일","미승인"],["🇦🇺 호주·뉴질랜드","v14 테스트 중"]].map(([c,s],i) => (
+                  <div style={{fontFamily:"'Pretendard',sans-serif",fontSize:12,color:YL,letterSpacing:0.5,marginBottom:8}}>🟢 EU 표결 통과 (12/15) · EC 채택(1월) 후 시행</div>
+                  {[["🇨🇳 중국","전면 승인 미확인 (당국 발표 없음)"],["🇧🇪 벨기에","승인 완료 (2026.06 보도)"],["🇪🇸 스페인","80,000km 무사고 완료"],["🇬🇧 영국","2026년 승인 예상"],["🇪🇺 EU 전체","12/15 TCMV 표결 통과 · EC 1월 채택 후 27개국 (날짜 미정)"],["🔧 조건","HW4 이상만 · 명칭 Tesla Assisted Driving · 속도 허용폭 축소(보도)"],["🇦🇺 호주·뉴질랜드","v14 테스트 중"]].map(([c,s],i) => (
                     <div key={i} style={{display:"flex",justifyContent:"space-between",padding:"7px 0",borderBottom:"1px solid rgba(255,255,255,.05)",fontSize:11}}>
                       <span style={{color:MU}}>{c}</span><span style={{fontFamily:"'Pretendard',sans-serif",color:YL,fontSize:12}}>{s}</span>
                     </div>
@@ -2060,10 +2066,10 @@ export default function App() {
         {[
           {n:"Model 3 / Model Y",  st:"PRODUCTION",        sc:"live",d:"핵심 볼륨 모델. 상하이·프리몬트·베를린 생산. 195만대/년.",ex:"195만대/년",ec:GR},
           {n:"Cybertruck",          st:"PRODUCTION",        sc:"live",d:"스테인리스 풀사이즈 픽업. 텍사스 생산. 수율 안정화.",ex:">12.5만대/년",ec:GR},
-          {n:"Cybercab (로보택시)", st:"PRODUCTION → RAMP", sc:"ramp",d:"2026.02 첫 차량 출고, 4월 연속생산 시작. NHTSA 2,500대 상한 제외 확보. 오스틴 전역·텍사스 2개 도시 무감독 운행 확장(2026.06) → 8개 도시로 확대(San Antonio 11/9). 무감독 누적 3.11M 마일(10/18, 테슬라 집계). Cybercab 운행 추적 598대·텍사스 등록 1,107대(12/1, Robotaxi Tracker). 초기 생산 극도로 느리다가 연말 급증 예상.",ex:"8개 도시 · 무감독 1,364대 · Cybercab 598대",ec:GR},
-          {n:"Optimus V3",          st:"DEV → PRODUCTION",  sc:"dev", d:"Fremont 1세대 생산 라인 설치 중, 2026년 중 생산 계획(Q2 공식, 생산 시작일 미공개). 'volume production' 문구는 2분기 서한에서 삭제(보도). 목표: 100만대/년 · 단가 $20,000. 2027년 텍사스 2공장. Q3 업데이트: Fremont 라인 초기 생산 시작('Early Ramp', 보도 기준). V3 공개 행사는 12/1 기준 일정 미공지. 외부 고객 인도는 2027년 말 전후(머스크 10/21 발언, 보도).",ex:"Fremont 초기 생산(Q3) · V3 공개일 미정",ec:AC},
+          {n:"Cybercab (로보택시)", st:"PRODUCTION → RAMP", sc:"ramp",d:"2026.02 첫 차량 출고, 4월 연속생산 시작. NHTSA 2,500대 상한 제외 확보. 오스틴 전역·텍사스 2개 도시 무감독 운행 확장(2026.06) → 8개 도시로 확대(San Antonio 11/9). Miami Cybercab 운행 시작(12/10 보도, 3번째 도시). Cybercab 운행 추적 1,067대·텍사스 등록 1,712대(12/21, Robotaxi Tracker). 주총(12/3, 보도): 소량 인도 12월 시작·대량 판매 2027.",ex:"8개 도시 · 무감독 1,860대 · Cybercab 1,067대",ec:GR},
+          {n:"Optimus V3",          st:"DEV → PRODUCTION",  sc:"dev", d:"Fremont 1세대 생산 라인 설치 중, 2026년 중 생산 계획(Q2 공식, 생산 시작일 미공개). 'volume production' 문구는 2분기 서한에서 삭제(보도). 목표: 100만대/년 · 단가 $20,000. 2027년 텍사스 2공장. Q3 업데이트: Fremont 라인 초기 생산 시작('Early Ramp', 보도 기준). V3 공개 행사는 12/21 기준 일정 미공지. 주총(12/3, 보도): 머스크 ‘장기 매출의 약 80%가 Optimus’(본인도 대략적 추정이라 언급), Fremont 연 100만대 라인·2027 양산 목표. 외부 고객 인도는 2027년 말 전후(머스크 10/21 발언, 보도).",ex:"Fremont 초기 생산(Q3) · V3 공개일 미정",ec:AC},
           {n:"Megapack / Powerwall",st:"PRODUCTION·SCALING",sc:"live",d:"에너지 저장. 2025년 $12.8B(+27% YoY). CA·상하이·TX 생산. 2025 배포 46.7GWh(+48%). 2026.06.23 NatPower(이탈리아·영국) $4~5B 계약 체결 — 25GWh 1단계(CA 공장 연산 62.5%), 장기 목표 100GWh·$15B 이상(20년). Autobidder 포함 수직통합.",ex:"NatPower $5B · 46.7GWh 배포",ec:GR},
-          {n:"FSD",                 st:"SCALING",           sc:"ramp",d:"현재 배포: v14.3.11 (AI4, 2026.33.5, 10/7 배포 시작, 보도). 구독자 174만명(+67%, Q3 공식). 북미 신규 인도차량 55%↑가 FSD 동시구매 — FSD가 차량 판매 동인. 유럽 국가별 승인 12개국(벨기에·크로아티아·체코·덴마크·에스토니아·핀란드·이탈리아·라트비아·리투아니아·네덜란드·슬로바키아·슬로베니아, 11월 말 보도). 독일·프랑스 미승인. EU 전체 표결은 12/15로 연기(EC가 안전 보완 요구, 11/30 보도) — 부결 시 국가별 승인도 무효가 될 수 있음(보도). 스웨덴은 속도 오프셋 제거 전 찬성 불가(6/23). 한국: 2025.11 S/X 출시 → 2026.07 미국산 Model 3·Y(HW3)로 부분 확대, 중국산 Model Y 대부분 제외(10/8 국감 보도). 유럽 명칭: Tesla Assisted Driving(TAD).",ex:"유럽 12개국 승인 · EU 표결 12/15 · ARR $546M(Q1 기준)",ec:YL},
+          {n:"FSD",                 st:"SCALING",           sc:"ramp",d:"현재 배포: v14.3.11 (AI4, 2026.33.5, 10/7 배포 시작, 보도). 구독자 174만명(+67%, Q3 공식). 북미 신규 인도차량 55%↑가 FSD 동시구매 — FSD가 차량 판매 동인. EU 회원국 기술위원회(TCMV) 표결 통과(12/15, 보도) — 네덜란드 승인을 27개국으로 확대. EC가 1월 채택해야 시행(날짜 미정), HW4 이상만 대상(HW3 제외), 명칭 Tesla Assisted Driving·속도 허용폭 50%→10% 축소(보도). 국가별 찬반은 미공개. 스웨덴은 속도 오프셋 제거 전 찬성 불가(6/23). 한국: 2025.11 S/X 출시 → 2026.07 미국산 Model 3·Y(HW3)로 부분 확대, 중국산 Model Y 대부분 제외(10/8 국감 보도). 유럽 명칭: Tesla Assisted Driving(TAD).",ex:"EU 표결 통과(12/15) · 1월 시행 예정 · ARR $546M(Q1 기준)",ec:YL},
           {n:"Tesla Semi",          st:"PRODUCTION",  sc:"ramp",d:"전기 대형트럭. 2026.04.29 네바다 고용량 라인 첫 생산(Semi 공식 게시, 보도 기준). 2분기 서한은 2026 볼륨 목표를 제외하고 배터리 공급을 병목으로 지적(보도).",ex:"네바다 생산 중 · 볼륨 목표 보류",ec:YL},
           {n:"MEGAPOD",              st:"TRADEMARK FILED",   sc:"dev", d:"2026.06.18 USPTO 상표 출원. 모듈형 AI 데이터센터 하드웨어(서버·PDU·냉각 포함). Supercharger 7GW 전력 활용 분산 AI 인프라 구상. Digital Optimus와 연계.",ex:"2026.06.18 출원 · 미출시",ec:AC},
           {n:"Tesla Roadster (2세대)",st:"UNVEILED 10/15",      sc:"dev", d:"10/15 19:55 CT 텍사스 McGregor(SpaceX 시험장)에서 공개(8월→10/1→10/15 연기 끝에 개최, 보도). 트림 3종, 최종 가격은 공개되지 않음. 양산 목표 2028(머스크 발언 보도, 2차 출처 — 공식 페이지 확인 필요).",ex:"10/15 공개 · 가격 미공개 · 양산 목표 2028",ec:YL},
@@ -2139,7 +2145,7 @@ export default function App() {
         <div style={{display:"grid",gridTemplateColumns:isMobile?"1fr":"1fr 1fr",gap:20,marginTop:12}}>
           {[
             ["TESLA 2026 투자 테제",R,"Q3'26 실적(2026.10.21 발표): 매출 $28.0B로 전년 대비 사실상 보합(-0.2%), 총이익률은 19.6%로 Q2(16.8%)보다 개선. 영업이익 $0.72B·GAAP EPS $0.22로 전년 대비 크게 감소. FCF는 +$1.53B로 Q2 적자에서 흑자 전환했지만 R&D $2.76B·CapEx $4.73B 투자 부담은 계속. AI 인프라·Optimus·Terafab 투자가 2027~28년 수익으로 연결되는 구조는 유지. FSD 구독 174만명(+67% YoY)이 버퍼 역할."],
-            ["FSD → ROBOTAXI → OPTIMUS 로드맵",AC,"FSD 취득률 14%·구독 전용 전환이 반복 수익 기반 구축. 머스크: 무감독 FSD에는 실주행 약 100억 마일 필요(2026.01 발언). 누적 주행은 Tesla 공식 카운터 기준 약 183억 마일(2026-12-01). Robotaxi 확장 → Optimus 양산이 순차적 밸류에이션 리레이팅 핵심."],
+            ["FSD → ROBOTAXI → OPTIMUS 로드맵",AC,"FSD 취득률 14%·구독 전용 전환이 반복 수익 기반 구축. 머스크: 무감독 FSD에는 실주행 약 100억 마일 필요(2026.01 발언). 누적 주행은 Tesla 공식 카운터 기준 약 192억 마일(2026-12-21). Robotaxi 확장 → Optimus 양산이 순차적 밸류에이션 리레이팅 핵심."],
           ].map(([t,c,d],i) => (
             <div key={i}>
               <div style={{fontFamily:"'Pretendard',sans-serif",fontSize:12,color:c,letterSpacing:0.5,marginBottom:8}}>{t}</div>
