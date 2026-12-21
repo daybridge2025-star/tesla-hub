@@ -1,6 +1,6 @@
 {
   "schema": "teslahub-x/v1",
-  "generated_at": "2026-12-20T07:42:06Z",
+  "generated_at": "2026-12-21T00:45:41Z",
   "accounts": [
     "SawyerMerritt",
     "Tesla",
@@ -8,8 +8,128 @@
     "elonmusk",
     "SpaceX"
   ],
-  "total": 74,
+  "total": 84,
   "posts": [
+    {
+      "id": "x_2134762953823904135",
+      "post_id": "2134762953823904135",
+      "handle": "SpaceX",
+      "posted_at": "2026-12-20T21:28:44Z",
+      "date": "2026-12-21",
+      "url": "https://x.com/SpaceX/status/2134762953823904135",
+      "text_ko": "스페이스X가 스타십 16차 비행 추진제 충전 중 지상 추진제 계통에서 큰 누출이 발생해 작업이 중단됐다고 밝혔다. 수리 후 다음 날 다시 발사를 시도할 예정이라고 했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-21T00:45:41Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2134756778826990060",
+      "post_id": "2134756778826990060",
+      "handle": "elonmusk",
+      "posted_at": "2026-12-20T21:04:12Z",
+      "date": "2026-12-21",
+      "url": "https://x.com/elonmusk/status/2134756778826990060",
+      "text_ko": "일론 머스크가 불확실한 날씨, 비행 경로에 너무 가까운 선박, 발사대 문제 등을 이유로 스타십 발사를 다음 날로 미룬다고 밝혔다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-21T00:45:41Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2134754168870969669",
+      "post_id": "2134754168870969669",
+      "handle": "SpaceX",
+      "posted_at": "2026-12-20T20:53:50Z",
+      "date": "2026-12-21",
+      "url": "https://x.com/SpaceX/status/2134754168870969669",
+      "text_ko": "스페이스X가 지상 설비 문제로 스타십 16차 비행의 예정된 발사 시도를 중단한다고 밝혔다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-21T00:45:41Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2134751670328336630",
+      "post_id": "2134751670328336630",
+      "handle": "SpaceX",
+      "posted_at": "2026-12-20T20:43:54Z",
+      "date": "2026-12-21",
+      "url": "https://x.com/SpaceX/status/2134751670328336630",
+      "text_ko": "스페이스X가 플로리다 첫 스타십 발사를 지원할 슈퍼헤비 부스터가 이달 초 스페이스코스트에 도착했다고 밝혔다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-21T00:45:41Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2134750602529775668",
+      "post_id": "2134750602529775668",
+      "handle": "SpaceX",
+      "posted_at": "2026-12-20T20:39:40Z",
+      "date": "2026-12-21",
+      "url": "https://x.com/SpaceX/status/2134750602529775668",
+      "text_ko": "스페이스X가 스타십 42호로 돌아온 랩터 엔진 여러 기를 재사용 데이터 수집을 위해 맥그리거 시험장에서 다시 점화했다고 밝혔다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-21T00:45:41Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2134749114353009114",
+      "post_id": "2134749114353009114",
+      "handle": "SpaceX",
+      "posted_at": "2026-12-20T20:33:45Z",
+      "date": "2026-12-21",
+      "url": "https://x.com/SpaceX/status/2134749114353009114",
+      "text_ko": "스페이스X가 스타십 16차 비행에서 스타십과 슈퍼헤비 부스터를 모두 발사 기지로 되돌려 포획하는 시도를 한다고 밝혔다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-21T00:45:41Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2134744035348943200",
+      "post_id": "2134744035348943200",
+      "handle": "SpaceX",
+      "posted_at": "2026-12-20T20:13:34Z",
+      "date": "2026-12-21",
+      "url": "https://x.com/SpaceX/status/2134744035348943200",
+      "text_ko": "스페이스X가 스타십 16차 비행을 위한 추진제 충전 개시를 알렸다. 액체산소와 액체메탄 약 1,200만 파운드를 싣는다고 했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-21T00:45:41Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2134740220591677848",
+      "post_id": "2134740220591677848",
+      "handle": "SpaceX",
+      "posted_at": "2026-12-20T19:58:24Z",
+      "date": "2026-12-21",
+      "url": "https://x.com/SpaceX/status/2134740220591677848",
+      "text_ko": "스페이스X가 스타십 16차 비행 목표 발사 시각을 오후 3시 10분(CT)으로 조정했다고 밝혔다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-21T00:45:41Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2134709791477952657",
+      "post_id": "2134709791477952657",
+      "handle": "SpaceX",
+      "posted_at": "2026-12-20T17:57:29Z",
+      "date": "2026-12-21",
+      "url": "https://x.com/SpaceX/status/2134709791477952657",
+      "text_ko": "스페이스X가 스타십 16차 비행을 오후 3시(CT)에 열리는 75분 발사 창에서 진행할 예정이라고 밝혔다. 당시 기상 조건은 발사에 45% 유리하다고 했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-21T00:45:41Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2134679364352512475",
+      "post_id": "2134679364352512475",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-20T15:56:35Z",
+      "date": "2026-12-21",
+      "url": "https://x.com/SawyerMerritt/status/2134679364352512475",
+      "text_ko": "테슬라 기가베를린 공장장이 2029년 사이버캡 생산 확대를 위해 네 자릿수 규모의 추가 인력을 채용할 계획이라고 밝혔다. 공장은 현재 약 1만 3천 명을 고용하고 있다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-21T00:45:41Z",
+      "collected_by": "grok-routine"
+    },
     {
       "id": "x_2134496398334918823",
       "post_id": "2134496398334918823",
