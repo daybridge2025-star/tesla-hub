@@ -1,30 +1,51 @@
 {
   "schema": "teslahub-news/v1",
-  "generated_at": "2026-12-20T13:08:16.196Z",
-  "latest_date": "2026-12-20",
-  "total": 308,
-  "pending_translation": 0,
+  "generated_at": "2026-12-21T04:53:35.825Z",
+  "latest_date": "2026-12-21",
+  "total": 309,
+  "pending_translation": 1,
   "source_status": {
     "Electrek": {
       "ok": true,
-      "count": 3,
+      "count": 2,
       "error": null,
-      "fetched_at": "2026-12-20T13:08:16.338Z"
+      "fetched_at": "2026-12-21T04:53:35.931Z"
     },
     "Not a Tesla App": {
       "ok": true,
-      "count": 14,
+      "count": 11,
       "error": null,
-      "fetched_at": "2026-12-20T13:08:17.967Z"
+      "fetched_at": "2026-12-21T04:53:36.978Z"
     },
     "Teslarati": {
       "ok": true,
-      "count": 14,
+      "count": 11,
       "error": null,
-      "fetched_at": "2026-12-20T13:08:19.279Z"
+      "fetched_at": "2026-12-21T04:53:38.930Z"
     }
   },
   "items": [
+    {
+      "id": "n_da4dbb7c2f913090",
+      "source": "Teslarati",
+      "url": "https://www.teslarati.com/tesla-cybercab-riders-police-chase/",
+      "published_at": "2026-12-20T17:57:26.000Z",
+      "date": "2026-12-21",
+      "date_basis": "published",
+      "collected_at": "2026-12-21T04:53:35.825Z",
+      "title_en": "Tesla Cybercab riders recount police chase during their “robo-date”",
+      "summary_en": "Tesla Cybercab riders recount how their car handled a police chase by holding its position.",
+      "title_ko": null,
+      "summary_ko": null,
+      "translated_at": null,
+      "translated_by": null,
+      "category": "로보택시",
+      "impact": 3,
+      "sentiment": "neutral",
+      "origin": "rss",
+      "cluster_id": "n_da4dbb7c2f913090",
+      "cluster_size": 1
+    },
     {
       "id": "n_ba58f40625555f65",
       "source": "Teslarati",
