@@ -1,6 +1,6 @@
 {
   "schema": "teslahub-x/v1",
-  "generated_at": "2026-12-22T00:44:28Z",
+  "generated_at": "2026-12-22T07:39:40Z",
   "accounts": [
     "SawyerMerritt",
     "Tesla",
@@ -8,8 +8,46 @@
     "elonmusk",
     "SpaceX"
   ],
-  "total": 95,
+  "total": 98,
   "posts": [
+    {
+      "id": "x_2135227328619819122",
+      "post_id": "2135227328619819122",
+      "handle": "SpaceX",
+      "posted_at": "2026-12-22T04:14:00Z",
+      "date": "2026-12-22",
+      "url": "https://x.com/SpaceX/status/2135227328619819122",
+      "text_ko": "스페이스X가 팀이 중간 칠레 체크포인트를 지나 진행하기로 결정했으며, 스타십은 궤도에서 정상 상태를 유지하며 내일 스타베이스 귀환이 예정돼 있다고 밝혔다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-22T07:39:40Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2135210947665125883",
+      "post_id": "2135210947665125883",
+      "handle": "elonmusk",
+      "posted_at": "2026-12-22T03:08:54Z",
+      "date": "2026-12-22",
+      "url": "https://x.com/elonmusk/status/2135210947665125883",
+      "text_ko": "일론 머스크는 스타십 탑재 능력과 스타링크 위성 대역폭이 늘면 2028년에는 비행 1회당 약 100Tb까지 늘어날 것이라고 밝혔다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-22T07:39:40Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2135208669209923722",
+      "post_id": "2135208669209923722",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-22T02:59:51Z",
+      "date": "2026-12-22",
+      "url": "https://x.com/SawyerMerritt/status/2135208669209923722",
+      "text_ko": "소여 메릿은 새 SEC 서류에 따르면 일론 머스크가 12월 18일 자신의 스페이스X 주식 1,000만 주를 미국 어린이용 트럼프 계좌 지원에 기부했으며, 지금까지 920만 명이 스페이스X와 머스크로부터 각각 1주씩 받았다고 전했다.",
+      "related_article_ids": [
+        "n_d3de8e3b062581c4"
+      ],
+      "collected_at": "2026-12-22T07:39:40Z",
+      "collected_by": "grok-routine"
+    },
     {
       "id": "x_2135169835537469642",
       "post_id": "2135169835537469642",
