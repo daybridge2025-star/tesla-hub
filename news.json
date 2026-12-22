@@ -1,30 +1,51 @@
 {
   "schema": "teslahub-news/v1",
-  "generated_at": "2026-12-22T06:10:07.210Z",
+  "generated_at": "2026-12-22T14:52:11.218Z",
   "latest_date": "2026-12-22",
-  "total": 316,
-  "pending_translation": 0,
+  "total": 322,
+  "pending_translation": 6,
   "source_status": {
     "Electrek": {
       "ok": true,
       "count": 2,
       "error": null,
-      "fetched_at": "2026-12-22T06:10:07.463Z"
+      "fetched_at": "2026-12-22T14:52:11.367Z"
     },
     "Not a Tesla App": {
       "ok": true,
-      "count": 6,
+      "count": 11,
       "error": null,
-      "fetched_at": "2026-12-22T06:10:08.306Z"
+      "fetched_at": "2026-12-22T14:52:13.223Z"
     },
     "Teslarati": {
       "ok": true,
-      "count": 11,
+      "count": 12,
       "error": null,
-      "fetched_at": "2026-12-22T06:10:10.281Z"
+      "fetched_at": "2026-12-22T14:52:14.353Z"
     }
   },
   "items": [
+    {
+      "id": "n_8a9268eb85e4b01b",
+      "source": "Teslarati",
+      "url": "https://www.teslarati.com/tesla-robotaxi-hub-tampa-permit/",
+      "published_at": "2026-12-22T07:45:48.000Z",
+      "date": "2026-12-22",
+      "date_basis": "published",
+      "collected_at": "2026-12-22T14:52:11.218Z",
+      "title_en": "Why Tesla’s upcoming 48-stall V4 charging hub in Tampa is off limits to the public",
+      "summary_en": "Tesla plans a 48 stall private Robotaxi charging hub in Tampa, according to permit filings.",
+      "title_ko": null,
+      "summary_ko": null,
+      "translated_at": null,
+      "translated_by": null,
+      "category": "로보택시",
+      "impact": 3,
+      "sentiment": "neutral",
+      "origin": "rss",
+      "cluster_id": "n_8a9268eb85e4b01b",
+      "cluster_size": 1
+    },
     {
       "id": "n_4394e4e26c2a6110",
       "source": "Electrek",
@@ -68,6 +89,48 @@
       "cluster_size": 1
     },
     {
+      "id": "n_64568d577456a9f5",
+      "source": "Not a Tesla App",
+      "url": "https://www.notateslaapp.com/news/5228/spacex-and-elon-musk-donate-shares-to-92-million-us-kids",
+      "published_at": "2026-12-21T19:34:00.000Z",
+      "date": "2026-12-22",
+      "date_basis": "published",
+      "collected_at": "2026-12-22T14:52:11.218Z",
+      "title_en": "SpaceX and Elon Musk Donate Shares to 9.2 Million U.S. Kids",
+      "summary_en": "SpaceX and Elon Musk deposited 18.4 million SpaceX shares into 9.2 million Trump Accounts, with more coming as families claim accounts.",
+      "title_ko": null,
+      "summary_ko": null,
+      "translated_at": null,
+      "translated_by": null,
+      "category": "주가",
+      "impact": 3,
+      "sentiment": "neutral",
+      "origin": "rss",
+      "cluster_id": "n_d3de8e3b062581c4",
+      "cluster_size": 2
+    },
+    {
+      "id": "n_1cb81bc179427b4f",
+      "source": "Not a Tesla App",
+      "url": "https://www.notateslaapp.com/news/5227/tesla-expected-to-deliver-first-cybercab-in-next-48-hours",
+      "published_at": "2026-12-21T19:12:00.000Z",
+      "date": "2026-12-22",
+      "date_basis": "published",
+      "collected_at": "2026-12-22T14:52:11.218Z",
+      "title_en": "Tesla Expected to Deliver First Cybercab in Next 48 Hours",
+      "summary_en": "A Cybercab buyer says he got wiring instructions and expects delivery within 48 hours, just ahead of Christmas and Tesla’s year-end target.",
+      "title_ko": null,
+      "summary_ko": null,
+      "translated_at": null,
+      "translated_by": null,
+      "category": "로보택시",
+      "impact": 4,
+      "sentiment": "neutral",
+      "origin": "rss",
+      "cluster_id": "n_1cb81bc179427b4f",
+      "cluster_size": 1
+    },
+    {
       "id": "n_8e4bf01dcc785902",
       "source": "Teslarati",
       "url": "https://www.teslarati.com/tesla-could-have-first-cybercab-police-vehicle-texas/",
@@ -89,6 +152,27 @@
       "cluster_size": 1
     },
     {
+      "id": "n_4d06839ee2fc58ff",
+      "source": "Not a Tesla App",
+      "url": "https://www.notateslaapp.com/news/5226/tesla-launches-fsd-in-switzerland-ahead-of-eu-wide-rollout",
+      "published_at": "2026-12-21T17:17:00.000Z",
+      "date": "2026-12-22",
+      "date_basis": "published",
+      "collected_at": "2026-12-22T14:52:11.218Z",
+      "title_en": "Tesla Launches FSD in Switzerland Ahead of EU-Wide Rollout",
+      "summary_en": "Tesla is rolling out FSD (Supervised) in Switzerland, its 13th European country, ahead of the EU-wide rollout expected in January.",
+      "title_ko": null,
+      "summary_ko": null,
+      "translated_at": null,
+      "translated_by": null,
+      "category": "FSD",
+      "impact": 3,
+      "sentiment": "bullish",
+      "origin": "rss",
+      "cluster_id": "n_4d06839ee2fc58ff",
+      "cluster_size": 1
+    },
+    {
       "id": "n_d3de8e3b062581c4",
       "source": "Teslarati",
       "url": "https://www.teslarati.com/spacex-shares-arrive-in-kids-trump-accounts-musk-says-more-on-the-way/",
@@ -107,7 +191,19 @@
       "sentiment": "neutral",
       "origin": "rss",
       "cluster_id": "n_d3de8e3b062581c4",
-      "cluster_size": 1
+      "cluster_size": 2,
+      "sources": [
+        {
+          "id": "n_d3de8e3b062581c4",
+          "source": "Teslarati",
+          "url": "https://www.teslarati.com/spacex-shares-arrive-in-kids-trump-accounts-musk-says-more-on-the-way/"
+        },
+        {
+          "id": "n_64568d577456a9f5",
+          "source": "Not a Tesla App",
+          "url": "https://www.notateslaapp.com/news/5228/spacex-and-elon-musk-donate-shares-to-92-million-us-kids"
+        }
+      ]
     },
     {
       "id": "n_641f4f23429a4a94",
@@ -173,6 +269,27 @@
       "cluster_size": 1
     },
     {
+      "id": "n_a3142aa48c1c93f3",
+      "source": "Not a Tesla App",
+      "url": "https://www.notateslaapp.com/news/5225/first-look-at-teslas-new-rear-and-side-camera-view-video",
+      "published_at": "2026-12-21T14:30:00.000Z",
+      "date": "2026-12-21",
+      "date_basis": "published",
+      "collected_at": "2026-12-22T14:52:11.218Z",
+      "title_en": "First Look at Tesla’s New Rear and Side Camera View [VIDEO]",
+      "summary_en": "Tesla’s Holiday Update adds an on-screen rear and side camera view to the refreshed Model 3 and Model Y. Here’s how it works.",
+      "title_ko": null,
+      "summary_ko": null,
+      "translated_at": null,
+      "translated_by": null,
+      "category": "기타",
+      "impact": 3,
+      "sentiment": "neutral",
+      "origin": "rss",
+      "cluster_id": "n_a3142aa48c1c93f3",
+      "cluster_size": 1
+    },
+    {
       "id": "n_da4dbb7c2f913090",
       "source": "Teslarati",
       "url": "https://www.teslarati.com/tesla-cybercab-riders-police-chase/",
@@ -191,6 +308,27 @@
       "sentiment": "neutral",
       "origin": "rss",
       "cluster_id": "n_da4dbb7c2f913090",
+      "cluster_size": 1
+    },
+    {
+      "id": "n_82b89ab8f59c6bae",
+      "source": "Not a Tesla App",
+      "url": "https://www.notateslaapp.com/news/5224/tesla-app-update-adds-cybercab-support-ahead-of-deliveries",
+      "published_at": "2026-12-20T16:30:00.000Z",
+      "date": "2026-12-21",
+      "date_basis": "published",
+      "collected_at": "2026-12-22T14:52:11.218Z",
+      "title_en": "Tesla App Update Adds Cybercab Support Ahead of Deliveries",
+      "summary_en": "Tesla app 4.64.0 adds Cybercab support, including Banish-style self-parking and Hold mode, ahead of the first personal Cybercab deliveries.",
+      "title_ko": null,
+      "summary_ko": null,
+      "translated_at": null,
+      "translated_by": null,
+      "category": "로보택시",
+      "impact": 4,
+      "sentiment": "neutral",
+      "origin": "rss",
+      "cluster_id": "n_82b89ab8f59c6bae",
       "cluster_size": 1
     },
     {
