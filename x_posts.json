@@ -1,6 +1,6 @@
 {
   "schema": "teslahub-x/v1",
-  "generated_at": "2026-12-23T00:42:31Z",
+  "generated_at": "2026-12-23T07:43:41Z",
   "accounts": [
     "SawyerMerritt",
     "Tesla",
@@ -8,8 +8,85 @@
     "elonmusk",
     "SpaceX"
   ],
-  "total": 120,
+  "total": 126,
   "posts": [
+    {
+      "id": "x_2135640090047324255",
+      "post_id": "2135640090047324255",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-23T07:34:10Z",
+      "date": "2026-12-23",
+      "url": "https://x.com/SawyerMerritt/status/2135640090047324255",
+      "text_ko": "소여 메릿은 테슬라 FSD V15.1.6 배포가 시작됐으며, 자신의 모델 Y에서 내려받는 중이라고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-23T07:43:41Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2135610940745777425",
+      "post_id": "2135610940745777425",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-23T05:38:20Z",
+      "date": "2026-12-23",
+      "url": "https://x.com/SawyerMerritt/status/2135610940745777425",
+      "text_ko": "소여 메릿은 캘리포니아 산타나 로 쇼룸에서 1월 4일까지 테슬라 신형 로드스터를 볼 수 있고, 사이버캡과 새 FSD 시뮬레이터도 전시돼 있다고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-23T07:43:41Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2135603823074758712",
+      "post_id": "2135603823074758712",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-23T05:10:03Z",
+      "date": "2026-12-23",
+      "url": "https://x.com/SawyerMerritt/status/2135603823074758712",
+      "text_ko": "소여 메릿은 테슬라가 매니토바주의 전기차 리베이트 프로그램에서 테슬라 캐나다를 제외한 결정을 법정에서 문제 삼았고, 회사 측 변호사는 그 이유가 일론 머스크에 대한 반감이라고 주장했다고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-23T07:43:41Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2135585689379188905",
+      "post_id": "2135585689379188905",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-23T03:58:00Z",
+      "date": "2026-12-23",
+      "url": "https://x.com/SawyerMerritt/status/2135585689379188905",
+      "text_ko": "소여 메릿은 12월 22일 스페이스X가 궤도 로켓의 두 단을 모두 회수했고, 12월 23일에는 테슬라가 운전대와 페달이 없는 사이버캡의 첫 고객 인도를 한다고 정리했다.",
+      "related_article_ids": [
+        "n_54320d61640848ac",
+        "n_1247268d1d371ac6"
+      ],
+      "collected_at": "2026-12-23T07:43:41Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2135572572276207967",
+      "post_id": "2135572572276207967",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-23T03:05:52Z",
+      "date": "2026-12-23",
+      "url": "https://x.com/SawyerMerritt/status/2135572572276207967",
+      "text_ko": "소여 메릿은 개인 고객용 테슬라 사이버캡의 첫 인도가 12월 23일 공식적으로 시작된다고 전했다.",
+      "related_article_ids": [
+        "n_1247268d1d371ac6"
+      ],
+      "collected_at": "2026-12-23T07:43:41Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2135492287077687331",
+      "post_id": "2135492287077687331",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-22T21:46:51Z",
+      "date": "2026-12-23",
+      "url": "https://x.com/SawyerMerritt/status/2135492287077687331",
+      "text_ko": "소여 메릿은 스타십 부스터 포획의 새 영상을 공유했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-23T07:43:41Z",
+      "collected_by": "grok-routine"
+    },
     {
       "id": "x_2135491927021932996",
       "post_id": "2135491927021932996",
