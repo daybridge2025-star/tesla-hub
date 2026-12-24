@@ -1,6 +1,6 @@
 {
   "schema": "teslahub-x/v1",
-  "generated_at": "2026-12-24T00:48:22Z",
+  "generated_at": "2026-12-24T07:44:03Z",
   "accounts": [
     "SawyerMerritt",
     "Tesla",
@@ -8,8 +8,32 @@
     "elonmusk",
     "SpaceX"
   ],
-  "total": 148,
+  "total": 150,
   "posts": [
+    {
+      "id": "x_2136002606157955165",
+      "post_id": "2136002606157955165",
+      "handle": "elonmusk",
+      "posted_at": "2026-12-24T07:34:40Z",
+      "date": "2026-12-24",
+      "url": "https://x.com/elonmusk/status/2136002606157955165",
+      "text_ko": "일론 머스크는 테슬라 태양광이 12개월 안에 양산을 시작하지 않으면 실망스러울 것이라고 했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-24T07:44:03Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2135943611309240743",
+      "post_id": "2135943611309240743",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-24T03:40:15Z",
+      "date": "2026-12-24",
+      "url": "https://x.com/SawyerMerritt/status/2135943611309240743",
+      "text_ko": "소여 메릿은 텍사스에 짓는 테슬라의 100억 달러 규모 태양광 공장 공사가 순조롭게 진행 중이며, 연 100GW를 생산할 예정이라고 전했다. 공사는 2028년 끝나고 상업 가동은 2029년 초로 예상된다고 했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-24T07:44:03Z",
+      "collected_by": "grok-routine"
+    },
     {
       "id": "x_2135898731710972158",
       "post_id": "2135898731710972158",
