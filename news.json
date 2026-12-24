@@ -1,30 +1,72 @@
 {
   "schema": "teslahub-news/v1",
-  "generated_at": "2026-12-23T05:31:51.614Z",
-  "latest_date": "2026-12-23",
-  "total": 328,
-  "pending_translation": 0,
+  "generated_at": "2026-12-24T05:36:36.294Z",
+  "latest_date": "2026-12-24",
+  "total": 330,
+  "pending_translation": 2,
   "source_status": {
     "Electrek": {
       "ok": true,
-      "count": 4,
+      "count": 5,
       "error": null,
-      "fetched_at": "2026-12-23T05:31:51.777Z"
+      "fetched_at": "2026-12-24T05:36:36.550Z"
     },
     "Not a Tesla App": {
       "ok": true,
-      "count": 8,
+      "count": 5,
       "error": null,
-      "fetched_at": "2026-12-23T05:31:52.774Z"
+      "fetched_at": "2026-12-24T05:36:37.418Z"
     },
     "Teslarati": {
       "ok": true,
-      "count": 13,
+      "count": 12,
       "error": null,
-      "fetched_at": "2026-12-23T05:31:54.711Z"
+      "fetched_at": "2026-12-24T05:36:39.370Z"
     }
   },
   "items": [
+    {
+      "id": "n_07edd9d68938f076",
+      "source": "Electrek",
+      "url": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/",
+      "published_at": "2026-12-23T18:42:03.000Z",
+      "date": "2026-12-24",
+      "date_basis": "published",
+      "collected_at": "2026-12-24T05:36:36.294Z",
+      "title_en": "Tesla Cybercab ‘delivers itself’ to first buyer — we’ve seen this stunt",
+      "summary_en": "Tesla delivered its first Cybercab to a private customer in Austin today, and the company says the $29,990 two-seater drove itself to the buyer’s home. If that sounds familiar, it’s because Tesla did the same thing with a Model Y in June 2025.",
+      "title_ko": null,
+      "summary_ko": null,
+      "translated_at": null,
+      "translated_by": null,
+      "category": "로보택시",
+      "impact": 3,
+      "sentiment": "neutral",
+      "origin": "rss",
+      "cluster_id": "n_07edd9d68938f076",
+      "cluster_size": 1
+    },
+    {
+      "id": "n_18aca444795a39dc",
+      "source": "Teslarati",
+      "url": "https://www.teslarati.com/tesla-cybercab-drives-itself-owners-house-completing-first-delivery-autonomously/",
+      "published_at": "2026-12-23T17:41:19.000Z",
+      "date": "2026-12-24",
+      "date_basis": "published",
+      "collected_at": "2026-12-24T05:36:36.294Z",
+      "title_en": "Tesla Cybercab drives itself to owner’s house, completing first delivery autonomously",
+      "summary_en": "A Tesla Cybercab drove itself to its owner’s house today, completing the first delivery of the vehicle, and of course, it happened fully autonomously. The car arrived this morning to Matt Holm, a resident of Austin, Texas.",
+      "title_ko": null,
+      "summary_ko": null,
+      "translated_at": null,
+      "translated_by": null,
+      "category": "로보택시",
+      "impact": 4,
+      "sentiment": "neutral",
+      "origin": "rss",
+      "cluster_id": "n_18aca444795a39dc",
+      "cluster_size": 1
+    },
     {
       "id": "n_1247268d1d371ac6",
       "source": "Teslarati",
