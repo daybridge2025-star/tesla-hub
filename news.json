@@ -1,30 +1,51 @@
 {
   "schema": "teslahub-news/v1",
-  "generated_at": "2026-12-24T05:36:36.294Z",
+  "generated_at": "2026-12-24T14:44:11.917Z",
   "latest_date": "2026-12-24",
-  "total": 330,
-  "pending_translation": 0,
+  "total": 331,
+  "pending_translation": 1,
   "source_status": {
     "Electrek": {
       "ok": true,
       "count": 5,
       "error": null,
-      "fetched_at": "2026-12-24T05:36:36.550Z"
+      "fetched_at": "2026-12-24T14:44:12.053Z"
     },
     "Not a Tesla App": {
       "ok": true,
       "count": 5,
       "error": null,
-      "fetched_at": "2026-12-24T05:36:37.418Z"
+      "fetched_at": "2026-12-24T14:44:13.088Z"
     },
     "Teslarati": {
       "ok": true,
-      "count": 12,
+      "count": 13,
       "error": null,
-      "fetched_at": "2026-12-24T05:36:39.370Z"
+      "fetched_at": "2026-12-24T14:44:15.049Z"
     }
   },
   "items": [
+    {
+      "id": "n_72cbf075de774b05",
+      "source": "Teslarati",
+      "url": "https://www.teslarati.com/tesla-cybercab-downtown-dallas-staging-lot/",
+      "published_at": "2026-12-24T07:40:05.000Z",
+      "date": "2026-12-24",
+      "date_basis": "published",
+      "collected_at": "2026-12-24T14:44:11.917Z",
+      "title_en": "Tesla Cybercab army spotted in downtown Dallas right after a massive Texas registration surge",
+      "summary_en": "A downtown Dallas Cybercab lot with an estimated 60 to 80 Tesla vehicles surfaced Wednesday.",
+      "title_ko": null,
+      "summary_ko": null,
+      "translated_at": null,
+      "translated_by": null,
+      "category": "로보택시",
+      "impact": 2,
+      "sentiment": "bullish",
+      "origin": "rss",
+      "cluster_id": "n_72cbf075de774b05",
+      "cluster_size": 1
+    },
     {
       "id": "n_07edd9d68938f076",
       "source": "Electrek",
