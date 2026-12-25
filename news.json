@@ -3,7 +3,7 @@
   "generated_at": "2026-12-24T14:44:11.917Z",
   "latest_date": "2026-12-24",
   "total": 331,
-  "pending_translation": 1,
+  "pending_translation": 0,
   "source_status": {
     "Electrek": {
       "ok": true,
@@ -35,10 +35,10 @@
       "collected_at": "2026-12-24T14:44:11.917Z",
       "title_en": "Tesla Cybercab army spotted in downtown Dallas right after a massive Texas registration surge",
       "summary_en": "A downtown Dallas Cybercab lot with an estimated 60 to 80 Tesla vehicles surfaced Wednesday.",
-      "title_ko": null,
-      "summary_ko": null,
-      "translated_at": null,
-      "translated_by": null,
+      "title_ko": "텍사스 등록 급증 직후 댈러스 도심에서 테슬라 사이버캡 대규모 차량 포착",
+      "summary_ko": "수요일 댈러스 도심에서 테슬라 차량 약 60~80대가 있는 사이버캡 주차장이 포착됐다.",
+      "translated_at": "2026-12-25T01:20:55Z",
+      "translated_by": "grok-routine",
       "category": "로보택시",
       "impact": 2,
       "sentiment": "bullish",
