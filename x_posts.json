@@ -1,6 +1,6 @@
 {
   "schema": "teslahub-x/v1",
-  "generated_at": "2026-12-24T07:44:03Z",
+  "generated_at": "2026-12-25T00:48:53Z",
   "accounts": [
     "SawyerMerritt",
     "Tesla",
@@ -8,8 +8,56 @@
     "elonmusk",
     "SpaceX"
   ],
-  "total": 150,
+  "total": 154,
   "posts": [
+    {
+      "id": "x_2136177400849572074",
+      "post_id": "2136177400849572074",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-24T19:09:15Z",
+      "date": "2026-12-25",
+      "url": "https://x.com/SawyerMerritt/status/2136177400849572074",
+      "text_ko": "소여 메릿은 테슬라 FSD V15.2에서 후진 주차와 전진 주차 중 원하는 방식을 고를 수 있으며, 주차하려는 위치의 홀로그램 차량을 누르면 된다고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-25T00:48:53Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2136175816736129455",
+      "post_id": "2136175816736129455",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-24T19:02:57Z",
+      "date": "2026-12-25",
+      "url": "https://x.com/SawyerMerritt/status/2136175816736129455",
+      "text_ko": "소여 메릿은 FSD V15.2에서 리얼리티 뷰의 아무 곳이나 누르면 테슬라가 지정한 자리에 주차하거나 원하는 곳에 정차할 수 있게 된다고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-25T00:48:53Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2136175152350286205",
+      "post_id": "2136175152350286205",
+      "handle": "Tesla",
+      "posted_at": "2026-12-24T19:00:19Z",
+      "date": "2026-12-25",
+      "url": "https://x.com/Tesla/status/2136175152350286205",
+      "text_ko": "테슬라 공식 계정은 FSD v15.2에서 리얼리티 뷰의 원하는 위치를 누르면 지정한 자리에 주차하거나 연석에 정차하고 차고에서 나올 수 있다고 밝혔다. 주차 위치에는 홀로그램 차량이 나타나며, 이를 눌러 차량이 향하는 방향을 바꿀 수 있고 곧 배포된다고 했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-25T00:48:53Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2136122644453884139",
+      "post_id": "2136122644453884139",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-24T15:31:40Z",
+      "date": "2026-12-25",
+      "url": "https://x.com/SawyerMerritt/status/2136122644453884139",
+      "text_ko": "소여 메릿은 테슬라 기가 베를린 공장장 앙드레 티리히가 독일 최대 산별노조 IG메탈이 과거의 이념적 세계에 산다며 테슬라에는 이 노조가 필요 없다고 말했다고 전했다. 노조는 주당 근무시간을 38시간에서 35시간으로 줄이라고 요구해 왔다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-25T00:48:53Z",
+      "collected_by": "grok-routine"
+    },
     {
       "id": "x_2136002606157955165",
       "post_id": "2136002606157955165",
