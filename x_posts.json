@@ -1,6 +1,6 @@
 {
   "schema": "teslahub-x/v1",
-  "generated_at": "2026-12-26T00:46:07Z",
+  "generated_at": "2026-12-26T07:48:10Z",
   "accounts": [
     "SawyerMerritt",
     "Tesla",
@@ -8,7 +8,7 @@
     "elonmusk",
     "SpaceX"
   ],
-  "total": 156,
+  "total": 158,
   "posts": [
     {
       "id": "x_2130916735486144583",
@@ -1927,6 +1927,30 @@
       "text_ko": "일론 머스크는 스페이스X 팀이 학습 연산의 전력 사용을 훈련 때마다 크게 개선했다고 밝혔다.",
       "related_article_ids": [],
       "collected_at": "2026-12-26T00:46:07Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2136641370169417827",
+      "post_id": "2136641370169417827",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-26T01:52:54Z",
+      "date": "2026-12-26",
+      "url": "https://x.com/SawyerMerritt/status/2136641370169417827",
+      "text_ko": "소여 메릿은 테슬라 FSD V15.2 배포가 시작됐으며, 자신의 모델 Y에서 내려받는 중이라고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-26T07:48:10Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2136641930968941027",
+      "post_id": "2136641930968941027",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-26T01:55:07Z",
+      "date": "2026-12-26",
+      "url": "https://x.com/SawyerMerritt/status/2136641930968941027",
+      "text_ko": "소여 메릿은 테슬라 FSD V15.2에서 음성으로 그록에게 자율주행 시작이나 속도 프로필 조정을 요청할 수 있고, 그록이 내비게이션 경로 변경, 경유지 추가, 목적지 변경도 할 수 있다고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-26T07:48:10Z",
       "collected_by": "grok-routine"
     }
   ]
