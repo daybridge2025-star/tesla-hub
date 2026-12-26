@@ -1,30 +1,51 @@
 {
   "schema": "teslahub-news/v1",
-  "generated_at": "2026-12-25T05:23:56.496Z",
-  "latest_date": "2026-12-25",
-  "total": 343,
-  "pending_translation": 0,
+  "generated_at": "2026-12-26T14:01:45.315Z",
+  "latest_date": "2026-12-26",
+  "total": 344,
+  "pending_translation": 1,
   "source_status": {
     "Electrek": {
       "ok": true,
-      "count": 5,
+      "count": 3,
       "error": null,
-      "fetched_at": "2026-12-25T05:23:56.707Z"
+      "fetched_at": "2026-12-26T14:01:45.481Z"
     },
     "Not a Tesla App": {
       "ok": true,
-      "count": 14,
+      "count": 11,
       "error": null,
-      "fetched_at": "2026-12-25T05:23:57.722Z"
+      "fetched_at": "2026-12-26T14:01:46.477Z"
     },
     "Teslarati": {
       "ok": true,
-      "count": 13,
+      "count": 8,
       "error": null,
-      "fetched_at": "2026-12-25T05:23:59.658Z"
+      "fetched_at": "2026-12-26T14:01:48.426Z"
     }
   },
   "items": [
+    {
+      "id": "n_4a3ca26bb89e1baf",
+      "source": "Teslarati",
+      "url": "https://www.teslarati.com/japan-driverless-car-rules-tesla-cybercab/",
+      "published_at": "2026-12-26T07:12:59.000Z",
+      "date": "2026-12-26",
+      "date_basis": "published",
+      "collected_at": "2026-12-26T14:01:45.315Z",
+      "title_en": "Tesla Cybercab clears a key regulatory hurdle as Japan drops steering wheel requirements",
+      "summary_en": "Japan drops steering wheel and pedal rules on December 27, opening doors for Tesla Cybercab.",
+      "title_ko": null,
+      "summary_ko": null,
+      "translated_at": null,
+      "translated_by": null,
+      "category": "로보택시",
+      "impact": 3,
+      "sentiment": "bearish",
+      "origin": "rss",
+      "cluster_id": "n_4a3ca26bb89e1baf",
+      "cluster_size": 1
+    },
     {
       "id": "n_8fe2bcadb6fe8e25",
       "source": "Teslarati",
