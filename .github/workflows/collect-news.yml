@@ -2,7 +2,7 @@ name: collect-news
 
 on:
   schedule:
-    - cron: "0 0,7 * * *" # 09:00 and 16:00 KST
+    - cron: "0 0,7,13,18 * * *" # 09:00, 16:00, 22:00 and 03:00 KST
   workflow_dispatch:
 
 permissions:

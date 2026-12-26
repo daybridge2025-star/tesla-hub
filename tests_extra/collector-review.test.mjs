@@ -13,7 +13,8 @@ const fx = (f) => readFileSync(path.join(here, '..', 'tests', 'fixtures', f), 'u
 const NOW = '2026-12-10T13:00:00.000Z';
 const ELECTREK = 'https://electrek.co/guides/tesla/feed/';
 const TESLARATI_FEED = 'https://www.teslarati.com/feed/';
-const NATA = /^https:\/\/www\.notateslaapp\.com\/rss\?page=(\d+)$/;
+// GRO-43: with --since, page 1 is the plain /rss (fresh); ?page=1 was served stale from CDN cache.
+const NATA = /^https:\/\/www\.notateslaapp\.com\/rss(\?page=\d+)?$/;
 const WP = /^https:\/\/www\.teslarati\.com\/wp-json\/wp\/v2\/posts\?/;
 
 const resp = (status, body) => ({ status, ok: status >= 200 && status < 300, text: async () => body });

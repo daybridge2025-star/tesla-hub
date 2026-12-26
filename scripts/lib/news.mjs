@@ -14,11 +14,17 @@ const KST_OFFSET_MS = 9 * 60 * 60 * 1000;
 
 // ---------- URL / id / date ----------
 
+const ID_QUERY_KEYS = ['idxno', 'article_id', 'art_id', 'news_id', 'newsId', 'wr_id', 'no'];
+
 export function canonicalUrl(raw) {
   const u = new URL(String(raw).trim());
   const host = u.hostname.toLowerCase().replace(/^www\./, '');
   const p = u.pathname.replace(/\/+$/, '');
-  return `https://${host}${p}`;
+  // Article-identifying query params (e.g. Korean CMS articleView.html?idxno=123) are kept so
+  // distinct articles on the same path do not collapse to one id. Tracking params stay dropped.
+  const ids = ID_QUERY_KEYS.filter((k) => u.searchParams.has(k))
+    .map((k) => `${k}=${encodeURIComponent(u.searchParams.get(k))}`);
+  return `https://${host}${p}${ids.length ? '?' + ids.join('&') : ''}`;
 }
 
 export function makeId(url) {

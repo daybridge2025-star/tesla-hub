@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// TeslaHub news collector (no paid API). Fetches 3 RSS/WordPress sources, merges into news.json
+// TeslaHub news collector (no paid API). Fetches RSS/WordPress sources, merges into news.json
 // without touching translation fields, validates, writes atomically.
 //
 // Usage:
@@ -15,9 +15,15 @@ import { execFile } from 'node:child_process';
 import { pathToFileURL } from 'node:url';
 import path from 'node:path';
 import {
-  parseFeed, parseWpPosts, fromSnapshotItem, mergeItems, buildDoc, validateDoc, kstDate,
+  decodeEntities, parseFeed, parseWpPosts, fromSnapshotItem, mergeItems, buildDoc, validateDoc, kstDate,
 } from './lib/news.mjs';
 import { clusterItems } from './lib/cluster.mjs';
+import {
+  makeId, normalizeTitle,
+} from './lib/news.mjs';
+import {
+  isTopicRelated, isBingKeep, isYahooKeep, isSpaceXRelated, resolveBingItems, dedupeBingItems, BING_QUERIES, bingUrl,
+} from './lib/sources.mjs';
 
 const UA = 'TeslaHubCollector/1.0 (+https://github.com/daybridge2025-star/tesla-hub)';
 const ACCEPT = 'application/rss+xml, application/xml, application/json;q=0.9, */*;q=0.8';
@@ -124,7 +130,12 @@ const SOURCES = [
       for (let page = 1; page <= pages; page++) {
         let r;
         try {
-          r = await getFeed(fetchText, `https://www.notateslaapp.com/rss?page=${page}`);
+          // With --since, ?page=1 has been observed served from a ~40h-old Cloudflare cache;
+          // the plain /rss is fresh. Later pages still use ?page=N.
+          const url = since && page === 1
+            ? 'https://www.notateslaapp.com/rss'
+            : `https://www.notateslaapp.com/rss?page=${page}`;
+          r = await getFeed(fetchText, url);
         } catch (e) {
           if (page === 1) throw e;
           return { items, error: `page ${page}: ${errMsg(e)}`, via };
@@ -181,7 +192,82 @@ const SOURCES = [
       return { items, error: null, via };
     },
   },
+  // ---- GRO-43 additional sources ----
+  {
+    name: 'Bundeskartellamt',
+    async run({ fetchText, now, since }) {
+      const r = await getFeed(fetchText, 'https://www.bundeskartellamt.de/DE/Service/RSS/_documents/rssnewsfeed.xml');
+      const items = parseFeed(r.body, 'Bundeskartellamt', now).filter(keepSince(since)).filter(isTopicRelated);
+      return { items, error: null, via: r.via };
+    },
+  },
+  {
+    name: 'Teslamag',
+    async run({ fetchText, now, since }) {
+      const r = await getFeed(fetchText, 'https://teslamag.de/feed');
+      const items = parseFeed(r.body, 'Teslamag', now).filter(keepSince(since)).filter(isTopicRelated);
+      return { items, error: null, via: r.via };
+    },
+  },
+  {
+    name: 'Yahoo Finance',
+    async run({ fetchText, now, since }) {
+      const r = await getFeed(fetchText, 'https://feeds.finance.yahoo.com/rss/2.0/headline?s=TSLA&region=US&lang=en-US');
+      const items = parseFeed(r.body, 'Yahoo Finance', now).filter(keepSince(since)).filter(isYahooKeep);
+      return { items, error: null, via: r.via };
+    },
+  },
+  {
+    name: 'Spaceflight Now',
+    async run({ fetchText, now, since }) {
+      const r = await getFeed(fetchText, 'https://spaceflightnow.com/feed/');
+      const items = parseFeed(r.body, 'Spaceflight Now', now).filter(keepSince(since)).filter(isSpaceXRelated);
+      return { items, error: null, via: r.via };
+    },
+  },
+  {
+    name: 'Bing News',
+    async run({ fetchText, now, since }) {
+      const items = [];
+      const errors = [];
+      let okCount = 0;
+      let via = 'fetch';
+      for (const query of BING_QUERIES) {
+        try {
+          const r = await getFeed(fetchText, bingUrl(query));
+          if (r.via === 'curl') via = 'curl';
+          const parsed = parseBingFeed(r.body, now);
+          okCount++;
+          items.push(...parsed);
+        } catch (e) {
+          errors.push(`${query.q}: ${errMsg(e)}`);
+        }
+      }
+      if (okCount === 0) throw new Error(errors.join('; ') || 'all Bing queries failed');
+      // Resolve redirects first, then date/relevance filters, then dedupe, so an old or
+      // off-topic copy cannot displace a newer relevant article with the same title.
+      const cleaned = dedupeBingItems(
+        resolveBingItems(items, { makeId }).filter(keepSince(since)).filter(isBingKeep),
+        { normalizeTitle },
+      );
+      return { items: cleaned, error: errors.length ? errors.join('; ') : null, via };
+    },
+  },
 ];
+
+// Parse Bing RSS items together with their <News:Source> publisher (" on MSN" suffix dropped).
+function parseBingFeed(xml, nowIso) {
+  const out = [];
+  const blocks = String(xml).match(/<item\b[^>]*>[\s\S]*?<\/item>/gi) || [];
+  for (const block of blocks) {
+    const [it] = parseFeed(block, 'Bing News', nowIso);
+    if (!it) continue;
+    const m = block.match(/<News:Source>([\s\S]*?)<\/News:Source>/i);
+    const src = m ? decodeEntities(m[1].replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')).replace(/\s+on MSN$/i, '').trim() : '';
+    out.push(src ? { ...it, source: src } : it);
+  }
+  return out;
+}
 
 function readExisting(file) {
   if (!existsSync(file)) return null;
