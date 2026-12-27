@@ -1,6 +1,6 @@
 {
   "schema": "teslahub-x/v1",
-  "generated_at": "2026-12-26T07:48:10Z",
+  "generated_at": "2026-12-27T00:42:33Z",
   "accounts": [
     "SawyerMerritt",
     "Tesla",
@@ -8,7 +8,7 @@
     "elonmusk",
     "SpaceX"
   ],
-  "total": 158,
+  "total": 172,
   "posts": [
     {
       "id": "x_2130916735486144583",
@@ -1951,6 +1951,178 @@
       "text_ko": "소여 메릿은 테슬라 FSD V15.2에서 음성으로 그록에게 자율주행 시작이나 속도 프로필 조정을 요청할 수 있고, 그록이 내비게이션 경로 변경, 경유지 추가, 목적지 변경도 할 수 있다고 전했다.",
       "related_article_ids": [],
       "collected_at": "2026-12-26T07:48:10Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2136734718343397384",
+      "post_id": "2136734718343397384",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-26T08:03:50Z",
+      "date": "2026-12-26",
+      "url": "https://x.com/SawyerMerritt/status/2136734718343397384",
+      "text_ko": "소여 메릿은 테슬라 FSD V15.2에서 리얼리티 뷰의 주차 자리를 눌러 위치를 지정했고, 후진 주차와 전진 주차 중 고를 수 있다고 전했다.",
+      "related_article_ids": [
+        "n_8fe2bcadb6fe8e25"
+      ],
+      "collected_at": "2026-12-27T00:42:33Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2136754199035625669",
+      "post_id": "2136754199035625669",
+      "handle": "elonmusk",
+      "posted_at": "2026-12-26T09:21:14Z",
+      "date": "2026-12-26",
+      "url": "https://x.com/elonmusk/status/2136754199035625669",
+      "text_ko": "일론 머스크는 이제 전문 운전기사에게 말하듯 테슬라에 말로 지시할 수 있다고 밝혔다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-27T00:42:33Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2136759466611589575",
+      "post_id": "2136759466611589575",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-26T09:42:10Z",
+      "date": "2026-12-26",
+      "url": "https://x.com/SawyerMerritt/status/2136759466611589575",
+      "text_ko": "소여 메릿은 테슬라 FSD V15.2로 처음 18분간 주행하며 주차 자리 선택과 그록 음성 내비게이션 조작 등 새 기능을 소개했고, 음성만으로 자율주행과 경로 안내를 할 수 있다고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-27T00:42:33Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2136760751905763489",
+      "post_id": "2136760751905763489",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-26T09:47:17Z",
+      "date": "2026-12-26",
+      "url": "https://x.com/SawyerMerritt/status/2136760751905763489",
+      "text_ko": "소여 메릿은 테슬라 FSD V15.2에서 그록에게 '다음 왼쪽'이나 '다음 출구'처럼 말해 음성만으로 차량을 조작할 수 있다고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-27T00:42:33Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2136762145354207513",
+      "post_id": "2136762145354207513",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-26T09:52:49Z",
+      "date": "2026-12-26",
+      "url": "https://x.com/SawyerMerritt/status/2136762145354207513",
+      "text_ko": "소여 메릿은 테슬라 FSD V15.2에서 집 차고에 후진으로 넣을지 전진으로 넣을지 고를 수 있으며, 홀로그램 차량을 눌러 방향을 바꾼다고 전했다.",
+      "related_article_ids": [
+        "n_8fe2bcadb6fe8e25"
+      ],
+      "collected_at": "2026-12-27T00:42:33Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2136860428152311922",
+      "post_id": "2136860428152311922",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-26T16:23:21Z",
+      "date": "2026-12-27",
+      "url": "https://x.com/SawyerMerritt/status/2136860428152311922",
+      "text_ko": "소여 메릿은 테슬라가 마이애미 사이버캡의 회당 5달러 출시 프로모션 요금을 종료했다고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-27T00:42:33Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2136872022420373681",
+      "post_id": "2136872022420373681",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-26T17:09:25Z",
+      "date": "2026-12-27",
+      "url": "https://x.com/SawyerMerritt/status/2136872022420373681",
+      "text_ko": "소여 메릿은 테슬라 FSD V15.2에서 자율주행 시작을 따로 지시하지 않아도, 그록에게 가장 가까운 식료품점으로 가자고 말하면 주행을 시작한다고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-27T00:42:33Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2136887231071600957",
+      "post_id": "2136887231071600957",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-26T18:09:51Z",
+      "date": "2026-12-27",
+      "url": "https://x.com/SawyerMerritt/status/2136887231071600957",
+      "text_ko": "소여 메릿은 테슬라 FSD V15.2의 탭 투 고 주차·정차 기능으로 원하는 위치를 누르면 그곳으로 이동하며, 홀로그램 차량으로 후진 주차와 전진 주차를 고를 수 있다고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-27T00:42:33Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2136894455722455419",
+      "post_id": "2136894455722455419",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-26T18:38:34Z",
+      "date": "2026-12-27",
+      "url": "https://x.com/SawyerMerritt/status/2136894455722455419",
+      "text_ko": "소여 메릿은 테슬라 FSD V15.2에서 그록 음성만으로 내비게이션 경로를 바꾸고, 속도를 줄이거나 높이라고 말할 수 있다고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-27T00:42:33Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2136919260257738854",
+      "post_id": "2136919260257738854",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-26T20:17:08Z",
+      "date": "2026-12-27",
+      "url": "https://x.com/SawyerMerritt/status/2136919260257738854",
+      "text_ko": "소여 메릿은 브리티시 에어웨이즈의 스타링크 기내 와이파이 후기를 소개했으며, 리뷰는 다운로드 속도가 약 285Mbps였다고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-27T00:42:33Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2136932457563738126",
+      "post_id": "2136932457563738126",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-26T21:09:34Z",
+      "date": "2026-12-27",
+      "url": "https://x.com/SawyerMerritt/status/2136932457563738126",
+      "text_ko": "소여 메릿은 운전대와 페달이 없는 완전 자율주행차를 고객이 인도받기 시작했고, 테슬라가 로보택시 차량단을 빠르게 늘리고 있다고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-27T00:42:33Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2136950232176906556",
+      "post_id": "2136950232176906556",
+      "handle": "SpaceX",
+      "posted_at": "2026-12-26T22:20:12Z",
+      "date": "2026-12-27",
+      "url": "https://x.com/SpaceX/status/2136950232176906556",
+      "text_ko": "스페이스X가 캘리포니아에서 팰컨 9으로 스타링크 위성 27기를 발사하는 중계를 안내했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-27T00:42:33Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2136968018433642959",
+      "post_id": "2136968018433642959",
+      "handle": "SpaceX",
+      "posted_at": "2026-12-26T23:30:53Z",
+      "date": "2026-12-27",
+      "url": "https://x.com/SpaceX/status/2136968018433642959",
+      "text_ko": "스페이스X가 스타링크 위성 27기의 배치가 확인됐다고 밝혔다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-27T00:42:33Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2136975877590450682",
+      "post_id": "2136975877590450682",
+      "handle": "SpaceX",
+      "posted_at": "2026-12-27T00:02:06Z",
+      "date": "2026-12-27",
+      "url": "https://x.com/SpaceX/status/2136975877590450682",
+      "text_ko": "스페이스X가 캘리포니아에서 팰컨 9으로 스타링크 위성 27기를 발사했다고 밝혔다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-27T00:42:33Z",
       "collected_by": "grok-routine"
     }
   ]
