@@ -1,6 +1,6 @@
 {
   "schema": "teslahub-x/v1",
-  "generated_at": "2026-12-27T00:42:33Z",
+  "generated_at": "2026-12-27T07:42:27Z",
   "accounts": [
     "SawyerMerritt",
     "Tesla",
@@ -8,7 +8,7 @@
     "elonmusk",
     "SpaceX"
   ],
-  "total": 172,
+  "total": 174,
   "posts": [
     {
       "id": "x_2130916735486144583",
@@ -2123,6 +2123,30 @@
       "text_ko": "스페이스X가 캘리포니아에서 팰컨 9으로 스타링크 위성 27기를 발사했다고 밝혔다.",
       "related_article_ids": [],
       "collected_at": "2026-12-27T00:42:33Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2136994025341362669",
+      "post_id": "2136994025341362669",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-27T01:14:13Z",
+      "date": "2026-12-27",
+      "url": "https://x.com/SawyerMerritt/status/2136994025341362669",
+      "text_ko": "소여 메릿은 테슬라 FSD 탭 투 고와 주차 방향 표시에 추가 개선이 나올 예정이라고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-27T07:42:27Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2137009519335182585",
+      "post_id": "2137009519335182585",
+      "handle": "elonmusk",
+      "posted_at": "2026-12-27T02:15:47Z",
+      "date": "2026-12-27",
+      "url": "https://x.com/elonmusk/status/2137009519335182585",
+      "text_ko": "일론 머스크는 지난주 첫 이전 이후 계좌를 신청한 미국 어린이에게 스페이스X가 가능한 한 빨리 주식 2주를 이전할 것이라고 밝혔다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-27T07:42:27Z",
       "collected_by": "grok-routine"
     }
   ]
