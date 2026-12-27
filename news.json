@@ -3,7 +3,7 @@
   "generated_at": "2026-12-26T14:01:45.315Z",
   "latest_date": "2026-12-26",
   "total": 344,
-  "pending_translation": 1,
+  "pending_translation": 0,
   "source_status": {
     "Electrek": {
       "ok": true,
@@ -35,10 +35,10 @@
       "collected_at": "2026-12-26T14:01:45.315Z",
       "title_en": "Tesla Cybercab clears a key regulatory hurdle as Japan drops steering wheel requirements",
       "summary_en": "Japan drops steering wheel and pedal rules on December 27, opening doors for Tesla Cybercab.",
-      "title_ko": null,
-      "summary_ko": null,
-      "translated_at": null,
-      "translated_by": null,
+      "title_ko": "일본이 운전대 요건을 폐지하면서 테슬라 사이버캡이 주요 규제 관문을 통과",
+      "summary_ko": "일본은 12월 27일 운전대와 페달 규정을 폐지해 테슬라 사이버캡에 길을 연다.",
+      "translated_at": "2026-12-27T01:26:18Z",
+      "translated_by": "grok-routine",
       "category": "로보택시",
       "impact": 3,
       "sentiment": "bearish",
