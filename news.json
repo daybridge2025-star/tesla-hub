@@ -1,30 +1,51 @@
 {
   "schema": "teslahub-news/v1",
-  "generated_at": "2026-12-27T05:06:33.201Z",
+  "generated_at": "2026-12-27T14:19:49.932Z",
   "latest_date": "2026-12-27",
-  "total": 359,
-  "pending_translation": 0,
+  "total": 360,
+  "pending_translation": 1,
   "source_status": {
     "Electrek": {
       "ok": true,
       "count": 1,
       "error": null,
-      "fetched_at": "2026-12-27T05:06:33.450Z"
+      "fetched_at": "2026-12-27T14:19:50.121Z"
     },
     "Not a Tesla App": {
       "ok": true,
       "count": 18,
       "error": null,
-      "fetched_at": "2026-12-27T05:06:35.226Z"
+      "fetched_at": "2026-12-27T14:19:51.148Z"
     },
     "Teslarati": {
       "ok": true,
-      "count": 6,
+      "count": 7,
       "error": null,
-      "fetched_at": "2026-12-27T05:06:36.298Z"
+      "fetched_at": "2026-12-27T14:19:53.014Z"
     }
   },
   "items": [
+    {
+      "id": "n_9241fbabc4ffc4dc",
+      "source": "Teslarati",
+      "url": "https://www.teslarati.com/spacex-trump-accounts-two-shares-transfer/",
+      "published_at": "2026-12-27T08:23:11.000Z",
+      "date": "2026-12-27",
+      "date_basis": "published",
+      "collected_at": "2026-12-27T14:19:49.932Z",
+      "title_en": "SpaceX Trump Accounts get a second wave of 2 share transfers, Musk says",
+      "summary_en": "Musk says SpaceX will transfer 2 shares to Trump Accounts claimed after last week’s distribution.",
+      "title_ko": null,
+      "summary_ko": null,
+      "translated_at": null,
+      "translated_by": null,
+      "category": "머스크발언",
+      "impact": 3,
+      "sentiment": "neutral",
+      "origin": "rss",
+      "cluster_id": "n_9241fbabc4ffc4dc",
+      "cluster_size": 1
+    },
     {
       "id": "n_7b3a93a2033c53db",
       "source": "Not a Tesla App",
