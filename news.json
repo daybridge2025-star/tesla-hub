@@ -3,7 +3,7 @@
   "generated_at": "2026-12-28T05:40:07.070Z",
   "latest_date": "2026-12-28",
   "total": 361,
-  "pending_translation": 1,
+  "pending_translation": 0,
   "source_status": {
     "Electrek": {
       "ok": true,
@@ -35,10 +35,10 @@
       "collected_at": "2026-12-28T05:40:07.070Z",
       "title_en": "Tesla Cybercab owner shows the car driving off solo, hinting at Musk’s car sharing pitch",
       "summary_en": "A Cybercab owner shows his car driving off to charge while he walks his dog.",
-      "title_ko": null,
-      "summary_ko": null,
-      "translated_at": null,
-      "translated_by": null,
+      "title_ko": "테슬라 사이버캡 소유자가 차량이 혼자 출발하는 모습을 공개하며 머스크의 차량 공유 구상을 시사",
+      "summary_ko": "사이버캡 소유자가 개를 산책시키는 동안 자신의 차량이 충전하러 혼자 출발하는 모습을 보여 준다.",
+      "translated_at": "2026-12-28T08:26:45Z",
+      "translated_by": "grok-routine",
       "category": "로보택시",
       "impact": 3,
       "sentiment": "neutral",
