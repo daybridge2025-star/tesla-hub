@@ -1,6 +1,6 @@
 {
   "schema": "teslahub-x/v1",
-  "generated_at": "2026-12-27T07:42:27Z",
+  "generated_at": "2026-12-28T00:43:52Z",
   "accounts": [
     "SawyerMerritt",
     "Tesla",
@@ -8,7 +8,7 @@
     "elonmusk",
     "SpaceX"
   ],
-  "total": 174,
+  "total": 175,
   "posts": [
     {
       "id": "x_2130916735486144583",
@@ -2147,6 +2147,18 @@
       "text_ko": "일론 머스크는 지난주 첫 이전 이후 계좌를 신청한 미국 어린이에게 스페이스X가 가능한 한 빨리 주식 2주를 이전할 것이라고 밝혔다.",
       "related_article_ids": [],
       "collected_at": "2026-12-27T07:42:27Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2137041213614137374",
+      "post_id": "2137041213614137374",
+      "handle": "elonmusk",
+      "posted_at": "2026-12-27T04:21:44Z",
+      "date": "2026-12-27",
+      "url": "https://x.com/elonmusk/status/2137041213614137374",
+      "text_ko": "일론 머스크는 스타링크 위성 27기가 추가로 배치됐다고 밝혔다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-28T00:43:52Z",
       "collected_by": "grok-routine"
     }
   ]
