@@ -3,7 +3,7 @@
   "generated_at": "2026-12-27T14:19:49.932Z",
   "latest_date": "2026-12-27",
   "total": 360,
-  "pending_translation": 1,
+  "pending_translation": 0,
   "source_status": {
     "Electrek": {
       "ok": true,
@@ -35,10 +35,10 @@
       "collected_at": "2026-12-27T14:19:49.932Z",
       "title_en": "SpaceX Trump Accounts get a second wave of 2 share transfers, Musk says",
       "summary_en": "Musk says SpaceX will transfer 2 shares to Trump Accounts claimed after last week’s distribution.",
-      "title_ko": null,
-      "summary_ko": null,
-      "translated_at": null,
-      "translated_by": null,
+      "title_ko": "머스크, SpaceX 트럼프 계좌에 주식 2주 이전 2차분이 진행된다고 밝혀",
+      "summary_ko": "머스크는 지난주 배분 이후 신청된 트럼프 계좌에 SpaceX가 주식 2주를 이전할 것이라고 말했다.",
+      "translated_at": "2026-12-28T01:21:42Z",
+      "translated_by": "grok-routine",
       "category": "머스크발언",
       "impact": 3,
       "sentiment": "neutral",
