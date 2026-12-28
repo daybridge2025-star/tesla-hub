@@ -1,6 +1,6 @@
 {
   "schema": "teslahub-x/v1",
-  "generated_at": "2026-12-28T00:43:52Z",
+  "generated_at": "2026-12-28T07:44:46Z",
   "accounts": [
     "SawyerMerritt",
     "Tesla",
@@ -8,7 +8,7 @@
     "elonmusk",
     "SpaceX"
   ],
-  "total": 175,
+  "total": 176,
   "posts": [
     {
       "id": "x_2130916735486144583",
@@ -2159,6 +2159,18 @@
       "text_ko": "일론 머스크는 스타링크 위성 27기가 추가로 배치됐다고 밝혔다.",
       "related_article_ids": [],
       "collected_at": "2026-12-28T00:43:52Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2137386521678516382",
+      "post_id": "2137386521678516382",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-28T03:13:52Z",
+      "date": "2026-12-28",
+      "url": "https://x.com/SawyerMerritt/status/2137386521678516382",
+      "text_ko": "소여 메릿은 테슬라가 곧 모든 신형 사이버캡에 승하차를 돕는 손잡이를 넣을 예정이며, 고령자와 이동이 불편한 사람에게 특히 도움이 될 것이라고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-28T07:44:46Z",
       "collected_by": "grok-routine"
     }
   ]
