@@ -1,6 +1,6 @@
 {
   "schema": "teslahub-x/v1",
-  "generated_at": "2026-12-29T00:40:32Z",
+  "generated_at": "2026-12-29T07:42:37Z",
   "accounts": [
     "SawyerMerritt",
     "Tesla",
@@ -8,7 +8,7 @@
     "elonmusk",
     "SpaceX"
   ],
-  "total": 184,
+  "total": 187,
   "posts": [
     {
       "id": "x_2130916735486144583",
@@ -2269,6 +2269,42 @@
       "text_ko": "일론 머스크는 수요일까지 자녀 계좌를 신청하라고 안내했고, 인용된 발표는 새로 신청된 계좌에 스페이스X 주식 2주가 수요일에 예치된다고 밝혔다.",
       "related_article_ids": [],
       "collected_at": "2026-12-29T00:40:32Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2137782263244841046",
+      "post_id": "2137782263244841046",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-29T05:26:24Z",
+      "date": "2026-12-29",
+      "url": "https://x.com/SawyerMerritt/status/2137782263244841046",
+      "text_ko": "소여 메릿은 텍사스 플레이노에서 운전대와 페달이 없는 사이버캡 75대 이상이 목격됐고, 그곳이 댈러스의 현재 로보택시 운행 구역 밖이라고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-29T07:42:37Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2137801678254723245",
+      "post_id": "2137801678254723245",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-29T06:43:33Z",
+      "date": "2026-12-29",
+      "url": "https://x.com/SawyerMerritt/status/2137801678254723245",
+      "text_ko": "소여 메릿은 엔비디아가 스페이스X에 칩 할인을 준다는 뉴욕타임스 보도에 대해, 일론 머스크가 다른 구매자와 같은 가격을 내고 있다고 밝혔다고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-29T07:42:37Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2137802659620937961",
+      "post_id": "2137802659620937961",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-29T06:47:27Z",
+      "date": "2026-12-29",
+      "url": "https://x.com/SawyerMerritt/status/2137802659620937961",
+      "text_ko": "소여 메릿은 테슬라 FSD V15.2.1이 속도와 주차 개선을 포함해 며칠 안에 배포되기 시작하며, 인용된 내용은 새해 전 배포를 예고했다고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-29T07:42:37Z",
       "collected_by": "grok-routine"
     }
   ]
