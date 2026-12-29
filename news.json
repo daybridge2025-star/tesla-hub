@@ -1,30 +1,72 @@
 {
   "schema": "teslahub-news/v1",
-  "generated_at": "2026-12-29T06:39:23.002Z",
-  "latest_date": "2026-12-29",
-  "total": 372,
-  "pending_translation": 0,
+  "generated_at": "2026-12-29T15:41:43.886Z",
+  "latest_date": "2026-12-30",
+  "total": 374,
+  "pending_translation": 2,
   "source_status": {
     "Electrek": {
       "ok": true,
-      "count": 3,
+      "count": 5,
       "error": null,
-      "fetched_at": "2026-12-29T06:39:23.121Z"
+      "fetched_at": "2026-12-29T15:41:44.044Z"
     },
     "Not a Tesla App": {
       "ok": true,
       "count": 13,
       "error": null,
-      "fetched_at": "2026-12-29T06:39:24.931Z"
+      "fetched_at": "2026-12-29T15:41:45.073Z"
     },
     "Teslarati": {
       "ok": true,
       "count": 8,
       "error": null,
-      "fetched_at": "2026-12-29T06:39:26.121Z"
+      "fetched_at": "2026-12-29T15:41:49.385Z"
     }
   },
   "items": [
+    {
+      "id": "n_771a3b0c3a3aa0c9",
+      "source": "Electrek",
+      "url": "https://electrek.co/2026/12/29/tesla-cybercab-order-agreement-resale-ban-buyback/",
+      "published_at": "2026-12-29T15:00:15.000Z",
+      "date": "2026-12-30",
+      "date_basis": "published",
+      "collected_at": "2026-12-29T15:41:43.886Z",
+      "title_en": "Tesla bans Cybercab resale without its OK, but can buy it back anytime",
+      "summary_en": "You can buy a Tesla Cybercab for $29,990, but you can’t sell it without Tesla’s written permission. Break that rule and Tesla can shut the car down remotely and charge you at least $50,000.",
+      "title_ko": null,
+      "summary_ko": null,
+      "translated_at": null,
+      "translated_by": null,
+      "category": "로보택시",
+      "impact": 3,
+      "sentiment": "neutral",
+      "origin": "rss",
+      "cluster_id": "n_771a3b0c3a3aa0c9",
+      "cluster_size": 1
+    },
+    {
+      "id": "n_e689e3963b1e1b5e",
+      "source": "Electrek",
+      "url": "https://electrek.co/2026/12/29/nhtsa-tesla-door-handle-probe-3-7-million-cars/",
+      "published_at": "2026-12-29T14:14:55.000Z",
+      "date": "2026-12-29",
+      "date_basis": "published",
+      "collected_at": "2026-12-29T15:41:43.886Z",
+      "title_en": "NHTSA expands Tesla door handle probe to 3.7M cars, nearly every Tesla",
+      "summary_en": "NHTSA has expanded its investigation into Tesla’s electronic door handles from 174,290 cars to an estimated 3.7 million. That’s nearly every Tesla on US roads.",
+      "title_ko": null,
+      "summary_ko": null,
+      "translated_at": null,
+      "translated_by": null,
+      "category": "규제",
+      "impact": 4,
+      "sentiment": "neutral",
+      "origin": "rss",
+      "cluster_id": "n_e689e3963b1e1b5e",
+      "cluster_size": 1
+    },
     {
       "id": "n_cd47af49dd15f75f",
       "source": "Teslarati",
