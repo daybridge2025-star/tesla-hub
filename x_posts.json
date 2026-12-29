@@ -1,6 +1,6 @@
 {
   "schema": "teslahub-x/v1",
-  "generated_at": "2026-12-28T07:44:46Z",
+  "generated_at": "2026-12-29T00:40:32Z",
   "accounts": [
     "SawyerMerritt",
     "Tesla",
@@ -8,7 +8,7 @@
     "elonmusk",
     "SpaceX"
   ],
-  "total": 176,
+  "total": 184,
   "posts": [
     {
       "id": "x_2130916735486144583",
@@ -2171,6 +2171,104 @@
       "text_ko": "소여 메릿은 테슬라가 곧 모든 신형 사이버캡에 승하차를 돕는 손잡이를 넣을 예정이며, 고령자와 이동이 불편한 사람에게 특히 도움이 될 것이라고 전했다.",
       "related_article_ids": [],
       "collected_at": "2026-12-28T07:44:46Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2137571778666885277",
+      "post_id": "2137571778666885277",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-28T15:30:00Z",
+      "date": "2026-12-29",
+      "url": "https://x.com/SawyerMerritt/status/2137571778666885277",
+      "text_ko": "소여 메릿은 자율주행에 회의적이던 사람이 오스틴에서 사이버캡 로보택시를 여러 번 탄 뒤 긍정적으로 바뀌었고, 12월 19일 약 10마일 주행 요금이 약 20달러였다고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-29T00:40:32Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2137575080540455159",
+      "post_id": "2137575080540455159",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-28T15:43:08Z",
+      "date": "2026-12-29",
+      "url": "https://x.com/SawyerMerritt/status/2137575080540455159",
+      "text_ko": "소여 메릿은 이번 토요일 테슬라 4분기 인도량이 발표되며, 분기 최고 기록을 위해서는 497,100대, 2023년 연간 기록 경신을 위해서는 483,901대가 필요하다고 전했다.",
+      "related_article_ids": [
+        "n_8cb9079d2cdb4ed8"
+      ],
+      "collected_at": "2026-12-29T00:40:32Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2137577216284266739",
+      "post_id": "2137577216284266739",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-28T15:51:37Z",
+      "date": "2026-12-29",
+      "url": "https://x.com/SawyerMerritt/status/2137577216284266739",
+      "text_ko": "소여 메릿은 테슬라 FSD 감독형(유럽에서는 테슬라 어시스티드 드라이빙)이 스웨덴 고객 차량에 공식 배포되기 시작했다고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-29T00:40:32Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2137578472427905377",
+      "post_id": "2137578472427905377",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-28T15:56:36Z",
+      "date": "2026-12-29",
+      "url": "https://x.com/SawyerMerritt/status/2137578472427905377",
+      "text_ko": "소여 메릿은 모터트렌드의 에드 로가 모델 Y로 약 8,500마일을 FSD로 주행했으며, 심각한 사고나 충돌, 교통 위반이 없었다고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-29T00:40:32Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2137625332798640544",
+      "post_id": "2137625332798640544",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-28T19:02:49Z",
+      "date": "2026-12-29",
+      "url": "https://x.com/SawyerMerritt/status/2137625332798640544",
+      "text_ko": "소여 메릿은 테슬라 FSD(감독형)가 중동에서 처음 출시되며, 사우디아라비아에서 곧 배포가 시작된다고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-29T00:40:32Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2137639382920159358",
+      "post_id": "2137639382920159358",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-28T19:58:38Z",
+      "date": "2026-12-29",
+      "url": "https://x.com/SawyerMerritt/status/2137639382920159358",
+      "text_ko": "소여 메릿은 테슬라 모델 Y가 2026년 중국에서 SUV 판매 1위, 전체 차량 판매 2위이고 세계 판매 1위 차량이며, 노르웨이·네덜란드·한국에서도 판매 1위라고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-29T00:40:32Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2137666073067430140",
+      "post_id": "2137666073067430140",
+      "handle": "SpaceX",
+      "posted_at": "2026-12-28T21:44:42Z",
+      "date": "2026-12-29",
+      "url": "https://x.com/SpaceX/status/2137666073067430140",
+      "text_ko": "스페이스X는 스타베이스 타워 2에서 비행 16의 슈퍼헤비와 스타십을 포착하는 장면을 공개했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-29T00:40:32Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2137694661947044157",
+      "post_id": "2137694661947044157",
+      "handle": "elonmusk",
+      "posted_at": "2026-12-28T23:38:18Z",
+      "date": "2026-12-29",
+      "url": "https://x.com/elonmusk/status/2137694661947044157",
+      "text_ko": "일론 머스크는 수요일까지 자녀 계좌를 신청하라고 안내했고, 인용된 발표는 새로 신청된 계좌에 스페이스X 주식 2주가 수요일에 예치된다고 밝혔다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-29T00:40:32Z",
       "collected_by": "grok-routine"
     }
   ]
