@@ -1,30 +1,51 @@
 {
   "schema": "teslahub-news/v1",
-  "generated_at": "2026-12-29T15:41:43.886Z",
+  "generated_at": "2026-12-30T05:43:52.164Z",
   "latest_date": "2026-12-30",
-  "total": 374,
-  "pending_translation": 0,
+  "total": 375,
+  "pending_translation": 1,
   "source_status": {
     "Electrek": {
       "ok": true,
       "count": 5,
       "error": null,
-      "fetched_at": "2026-12-29T15:41:44.044Z"
+      "fetched_at": "2026-12-30T05:43:52.360Z"
     },
     "Not a Tesla App": {
       "ok": true,
-      "count": 13,
+      "count": 9,
       "error": null,
-      "fetched_at": "2026-12-29T15:41:45.073Z"
+      "fetched_at": "2026-12-30T05:43:53.568Z"
     },
     "Teslarati": {
       "ok": true,
       "count": 8,
       "error": null,
-      "fetched_at": "2026-12-29T15:41:49.385Z"
+      "fetched_at": "2026-12-30T05:43:55.275Z"
     }
   },
   "items": [
+    {
+      "id": "n_b8943f68f861744f",
+      "source": "Teslarati",
+      "url": "https://www.teslarati.com/tesla-improving-tap-to-park-feature-among-other-complaints/",
+      "published_at": "2026-12-29T16:16:25.000Z",
+      "date": "2026-12-30",
+      "date_basis": "published",
+      "collected_at": "2026-12-30T05:43:52.164Z",
+      "title_en": "Tesla is already improving its Tap to Park feature among other complaints",
+      "summary_en": "Tesla is already improving its Tap to Park feature, which rolled out with Full Self-Driving version 15.2 on Christmas night, Director of Engineering for FSD and Robotaxi, Phil Duan, said.",
+      "title_ko": null,
+      "summary_ko": null,
+      "translated_at": null,
+      "translated_by": null,
+      "category": "로보택시",
+      "impact": 3,
+      "sentiment": "neutral",
+      "origin": "rss",
+      "cluster_id": "n_b8943f68f861744f",
+      "cluster_size": 1
+    },
     {
       "id": "n_771a3b0c3a3aa0c9",
       "source": "Electrek",
