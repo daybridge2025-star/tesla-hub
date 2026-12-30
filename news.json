@@ -1,30 +1,51 @@
 {
   "schema": "teslahub-news/v1",
-  "generated_at": "2026-12-30T05:43:52.164Z",
+  "generated_at": "2026-12-30T14:56:55.725Z",
   "latest_date": "2026-12-30",
-  "total": 375,
-  "pending_translation": 0,
+  "total": 376,
+  "pending_translation": 1,
   "source_status": {
     "Electrek": {
       "ok": true,
       "count": 5,
       "error": null,
-      "fetched_at": "2026-12-30T05:43:52.360Z"
+      "fetched_at": "2026-12-30T14:56:56.177Z"
     },
     "Not a Tesla App": {
       "ok": true,
       "count": 9,
       "error": null,
-      "fetched_at": "2026-12-30T05:43:53.568Z"
+      "fetched_at": "2026-12-30T14:56:56.852Z"
     },
     "Teslarati": {
       "ok": true,
-      "count": 8,
+      "count": 9,
       "error": null,
-      "fetched_at": "2026-12-30T05:43:55.275Z"
+      "fetched_at": "2026-12-30T14:56:58.779Z"
     }
   },
   "items": [
+    {
+      "id": "n_d9d9c5e10f0ecc4d",
+      "source": "Teslarati",
+      "url": "https://www.teslarati.com/tesla-fsd-home-charger-option/",
+      "published_at": "2026-12-30T09:13:52.000Z",
+      "date": "2026-12-30",
+      "date_basis": "published",
+      "collected_at": "2026-12-30T14:56:55.725Z",
+      "title_en": "Tesla FSD is getting a home charger destination option",
+      "summary_en": "Phil Duan says Tesla FSD will get a home charger option, with no timing given.",
+      "title_ko": null,
+      "summary_ko": null,
+      "translated_at": null,
+      "translated_by": null,
+      "category": "FSD",
+      "impact": 3,
+      "sentiment": "neutral",
+      "origin": "rss",
+      "cluster_id": "n_d9d9c5e10f0ecc4d",
+      "cluster_size": 1
+    },
     {
       "id": "n_b8943f68f861744f",
       "source": "Teslarati",
