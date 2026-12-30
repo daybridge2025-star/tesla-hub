@@ -3,7 +3,7 @@
   "generated_at": "2026-12-30T05:43:52.164Z",
   "latest_date": "2026-12-30",
   "total": 375,
-  "pending_translation": 1,
+  "pending_translation": 0,
   "source_status": {
     "Electrek": {
       "ok": true,
@@ -35,10 +35,10 @@
       "collected_at": "2026-12-30T05:43:52.164Z",
       "title_en": "Tesla is already improving its Tap to Park feature among other complaints",
       "summary_en": "Tesla is already improving its Tap to Park feature, which rolled out with Full Self-Driving version 15.2 on Christmas night, Director of Engineering for FSD and Robotaxi, Phil Duan, said.",
-      "title_ko": null,
-      "summary_ko": null,
-      "translated_at": null,
-      "translated_by": null,
+      "title_ko": "테슬라, 다른 불만 사항과 함께 '탭 투 파크' 기능 이미 개선 중",
+      "summary_ko": "테슬라 FSD·로보택시 엔지니어링 디렉터 필 두안은 크리스마스 밤에 완전자율주행(FSD) 버전 15.2와 함께 배포된 '탭 투 파크' 기능을 테슬라가 이미 개선하고 있다고 말했다.",
+      "translated_at": "2026-12-30T08:23:46Z",
+      "translated_by": "grok-routine",
       "category": "로보택시",
       "impact": 3,
       "sentiment": "neutral",
