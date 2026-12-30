@@ -1,6 +1,6 @@
 {
   "schema": "teslahub-x/v1",
-  "generated_at": "2026-12-30T00:44:14Z",
+  "generated_at": "2026-12-30T07:40:01Z",
   "accounts": [
     "SawyerMerritt",
     "Tesla",
@@ -8,7 +8,7 @@
     "elonmusk",
     "SpaceX"
   ],
-  "total": 194,
+  "total": 199,
   "posts": [
     {
       "id": "x_2130916735486144583",
@@ -2391,6 +2391,66 @@
       "text_ko": "소여 메릿은 테슬라 로보택시 차량단이 완전 자율주행으로 2천만 마일 이상을 주행했으며, 한 달 전 600만 마일에서 늘었고 하루 평균 38만 마일 이상을 달린다고 전했다.",
       "related_article_ids": [],
       "collected_at": "2026-12-30T00:44:14Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2138077127685648822",
+      "post_id": "2138077127685648822",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-30T00:58:05Z",
+      "date": "2026-12-30",
+      "url": "https://x.com/SawyerMerritt/status/2138077127685648822",
+      "text_ko": "소여 메릿은 마커스 브라운리가 이날 인도받은 개인 테슬라 사이버캡을 둘러보는 영상을 공개했다고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-30T07:40:01Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2138080111064736193",
+      "post_id": "2138080111064736193",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-30T01:09:56Z",
+      "date": "2026-12-30",
+      "url": "https://x.com/SawyerMerritt/status/2138080111064736193",
+      "text_ko": "소여 메릿은 마커스 브라운리가 자신의 사이버캡에서 테슬라 FSD가 지점 간 자율주행 기술 가운데 가장 좋고, 사람 운전과 자연스럽게 섞인다고 평가했다고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-30T07:40:01Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2138111331492671659",
+      "post_id": "2138111331492671659",
+      "handle": "robotaxi",
+      "posted_at": "2026-12-30T03:14:00Z",
+      "date": "2026-12-30",
+      "url": "https://x.com/robotaxi/status/2138111331492671659",
+      "text_ko": "테슬라 로보택시 계정은 로보택시 차량단이 자율주행으로 2천만 마일 이상을 주행했다고 밝혔다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-30T07:40:01Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2138130329919508541",
+      "post_id": "2138130329919508541",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-30T04:29:29Z",
+      "date": "2026-12-30",
+      "url": "https://x.com/SawyerMerritt/status/2138130329919508541",
+      "text_ko": "소여 메릿은 테슬라 FSD(감독형)가 말레이시아에서 승인됐다고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-30T07:40:01Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2138132681636598196",
+      "post_id": "2138132681636598196",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-30T04:38:50Z",
+      "date": "2026-12-30",
+      "url": "https://x.com/SawyerMerritt/status/2138132681636598196",
+      "text_ko": "소여 메릿은 최근 48시간 동안 테슬라 FSD(감독형)가 스웨덴, 태국, 말레이시아, 사우디아라비아에서 승인됐다고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-30T07:40:01Z",
       "collected_by": "grok-routine"
     }
   ]
