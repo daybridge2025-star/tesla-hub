@@ -1,6 +1,6 @@
 {
   "schema": "teslahub-x/v1",
-  "generated_at": "2026-12-29T07:42:37Z",
+  "generated_at": "2026-12-30T00:44:14Z",
   "accounts": [
     "SawyerMerritt",
     "Tesla",
@@ -8,7 +8,7 @@
     "elonmusk",
     "SpaceX"
   ],
-  "total": 187,
+  "total": 194,
   "posts": [
     {
       "id": "x_2130916735486144583",
@@ -2305,6 +2305,92 @@
       "text_ko": "소여 메릿은 테슬라 FSD V15.2.1이 속도와 주차 개선을 포함해 며칠 안에 배포되기 시작하며, 인용된 내용은 새해 전 배포를 예고했다고 전했다.",
       "related_article_ids": [],
       "collected_at": "2026-12-29T07:42:37Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2137931656996503626",
+      "post_id": "2137931656996503626",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-29T15:20:02Z",
+      "date": "2026-12-30",
+      "url": "https://x.com/SawyerMerritt/status/2137931656996503626",
+      "text_ko": "소여 메릿은 스페이스X가 달 통신망 루나링크를 위해 위성 605기 운용 허가를 연방통신위원회(FCC)에 신청했으며, 달 궤도 288기와 지구-달 사이 우주선 연결용 317기로 구성된다고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-30T00:44:14Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2137934406232784980",
+      "post_id": "2137934406232784980",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-29T15:30:58Z",
+      "date": "2026-12-30",
+      "url": "https://x.com/SawyerMerritt/status/2137934406232784980",
+      "text_ko": "소여 메릿은 미국 도로교통안전국(NHTSA)이 테슬라 도어 핸들 조사를 17만 4천 대에서 370만 대로 넓히고, 예비 평가를 공학 분석 단계로 올렸다고 전했다.",
+      "related_article_ids": [
+        "n_e689e3963b1e1b5e"
+      ],
+      "collected_at": "2026-12-30T00:44:14Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2137941292189372851",
+      "post_id": "2137941292189372851",
+      "handle": "SpaceX",
+      "posted_at": "2026-12-29T15:58:19Z",
+      "date": "2026-12-30",
+      "url": "https://x.com/SpaceX/status/2137941292189372851",
+      "text_ko": "스페이스X는 달 표면과 지구-달 사이 우주에 고속 통신을 제공할 루나링크를 개발하고 있다고 밝혔다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-30T00:44:14Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2137942209743753506",
+      "post_id": "2137942209743753506",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-29T16:01:58Z",
+      "date": "2026-12-30",
+      "url": "https://x.com/SawyerMerritt/status/2137942209743753506",
+      "text_ko": "소여 메릿은 스페이스X가 달 표면과 지구-달 사이 고속 통신용 루나링크 위성의 새 이미지를 공개했으며, 위성은 레이저 링크를 쓴다고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-30T00:44:14Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2137969057076822506",
+      "post_id": "2137969057076822506",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-29T17:48:39Z",
+      "date": "2026-12-30",
+      "url": "https://x.com/SawyerMerritt/status/2137969057076822506",
+      "text_ko": "소여 메릿은 마커스 브라운리(MKBHD)가 이날 사이버캡을 인도받았다고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-30T00:44:14Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2138038746713080271",
+      "post_id": "2138038746713080271",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-29T22:25:34Z",
+      "date": "2026-12-30",
+      "url": "https://x.com/SawyerMerritt/status/2138038746713080271",
+      "text_ko": "소여 메릿은 테슬라가 공개한 4분기 애널리스트 인도 컨센서스가 48만 1,871대이고, 에너지 저장장치 배치는 16.8GWh로 예상된다고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-30T00:44:14Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2138066711576469895",
+      "post_id": "2138066711576469895",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-30T00:16:42Z",
+      "date": "2026-12-30",
+      "url": "https://x.com/SawyerMerritt/status/2138066711576469895",
+      "text_ko": "소여 메릿은 테슬라 로보택시 차량단이 완전 자율주행으로 2천만 마일 이상을 주행했으며, 한 달 전 600만 마일에서 늘었고 하루 평균 38만 마일 이상을 달린다고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-30T00:44:14Z",
       "collected_by": "grok-routine"
     }
   ]
