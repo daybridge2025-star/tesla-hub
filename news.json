@@ -3,7 +3,7 @@
   "generated_at": "2026-12-30T14:56:55.725Z",
   "latest_date": "2026-12-30",
   "total": 376,
-  "pending_translation": 1,
+  "pending_translation": 0,
   "source_status": {
     "Electrek": {
       "ok": true,
@@ -35,10 +35,10 @@
       "collected_at": "2026-12-30T14:56:55.725Z",
       "title_en": "Tesla FSD is getting a home charger destination option",
       "summary_en": "Phil Duan says Tesla FSD will get a home charger option, with no timing given.",
-      "title_ko": null,
-      "summary_ko": null,
-      "translated_at": null,
-      "translated_by": null,
+      "title_ko": "테슬라 FSD에 가정용 충전기 목적지 옵션이 추가된다",
+      "summary_ko": "필 두안은 테슬라 FSD에 가정용 충전기 옵션이 추가될 것이라고 말했으며, 시점은 밝히지 않았다.",
+      "translated_at": "2026-12-31T01:24:11Z",
+      "translated_by": "grok-routine",
       "category": "FSD",
       "impact": 3,
       "sentiment": "neutral",
