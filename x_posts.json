@@ -1,6 +1,6 @@
 {
   "schema": "teslahub-x/v1",
-  "generated_at": "2026-12-31T00:45:50Z",
+  "generated_at": "2026-12-31T07:44:00Z",
   "accounts": [
     "SawyerMerritt",
     "Tesla",
@@ -8,7 +8,7 @@
     "elonmusk",
     "SpaceX"
   ],
-  "total": 209,
+  "total": 214,
   "posts": [
     {
       "id": "x_2130916735486144583",
@@ -2571,6 +2571,66 @@
       "text_ko": "소여 메릿은 테슬라가 이번 달에만 FSD V15 업데이트를 8차례 배포했다고 전했다.",
       "related_article_ids": [],
       "collected_at": "2026-12-31T00:45:50Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2138440381725319215",
+      "post_id": "2138440381725319215",
+      "handle": "elonmusk",
+      "posted_at": "2026-12-31T01:01:31Z",
+      "date": "2026-12-31",
+      "url": "https://x.com/elonmusk/status/2138440381725319215",
+      "text_ko": "일론 머스크는 새 그록 모델이 일부 실제 테슬라·스페이스X 엔지니어링 벤치마크에서 공개된 프런티어 모델을 앞선다고 밝히고, 이를 그록 5로 부르며 일부 사용자에게 베타 사용을 열었다고 했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-31T07:44:00Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2138449035803447564",
+      "post_id": "2138449035803447564",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-31T01:35:55Z",
+      "date": "2026-12-31",
+      "url": "https://x.com/SawyerMerritt/status/2138449035803447564",
+      "text_ko": "소여 메릿은 98세 노인이 리얼리티 뷰가 적용된 테슬라 FSD V15를 처음 체험하는 영상을 공유했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-31T07:44:00Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2138461272689480184",
+      "post_id": "2138461272689480184",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-31T02:24:32Z",
+      "date": "2026-12-31",
+      "url": "https://x.com/SawyerMerritt/status/2138461272689480184",
+      "text_ko": "소여 메릿은 테슬라 FSD V15.2.1로 처음 24분간 주행하며 주차와 속도 관련 변경을 소개하는 영상을 올렸다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-31T07:44:00Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2138462208028004575",
+      "post_id": "2138462208028004575",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-31T02:28:15Z",
+      "date": "2026-12-31",
+      "url": "https://x.com/SawyerMerritt/status/2138462208028004575",
+      "text_ko": "소여 메릿은 데이비드 색스가 테슬라 사이버캡을 2026년 최고의 신기술로 꼽았고, 마이애미 공개 운행에서 반응이 컸다고 말했다고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-31T07:44:00Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2138470236395331782",
+      "post_id": "2138470236395331782",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-31T03:00:09Z",
+      "date": "2026-12-31",
+      "url": "https://x.com/SawyerMerritt/status/2138470236395331782",
+      "text_ko": "소여 메릿은 새 SEC 서류에 따르면 일론 머스크가 12월 29일 자신의 스페이스X 주식 411만 주를 미국 어린이용 트럼프 계좌에 추가로 기부했다고 전했다. 지금까지 1,500만 명이 각각 스페이스X와 머스크로부터 1주씩 받았고, 이번 달 머스크 기부분은 1,411만 주를 넘는다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-31T07:44:00Z",
       "collected_by": "grok-routine"
     }
   ]
