@@ -1,6 +1,6 @@
 {
   "schema": "teslahub-x/v1",
-  "generated_at": "2026-12-30T07:40:01Z",
+  "generated_at": "2026-12-31T00:45:50Z",
   "accounts": [
     "SawyerMerritt",
     "Tesla",
@@ -8,7 +8,7 @@
     "elonmusk",
     "SpaceX"
   ],
-  "total": 199,
+  "total": 209,
   "posts": [
     {
       "id": "x_2130916735486144583",
@@ -2451,6 +2451,126 @@
       "text_ko": "소여 메릿은 최근 48시간 동안 테슬라 FSD(감독형)가 스웨덴, 태국, 말레이시아, 사우디아라비아에서 승인됐다고 전했다.",
       "related_article_ids": [],
       "collected_at": "2026-12-30T07:40:01Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2138276671379890615",
+      "post_id": "2138276671379890615",
+      "handle": "elonmusk",
+      "posted_at": "2026-12-30T14:11:00Z",
+      "date": "2026-12-30",
+      "url": "https://x.com/elonmusk/status/2138276671379890615",
+      "text_ko": "일론 머스크는 서비스 동물이 아니어도 반려동물과 함께 이동할 수 있도록 사이버캡 이용약관을 조정하겠다고 밝혔다. 차량을 깨끗하게 둘 책임은 이용자에게 있다고 했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-31T00:45:50Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2138289964995469730",
+      "post_id": "2138289964995469730",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-30T15:03:49Z",
+      "date": "2026-12-31",
+      "url": "https://x.com/SawyerMerritt/status/2138289964995469730",
+      "text_ko": "소여 메릿은 테슬라 기가 상하이가 한 해 동안 처음으로 차량 100만 대를 생산했으며, 공장 연간 생산량 가운데 최대라고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-31T00:45:50Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2138290657609298149",
+      "post_id": "2138290657609298149",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-30T15:06:34Z",
+      "date": "2026-12-31",
+      "url": "https://x.com/SawyerMerritt/status/2138290657609298149",
+      "text_ko": "소여 메릿은 테슬라가 사이버캡 탑승객의 반려동물 동승을 허용하게 된다고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-31T00:45:50Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2138300928088330359",
+      "post_id": "2138300928088330359",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-30T15:47:23Z",
+      "date": "2026-12-31",
+      "url": "https://x.com/SawyerMerritt/status/2138300928088330359",
+      "text_ko": "소여 메릿은 기가 상하이 연간 생산량이 2026년 100만 대, 2025년 85만 대, 2024년 91만 5천 대라고 전했다. 2019년 말 가동 이후 누적 생산은 약 510만 대라고 했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-31T00:45:50Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2138328248098374081",
+      "post_id": "2138328248098374081",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-30T17:35:57Z",
+      "date": "2026-12-31",
+      "url": "https://x.com/SawyerMerritt/status/2138328248098374081",
+      "text_ko": "소여 메릿은 미국 신규 테슬라 주문 예상 인도 대기 기간을 전했다. 모델 Y 후륜구동은 3~5개월, 모델 Y 퍼포먼스는 1~3개월, 모델 3 후륜구동은 3~4개월, 사이버트럭 사이버비스트는 5~6개월이다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-31T00:45:50Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2138328384832942308",
+      "post_id": "2138328384832942308",
+      "handle": "elonmusk",
+      "posted_at": "2026-12-30T17:36:29Z",
+      "date": "2026-12-31",
+      "url": "https://x.com/elonmusk/status/2138328384832942308",
+      "text_ko": "일론 머스크는 테슬라 소유자가 가장 행복하다고 했다. 인용된 글은 테슬라가 컨슈머 리포트 최신 소유자 만족도 순위에서 1위를 했고, 응답자의 86%가 같은 차를 다시 사겠다고 했다고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-31T00:45:50Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2138338241606565984",
+      "post_id": "2138338241606565984",
+      "handle": "elonmusk",
+      "posted_at": "2026-12-30T18:15:39Z",
+      "date": "2026-12-31",
+      "url": "https://x.com/elonmusk/status/2138338241606565984",
+      "text_ko": "일론 머스크는 자녀 계좌를 신청하라고 안내했다. 인용된 글은 계좌 7천만 개가 열렸고 1,500만 개가 신청됐다고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-31T00:45:50Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2138349301700927810",
+      "post_id": "2138349301700927810",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-30T18:59:36Z",
+      "date": "2026-12-31",
+      "url": "https://x.com/SawyerMerritt/status/2138349301700927810",
+      "text_ko": "소여 메릿은 일론 머스크가 앤트로픽이 테슬라와 스페이스X의 접근을 끊었다는 뉴욕타임스 보도를 사실이 아니라고 했고, 오염된 데이터 문제로 자신이 앤트로픽 사용을 잠시 중단했다고 밝혔다고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-31T00:45:50Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2138425087435079829",
+      "post_id": "2138425087435079829",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-31T00:00:45Z",
+      "date": "2026-12-31",
+      "url": "https://x.com/SawyerMerritt/status/2138425087435079829",
+      "text_ko": "소여 메릿은 테슬라 FSD V15.2.1 배포가 시작됐으며, 이번 버전에 속도 및 주차 개선이 포함됐다고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-31T00:45:50Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2138427798847173018",
+      "post_id": "2138427798847173018",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-31T00:11:31Z",
+      "date": "2026-12-31",
+      "url": "https://x.com/SawyerMerritt/status/2138427798847173018",
+      "text_ko": "소여 메릿은 테슬라가 이번 달에만 FSD V15 업데이트를 8차례 배포했다고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2026-12-31T00:45:50Z",
       "collected_by": "grok-routine"
     }
   ]
