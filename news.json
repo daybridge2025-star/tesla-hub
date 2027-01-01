@@ -1,30 +1,73 @@
 {
   "schema": "teslahub-news/v1",
-  "generated_at": "2026-12-31T15:10:02.385Z",
-  "latest_date": "2026-12-31",
-  "total": 392,
-  "pending_translation": 0,
+  "generated_at": "2027-01-01T06:06:41.319Z",
+  "latest_date": "2027-01-01",
+  "total": 394,
+  "pending_translation": 2,
   "source_status": {
     "Electrek": {
       "ok": true,
-      "count": 8,
+      "count": 7,
       "error": null,
-      "fetched_at": "2026-12-31T15:10:02.954Z"
+      "fetched_at": "2027-01-01T06:06:41.451Z",
+      "via": "curl"
     },
     "Not a Tesla App": {
       "ok": true,
-      "count": 16,
+      "count": 15,
       "error": null,
-      "fetched_at": "2026-12-31T15:10:04.650Z"
+      "fetched_at": "2027-01-01T06:06:42.355Z"
     },
     "Teslarati": {
       "ok": true,
-      "count": 8,
+      "count": 9,
       "error": null,
-      "fetched_at": "2026-12-31T15:10:05.760Z"
+      "fetched_at": "2027-01-01T06:06:44.421Z"
     }
   },
   "items": [
+    {
+      "id": "n_7a2890fc0b4b8ba8",
+      "source": "Teslarati",
+      "url": "https://www.teslarati.com/tesla-tap-to-go-solved-my-biggest-full-self-driving-complaint-video/",
+      "published_at": "2026-12-31T20:21:17.000Z",
+      "date": "2027-01-01",
+      "date_basis": "published",
+      "collected_at": "2027-01-01T06:06:41.319Z",
+      "title_en": "Tesla Tap to Go solved my biggest Full Self-Driving complaint",
+      "summary_en": "Tesla’s new Tap to Go feature that was introduced with the Full Self-Driving v15.2 update solved what was previously my biggest complaint about the suite.",
+      "title_ko": null,
+      "summary_ko": null,
+      "translated_at": null,
+      "translated_by": null,
+      "category": "FSD",
+      "impact": 3,
+      "sentiment": "neutral",
+      "origin": "rss",
+      "cluster_id": "n_7a2890fc0b4b8ba8",
+      "cluster_size": 1
+    },
+    {
+      "id": "n_716f8769f8d2c763",
+      "source": "Teslarati",
+      "url": "https://www.teslarati.com/tesla-optimus-gen-3-autonomous/",
+      "published_at": "2026-12-31T16:52:33.000Z",
+      "date": "2027-01-01",
+      "date_basis": "published",
+      "collected_at": "2027-01-01T06:06:41.319Z",
+      "title_en": "Tesla flexes Optimus Gen 3 autonomy with soccer demo as Fremont robot line ramps",
+      "summary_en": "Tesla unveiled Optimus Gen 3 running autonomously on onboard cameras and compute without any teleoperation.",
+      "title_ko": null,
+      "summary_ko": null,
+      "translated_at": null,
+      "translated_by": null,
+      "category": "Optimus",
+      "impact": 3,
+      "sentiment": "bullish",
+      "origin": "rss",
+      "cluster_id": "n_716f8769f8d2c763",
+      "cluster_size": 1
+    },
     {
       "id": "n_6164bcb547cdb485",
       "source": "Not a Tesla App",
