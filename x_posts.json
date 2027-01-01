@@ -1,6 +1,6 @@
 {
   "schema": "teslahub-x/v1",
-  "generated_at": "2027-01-01T00:47:22Z",
+  "generated_at": "2027-01-01T07:48:33Z",
   "accounts": [
     "SawyerMerritt",
     "Tesla",
@@ -8,7 +8,7 @@
     "elonmusk",
     "SpaceX"
   ],
-  "total": 227,
+  "total": 228,
   "posts": [
     {
       "id": "x_2130916735486144583",
@@ -2787,6 +2787,18 @@
       "text_ko": "일론 머스크가 Grok 5 학습이 12월 12일에 시작됐다고 밝혔다.",
       "related_article_ids": [],
       "collected_at": "2027-01-01T00:47:22Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2138811346380898393",
+      "post_id": "2138811346380898393",
+      "handle": "SawyerMerritt",
+      "posted_at": "2027-01-01T01:35:36Z",
+      "date": "2027-01-01",
+      "url": "https://x.com/SawyerMerritt/status/2138811346380898393",
+      "text_ko": "소여 메릿은 테슬라가 텍사스 로보택시 차량단에 사이버캡 219대를 추가 등록해, 주 등록 로보택시가 처음으로 3,000대를 넘어 3,081대가 됐다고 전했다. 사이버캡은 텍사스 등록 로보택시의 76%다.",
+      "related_article_ids": [],
+      "collected_at": "2027-01-01T07:48:33Z",
       "collected_by": "grok-routine"
     }
   ]
