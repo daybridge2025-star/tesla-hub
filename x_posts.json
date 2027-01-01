@@ -1,6 +1,6 @@
 {
   "schema": "teslahub-x/v1",
-  "generated_at": "2026-12-31T07:44:00Z",
+  "generated_at": "2027-01-01T00:47:22Z",
   "accounts": [
     "SawyerMerritt",
     "Tesla",
@@ -8,7 +8,7 @@
     "elonmusk",
     "SpaceX"
   ],
-  "total": 214,
+  "total": 227,
   "posts": [
     {
       "id": "x_2130916735486144583",
@@ -2631,6 +2631,162 @@
       "text_ko": "소여 메릿은 새 SEC 서류에 따르면 일론 머스크가 12월 29일 자신의 스페이스X 주식 411만 주를 미국 어린이용 트럼프 계좌에 추가로 기부했다고 전했다. 지금까지 1,500만 명이 각각 스페이스X와 머스크로부터 1주씩 받았고, 이번 달 머스크 기부분은 1,411만 주를 넘는다.",
       "related_article_ids": [],
       "collected_at": "2026-12-31T07:44:00Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2138663517846745423",
+      "post_id": "2138663517846745423",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-31T15:48:11Z",
+      "date": "2027-01-01",
+      "url": "https://x.com/SawyerMerritt/status/2138663517846745423",
+      "text_ko": "테슬라가 주차 정렬 상태에 따라 용량식과 유도식 모드를 바꾸는 하이브리드 무선충전 특허 출원을 공개했다는 내용. 최대 약 20cm 어긋난 위치의 성능 자료도 포함됐다.",
+      "related_article_ids": [],
+      "collected_at": "2027-01-01T00:47:22Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2138666694646394973",
+      "post_id": "2138666694646394973",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-31T16:00:49Z",
+      "date": "2027-01-01",
+      "url": "https://x.com/SawyerMerritt/status/2138666694646394973",
+      "text_ko": "테슬라 FSD(감독형)가 사우디아라비아 고객 차량에 배포되기 시작했으며, 중동에서는 첫 국가라는 내용.",
+      "related_article_ids": [],
+      "collected_at": "2027-01-01T00:47:22Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2138672816564351397",
+      "post_id": "2138672816564351397",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-31T16:25:08Z",
+      "date": "2027-01-01",
+      "url": "https://x.com/SawyerMerritt/status/2138672816564351397",
+      "text_ko": "스페이스X 콜로서스 II 슈퍼컴퓨터 부지에 높이 64피트 방음벽이 들어섰고, 첫 구간은 1월 초, 전체는 2027년 6월 완공 예정이라는 내용.",
+      "related_article_ids": [],
+      "collected_at": "2027-01-01T00:47:22Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2138675713834365309",
+      "post_id": "2138675713834365309",
+      "handle": "Tesla",
+      "posted_at": "2026-12-31T16:36:39Z",
+      "date": "2027-01-01",
+      "url": "https://x.com/Tesla/status/2138675713834365309",
+      "text_ko": "테슬라가 옵티머스 Gen 3를 공개하며, 원격 조작 없이 카메라와 로봇 자체 AI 연산으로 자율 동작한다고 밝혔다.",
+      "related_article_ids": [],
+      "collected_at": "2027-01-01T00:47:22Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2138677625895923884",
+      "post_id": "2138677625895923884",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-31T16:44:15Z",
+      "date": "2027-01-01",
+      "url": "https://x.com/SawyerMerritt/status/2138677625895923884",
+      "text_ko": "테슬라가 옵티머스가 실제 작업을 연습하며 학습 데이터를 만드는 전용 훈련 공간인 옵티머스 아카데미를 처음 공개했다는 내용.",
+      "related_article_ids": [],
+      "collected_at": "2027-01-01T00:47:22Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2138700215087661490",
+      "post_id": "2138700215087661490",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-31T18:14:01Z",
+      "date": "2027-01-01",
+      "url": "https://x.com/SawyerMerritt/status/2138700215087661490",
+      "text_ko": "테슬라 옵티머스 Gen 3가 원격 조작 없이 3분 동안 완전 자율로 축구하는 장면이 공개됐다.",
+      "related_article_ids": [],
+      "collected_at": "2027-01-01T00:47:22Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2138721059583267002",
+      "post_id": "2138721059583267002",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-31T19:36:50Z",
+      "date": "2027-01-01",
+      "url": "https://x.com/SawyerMerritt/status/2138721059583267002",
+      "text_ko": "테슬라 옵티머스 Gen 3가 사이버캡에 올라타는 장면이 공개됐다.",
+      "related_article_ids": [],
+      "collected_at": "2027-01-01T00:47:22Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2138723985147982294",
+      "post_id": "2138723985147982294",
+      "handle": "elonmusk",
+      "posted_at": "2026-12-31T19:48:28Z",
+      "date": "2027-01-01",
+      "url": "https://x.com/elonmusk/status/2138723985147982294",
+      "text_ko": "일론 머스크가 옵티머스 Gen 3 시연은 미리 짜인 장면이 아니며, 해당 작업을 하루 종일 자율로 수행한다고 밝혔다.",
+      "related_article_ids": [],
+      "collected_at": "2027-01-01T00:47:22Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2138739974723813555",
+      "post_id": "2138739974723813555",
+      "handle": "SawyerMerritt",
+      "posted_at": "2026-12-31T20:52:00Z",
+      "date": "2027-01-01",
+      "url": "https://x.com/SawyerMerritt/status/2138739974723813555",
+      "text_ko": "스페이스X가 Grok 5를 공식 공개했다. 로켓 유도·항법·제어 벤치마크 94.8%, TeslaBench 85.3%를 기록했고 베타 신청이 열렸다.",
+      "related_article_ids": [],
+      "collected_at": "2027-01-01T00:47:22Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2138741290510733361",
+      "post_id": "2138741290510733361",
+      "handle": "Tesla",
+      "posted_at": "2026-12-31T20:57:14Z",
+      "date": "2027-01-01",
+      "url": "https://x.com/Tesla/status/2138741290510733361",
+      "text_ko": "테슬라가 2026년 성과를 정리했다. 오스틴 무감독 로보택시, 사이버캡 양산, 누적 생산 1,000만 대, 로보택시 무감독 주행 2,000만 마일, 옵티머스 Gen 3 공개 등이 포함됐다.",
+      "related_article_ids": [],
+      "collected_at": "2027-01-01T00:47:22Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2138757863585546620",
+      "post_id": "2138757863585546620",
+      "handle": "SpaceX",
+      "posted_at": "2026-12-31T22:03:05Z",
+      "date": "2027-01-01",
+      "url": "https://x.com/SpaceX/status/2138757863585546620",
+      "text_ko": "스페이스X가 2026년 팰컨 136회와 스타십 5회 비행을 마쳤다고 밝혔다. 연말 비행에서는 슈퍼헤비와 스타십을 모두 발사대로 회수했다.",
+      "related_article_ids": [],
+      "collected_at": "2027-01-01T00:47:22Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2138773597498007785",
+      "post_id": "2138773597498007785",
+      "handle": "robotaxi",
+      "posted_at": "2026-12-31T23:05:36Z",
+      "date": "2027-01-01",
+      "url": "https://x.com/robotaxi/status/2138773597498007785",
+      "text_ko": "로보택시 계정이 2026년 로보택시 성과를 돌아보는 영상을 공개했다.",
+      "related_article_ids": [],
+      "collected_at": "2027-01-01T00:47:22Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2138774005779755413",
+      "post_id": "2138774005779755413",
+      "handle": "elonmusk",
+      "posted_at": "2026-12-31T23:07:14Z",
+      "date": "2027-01-01",
+      "url": "https://x.com/elonmusk/status/2138774005779755413",
+      "text_ko": "일론 머스크가 Grok 5 학습이 12월 12일에 시작됐다고 밝혔다.",
+      "related_article_ids": [],
+      "collected_at": "2027-01-01T00:47:22Z",
       "collected_by": "grok-routine"
     }
   ]
