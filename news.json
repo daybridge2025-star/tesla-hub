@@ -1,30 +1,51 @@
 {
   "schema": "teslahub-news/v1",
-  "generated_at": "2027-01-02T05:36:28.193Z",
+  "generated_at": "2027-01-02T14:20:24.099Z",
   "latest_date": "2027-01-02",
-  "total": 395,
-  "pending_translation": 0,
+  "total": 396,
+  "pending_translation": 1,
   "source_status": {
     "Electrek": {
       "ok": true,
       "count": 4,
       "error": null,
-      "fetched_at": "2027-01-02T05:36:28.331Z"
+      "fetched_at": "2027-01-02T14:20:24.266Z"
     },
     "Not a Tesla App": {
       "ok": true,
       "count": 11,
       "error": null,
-      "fetched_at": "2027-01-02T05:36:29.257Z"
+      "fetched_at": "2027-01-02T14:20:25.248Z"
     },
     "Teslarati": {
       "ok": true,
-      "count": 7,
+      "count": 8,
       "error": null,
-      "fetched_at": "2027-01-02T05:36:31.243Z"
+      "fetched_at": "2027-01-02T14:20:27.199Z"
     }
   },
   "items": [
+    {
+      "id": "n_cb183919de822a51",
+      "source": "Teslarati",
+      "url": "https://www.teslarati.com/tesla-fsd-v15-2-1-heavy-rain/",
+      "published_at": "2027-01-02T07:41:54.000Z",
+      "date": "2027-01-02",
+      "date_basis": "published",
+      "collected_at": "2027-01-02T14:20:24.099Z",
+      "title_en": "Watch Tesla FSD v15.2.1 handle LA downpours in nearly zero visibility",
+      "summary_en": "Tesla FSD v15.2.1 is drawing strong owner reviews in heavy rain as its rollout widens.",
+      "title_ko": null,
+      "summary_ko": null,
+      "translated_at": null,
+      "translated_by": null,
+      "category": "FSD",
+      "impact": 3,
+      "sentiment": "neutral",
+      "origin": "rss",
+      "cluster_id": "n_cb183919de822a51",
+      "cluster_size": 1
+    },
     {
       "id": "n_520935db1cd57c3e",
       "source": "Teslarati",
