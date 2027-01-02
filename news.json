@@ -3,7 +3,7 @@
   "generated_at": "2027-01-02T05:36:28.193Z",
   "latest_date": "2027-01-02",
   "total": 395,
-  "pending_translation": 1,
+  "pending_translation": 0,
   "source_status": {
     "Electrek": {
       "ok": true,
@@ -35,10 +35,10 @@
       "collected_at": "2027-01-02T05:36:28.193Z",
       "title_en": "Tesla seat patent reveals a quieter way to build cars faster",
       "summary_en": "Tesla seat patent shows wiring built into the frame to save manufacturing time and cost",
-      "title_ko": null,
-      "summary_ko": null,
-      "translated_at": null,
-      "translated_by": null,
+      "title_ko": "테슬라 시트 특허, 자동차를 더 빠르게 만드는 더 조용한 방식 공개",
+      "summary_ko": "테슬라 시트 특허는 제조 시간과 비용을 줄이기 위해 프레임에 배선을 내장한 방식을 보여 준다.",
+      "translated_at": "2027-01-02T08:18:49Z",
+      "translated_by": "grok-routine",
       "category": "기타",
       "impact": 3,
       "sentiment": "neutral",
