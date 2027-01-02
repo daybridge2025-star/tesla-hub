@@ -1,6 +1,6 @@
 {
   "schema": "teslahub-x/v1",
-  "generated_at": "2027-01-01T07:48:33Z",
+  "generated_at": "2027-01-02T00:44:43Z",
   "accounts": [
     "SawyerMerritt",
     "Tesla",
@@ -8,7 +8,7 @@
     "elonmusk",
     "SpaceX"
   ],
-  "total": 228,
+  "total": 233,
   "posts": [
     {
       "id": "x_2130916735486144583",
@@ -2799,6 +2799,66 @@
       "text_ko": "소여 메릿은 테슬라가 텍사스 로보택시 차량단에 사이버캡 219대를 추가 등록해, 주 등록 로보택시가 처음으로 3,000대를 넘어 3,081대가 됐다고 전했다. 사이버캡은 텍사스 등록 로보택시의 76%다.",
       "related_article_ids": [],
       "collected_at": "2027-01-01T07:48:33Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2139022399509008493",
+      "post_id": "2139022399509008493",
+      "handle": "SawyerMerritt",
+      "posted_at": "2027-01-01T15:34:15Z",
+      "date": "2027-01-02",
+      "url": "https://x.com/SawyerMerritt/status/2139022399509008493",
+      "text_ko": "소여 메릿은 테슬라 모델 Y가 2026년 12월 프랑스에서 동력원과 관계없이 가장 많이 팔린 차였고, 프랑스에서 월간·연간 판매 기록을 새로 세웠다고 전했다. 12월 신규 등록은 전년 동월보다 608% 늘어 1만 3,750대였다.",
+      "related_article_ids": [],
+      "collected_at": "2027-01-02T00:44:43Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2139046744919069176",
+      "post_id": "2139046744919069176",
+      "handle": "SawyerMerritt",
+      "posted_at": "2027-01-01T17:11:00Z",
+      "date": "2027-01-02",
+      "url": "https://x.com/SawyerMerritt/status/2139046744919069176",
+      "text_ko": "소여 메릿은 테슬라가 1월 2일 아침에 2026년 4분기 생산·인도 실적을 발표할 예정이며, 월가 예상은 인도 약 48만 2천 대, 4분기 에너지 저장장치 배치 16.8GWh라고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2027-01-02T00:44:43Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2139070849420517803",
+      "post_id": "2139070849420517803",
+      "handle": "SawyerMerritt",
+      "posted_at": "2027-01-01T18:46:47Z",
+      "date": "2027-01-02",
+      "url": "https://x.com/SawyerMerritt/status/2139070849420517803",
+      "text_ko": "소여 메릿은 테슬라가 로보택시 주행거리 카운터를 늘어난 차량단에 맞게 갱신했고, 차량단이 하루 평균 42만 3천 마일을 달려 이전 38만 마일보다 11% 늘었다고 전했다. 누적 주행은 약 2,130만 마일이다.",
+      "related_article_ids": [],
+      "collected_at": "2027-01-02T00:44:43Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2139089420213215466",
+      "post_id": "2139089420213215466",
+      "handle": "SawyerMerritt",
+      "posted_at": "2027-01-01T20:00:34Z",
+      "date": "2027-01-02",
+      "url": "https://x.com/SawyerMerritt/status/2139089420213215466",
+      "text_ko": "소여 메릿은 테슬라 글로벌 차량단이 2026년 4분기에 하루 평균 73만 9천 회의 충전을 완료했으며, 전년 동기보다 27% 늘었다고 전했다.",
+      "related_article_ids": [],
+      "collected_at": "2027-01-02T00:44:43Z",
+      "collected_by": "grok-routine"
+    },
+    {
+      "id": "x_2139127433043341772",
+      "post_id": "2139127433043341772",
+      "handle": "elonmusk",
+      "posted_at": "2027-01-01T22:31:37Z",
+      "date": "2027-01-02",
+      "url": "https://x.com/elonmusk/status/2139127433043341772",
+      "text_ko": "일론 머스크는 Grok 5 베타 이용자를 1천 명에서 1만 명으로 넓히고 있으며, 버그 수정이 하루에도 여러 차례 반영되고 있다고 밝혔다. 게임 그래픽과 사운드 개선은 이번 주 후반에 나올 예정이라고 했다.",
+      "related_article_ids": [],
+      "collected_at": "2027-01-02T00:44:43Z",
       "collected_by": "grok-routine"
     }
   ]
